@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Livia/10-battle",
+  "episode": "characters/Livia/10-battle",
+  "role": "Livia",
+  "costume": "指挥官制服",
+  "outfit": "指挥官制服",
+  "theme": "纸上谈兵",
+  "title": "纸上谈兵",
+  "number": "10",
+  "portrait": "characters/Livia/10-battle/master.png",
+  "sha256": "7FE756D962857EBE6F4B5B1845A39601B8BF92ED1B029F2C1DC1C7297646F3EA",
+  "atlases": [
+    "characters/Livia/10-battle/atlas.png"
+  ],
+  "atlas": "characters/Livia/10-battle/atlas.png",
+  "prompts": [
+    "characters/Livia/10-battle/portrait.txt",
+    "characters/Livia/10-battle/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Livia/10-battle/expressions/01_常态.png",
+      "bounds": [
+        8,
+        6,
+        354,
+        334
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Livia/10-battle/expressions/02_开心.png",
+      "bounds": [
+        370,
+        6,
+        716,
+        334
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Livia/10-battle/expressions/03_得意.png",
+      "bounds": [
+        732,
+        6,
+        1078,
+        334
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Livia/10-battle/expressions/04_生气.png",
+      "bounds": [
+        1094,
+        6,
+        1440,
+        334
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Livia/10-battle/expressions/05_伤心.png",
+      "bounds": [
+        8,
+        368,
+        354,
+        696
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Livia/10-battle/expressions/06_震惊.png",
+      "bounds": [
+        370,
+        368,
+        716,
+        696
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Livia/10-battle/expressions/07_无语.png",
+      "bounds": [
+        732,
+        368,
+        1078,
+        696
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Livia/10-battle/expressions/08_思考.png",
+      "bounds": [
+        1094,
+        368,
+        1440,
+        696
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Livia/10-battle/expressions/09_流口水.png",
+      "bounds": [
+        8,
+        730,
+        354,
+        1058
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Livia/10-battle/expressions/10_头顶铁盆.png",
+      "bounds": [
+        370,
+        728,
+        716,
+        1058
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Livia/10-battle/expressions/11_尴尬地笑.png",
+      "bounds": [
+        732,
+        730,
+        1078,
+        1058
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Livia/10-battle/expressions/12_犯困.png",
+      "bounds": [
+        1094,
+        731,
+        1439,
+        1059
+      ]
+    }
+  ],
+  "overlay": "characters/Livia/10-battle/overlay.png",
+  "square": "characters/Livia/10-battle/头像_方.png",
+  "circle": "characters/Livia/10-battle/头像_圆.png",
+  "sheet": "characters/Livia/10-battle/sheet.png"
+}

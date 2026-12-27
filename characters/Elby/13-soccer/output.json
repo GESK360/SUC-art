@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Elby/13-soccer",
+  "episode": "characters/Elby/13-soccer",
+  "role": "Elby",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "number": "13",
+  "portrait": "characters/Elby/13-soccer/master.png",
+  "sha256": "800BC9A41534AFB1C1E7C13D7510078E12835E97821A11A02F0BE589007ECD31",
+  "atlases": [
+    "characters/Elby/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Elby/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Elby/13-soccer/portrait.txt",
+    "characters/Elby/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Elby/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        19,
+        7,
+        361,
+        346
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Elby/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        379,
+        7,
+        718,
+        345
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Elby/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        735,
+        7,
+        1074,
+        346
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Elby/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        1088,
+        9,
+        1426,
+        346
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Elby/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        19,
+        370,
+        361,
+        707
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Elby/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        379,
+        370,
+        718,
+        707
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Elby/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        735,
+        369,
+        1074,
+        707
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Elby/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        1092,
+        367,
+        1434,
+        707
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Elby/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        20,
+        730,
+        361,
+        1069
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Elby/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        379,
+        724,
+        718,
+        1069
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Elby/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        735,
+        730,
+        1074,
+        1069
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Elby/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        1092,
+        730,
+        1432,
+        1069
+      ]
+    }
+  ],
+  "overlay": "characters/Elby/13-soccer/overlay.png",
+  "square": "characters/Elby/13-soccer/头像_方.png",
+  "circle": "characters/Elby/13-soccer/头像_圆.png",
+  "sheet": "characters/Elby/13-soccer/sheet.png"
+}

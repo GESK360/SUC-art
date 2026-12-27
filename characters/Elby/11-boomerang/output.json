@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Elby/11-boomerang",
+  "episode": "characters/Elby/11-boomerang",
+  "role": "Elby",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "number": "11",
+  "portrait": "characters/Elby/11-boomerang/master.png",
+  "sha256": "3C10457E0CCB83CC78805E15F5C3A996034EB9022508619BF67EBC9F8B85A86F",
+  "atlases": [
+    "characters/Elby/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Elby/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Elby/11-boomerang/portrait.txt",
+    "characters/Elby/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Elby/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        4,
+        2,
+        360,
+        344
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Elby/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        366,
+        2,
+        721,
+        344
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Elby/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        728,
+        2,
+        1083,
+        344
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Elby/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        1091,
+        3,
+        1445,
+        344
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Elby/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        4,
+        364,
+        359,
+        705
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Elby/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        366,
+        364,
+        721,
+        706
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Elby/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        728,
+        364,
+        1083,
+        706
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Elby/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        1091,
+        364,
+        1446,
+        706
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Elby/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        4,
+        726,
+        359,
+        1068
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Elby/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        366,
+        732,
+        721,
+        1068
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Elby/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        728,
+        726,
+        1083,
+        1068
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Elby/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        1091,
+        727,
+        1446,
+        1068
+      ]
+    }
+  ],
+  "overlay": "characters/Elby/11-boomerang/overlay.png",
+  "square": "characters/Elby/11-boomerang/头像_方.png",
+  "circle": "characters/Elby/11-boomerang/头像_圆.png",
+  "sheet": "characters/Elby/11-boomerang/sheet.png"
+}

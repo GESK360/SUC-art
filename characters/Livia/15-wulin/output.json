@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Livia/15-wulin",
+  "episode": "characters/Livia/15-wulin",
+  "role": "Livia",
+  "costume": "武侠服",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "title": "武林大会",
+  "number": "15",
+  "portrait": "characters/Livia/15-wulin/master.png",
+  "sha256": "4C3510EF7772412E1944E3B4DF747D904C31B9A05E73FA94D85AF9554947FAF8",
+  "atlases": [
+    "characters/Livia/15-wulin/atlas.png"
+  ],
+  "atlas": "characters/Livia/15-wulin/atlas.png",
+  "prompts": [
+    "characters/Livia/15-wulin/portrait.txt",
+    "characters/Livia/15-wulin/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Livia/15-wulin/expressions/01_常态.png",
+      "bounds": [
+        2,
+        11,
+        354,
+        340
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Livia/15-wulin/expressions/02_开心.png",
+      "bounds": [
+        364,
+        11,
+        714,
+        340
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Livia/15-wulin/expressions/03_得意.png",
+      "bounds": [
+        726,
+        11,
+        1078,
+        340
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Livia/15-wulin/expressions/04_生气.png",
+      "bounds": [
+        1088,
+        11,
+        1439,
+        341
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Livia/15-wulin/expressions/05_伤心.png",
+      "bounds": [
+        2,
+        373,
+        354,
+        703
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Livia/15-wulin/expressions/06_震惊.png",
+      "bounds": [
+        365,
+        373,
+        716,
+        703
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Livia/15-wulin/expressions/07_无语.png",
+      "bounds": [
+        727,
+        373,
+        1078,
+        703
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Livia/15-wulin/expressions/08_思考.png",
+      "bounds": [
+        1089,
+        373,
+        1439,
+        703
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Livia/15-wulin/expressions/09_流口水.png",
+      "bounds": [
+        2,
+        736,
+        354,
+        1066
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Livia/15-wulin/expressions/10_头顶铁盆.png",
+      "bounds": [
+        364,
+        735,
+        715,
+        1066
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Livia/15-wulin/expressions/11_尴尬地笑.png",
+      "bounds": [
+        727,
+        736,
+        1078,
+        1066
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Livia/15-wulin/expressions/12_犯困.png",
+      "bounds": [
+        1087,
+        736,
+        1440,
+        1066
+      ]
+    }
+  ],
+  "overlay": "characters/Livia/15-wulin/overlay.png",
+  "square": "characters/Livia/15-wulin/头像_方.png",
+  "circle": "characters/Livia/15-wulin/头像_圆.png",
+  "sheet": "characters/Livia/15-wulin/sheet.png"
+}

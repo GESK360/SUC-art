@@ -22,7 +22,7 @@ export function catalog(){
   if(p.dir!==dir)throw Error('路径变更后请重新制作 '+dir);
   entries.push(p);
  }
- // Keep the original lineup first, then group the six characters by episode.
+ // Keep the original lineup first, then group characters by episode.
  return entries.sort((a,b)=>(a.number||'').localeCompare(b.number||'')||a.role.localeCompare(b.role));
 }
 export const publicData=entries=>({repository:cfg.repository,defaultOutfit:cfg.defaultOutfit,entries:entries.map(({sha256,bounds,items,...p})=>({...p,items:(items||[]).map(({bounds,...item})=>item)}))});

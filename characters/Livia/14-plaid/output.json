@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Livia/14-plaid",
+  "episode": "characters/Livia/14-plaid",
+  "role": "Livia",
+  "costume": "格子衫",
+  "outfit": "格子衫",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷 · 老员工",
+  "number": "14A",
+  "portrait": "characters/Livia/14-plaid/master.png",
+  "sha256": "F547E402CC12B552A1D4704CA7DE4FBEF80095A60BAA87C5437B6294514120EA",
+  "atlases": [
+    "characters/Livia/14-plaid/atlas.png"
+  ],
+  "atlas": "characters/Livia/14-plaid/atlas.png",
+  "prompts": [
+    "characters/Livia/14-plaid/portrait.txt",
+    "characters/Livia/14-plaid/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Livia/14-plaid/expressions/01_常态.png",
+      "bounds": [
+        14,
+        12,
+        354,
+        333
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Livia/14-plaid/expressions/02_开心.png",
+      "bounds": [
+        377,
+        13,
+        715,
+        333
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Livia/14-plaid/expressions/03_得意.png",
+      "bounds": [
+        737,
+        13,
+        1078,
+        333
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Livia/14-plaid/expressions/04_生气.png",
+      "bounds": [
+        1101,
+        13,
+        1440,
+        333
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Livia/14-plaid/expressions/05_伤心.png",
+      "bounds": [
+        14,
+        375,
+        354,
+        695
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Livia/14-plaid/expressions/06_震惊.png",
+      "bounds": [
+        377,
+        374,
+        715,
+        695
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Livia/14-plaid/expressions/07_无语.png",
+      "bounds": [
+        738,
+        375,
+        1078,
+        695
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Livia/14-plaid/expressions/08_思考.png",
+      "bounds": [
+        1101,
+        371,
+        1440,
+        695
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Livia/14-plaid/expressions/09_流口水.png",
+      "bounds": [
+        14,
+        737,
+        354,
+        1057
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Livia/14-plaid/expressions/10_头顶铁盆.png",
+      "bounds": [
+        377,
+        735,
+        715,
+        1057
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Livia/14-plaid/expressions/11_尴尬地笑.png",
+      "bounds": [
+        738,
+        737,
+        1077,
+        1057
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Livia/14-plaid/expressions/12_犯困.png",
+      "bounds": [
+        1101,
+        737,
+        1440,
+        1057
+      ]
+    }
+  ],
+  "overlay": "characters/Livia/14-plaid/overlay.png",
+  "square": "characters/Livia/14-plaid/头像_方.png",
+  "circle": "characters/Livia/14-plaid/头像_圆.png",
+  "sheet": "characters/Livia/14-plaid/sheet.png"
+}

@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Elby/10-battle",
+  "episode": "characters/Elby/10-battle",
+  "role": "Elby",
+  "costume": "指挥官制服",
+  "outfit": "指挥官制服",
+  "theme": "纸上谈兵",
+  "title": "纸上谈兵",
+  "number": "10",
+  "portrait": "characters/Elby/10-battle/master.png",
+  "sha256": "E778B693B9F6DB5AE0CB431C27A74B5ECB073EDB330AE3522185412934663A98",
+  "atlases": [
+    "characters/Elby/10-battle/atlas.png"
+  ],
+  "atlas": "characters/Elby/10-battle/atlas.png",
+  "prompts": [
+    "characters/Elby/10-battle/portrait.txt",
+    "characters/Elby/10-battle/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Elby/10-battle/expressions/01_常态.png",
+      "bounds": [
+        9,
+        8,
+        366,
+        346
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Elby/10-battle/expressions/02_开心.png",
+      "bounds": [
+        367,
+        9,
+        723,
+        346
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Elby/10-battle/expressions/03_得意.png",
+      "bounds": [
+        724,
+        9,
+        1080,
+        346
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Elby/10-battle/expressions/04_生气.png",
+      "bounds": [
+        1084,
+        9,
+        1439,
+        346
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Elby/10-battle/expressions/05_伤心.png",
+      "bounds": [
+        10,
+        369,
+        366,
+        707
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Elby/10-battle/expressions/06_震惊.png",
+      "bounds": [
+        367,
+        369,
+        723,
+        705
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Elby/10-battle/expressions/07_无语.png",
+      "bounds": [
+        724,
+        369,
+        1081,
+        707
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Elby/10-battle/expressions/08_思考.png",
+      "bounds": [
+        1084,
+        368,
+        1439,
+        706
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Elby/10-battle/expressions/09_流口水.png",
+      "bounds": [
+        11,
+        733,
+        367,
+        1069
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Elby/10-battle/expressions/10_头顶铁盆.png",
+      "bounds": [
+        367,
+        730,
+        724,
+        1069
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Elby/10-battle/expressions/11_尴尬地笑.png",
+      "bounds": [
+        727,
+        733,
+        1081,
+        1069
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Elby/10-battle/expressions/12_犯困.png",
+      "bounds": [
+        1085,
+        735,
+        1440,
+        1069
+      ]
+    }
+  ],
+  "overlay": "characters/Elby/10-battle/overlay.png",
+  "square": "characters/Elby/10-battle/头像_方.png",
+  "circle": "characters/Elby/10-battle/头像_圆.png",
+  "sheet": "characters/Elby/10-battle/sheet.png"
+}

@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Livia/11-boomerang",
+  "episode": "characters/Livia/11-boomerang",
+  "role": "Livia",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "number": "11",
+  "portrait": "characters/Livia/11-boomerang/master.png",
+  "sha256": "6744FB4BE09A50F8EC65CBC04AC07FC140CB92434EEA795C645D69790F2622ED",
+  "atlases": [
+    "characters/Livia/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Livia/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Livia/11-boomerang/portrait.txt",
+    "characters/Livia/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Livia/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        16,
+        12,
+        355,
+        336
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Livia/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        377,
+        11,
+        717,
+        336
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Livia/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        740,
+        12,
+        1079,
+        336
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Livia/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        1102,
+        12,
+        1442,
+        336
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Livia/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        15,
+        373,
+        355,
+        698
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Livia/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        378,
+        374,
+        716,
+        698
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Livia/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        739,
+        373,
+        1079,
+        698
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Livia/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        1103,
+        374,
+        1441,
+        698
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Livia/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        15,
+        736,
+        355,
+        1060
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Livia/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        379,
+        735,
+        715,
+        1060
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Livia/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        740,
+        736,
+        1079,
+        1060
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Livia/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        1103,
+        736,
+        1441,
+        1060
+      ]
+    }
+  ],
+  "overlay": "characters/Livia/11-boomerang/overlay.png",
+  "square": "characters/Livia/11-boomerang/头像_方.png",
+  "circle": "characters/Livia/11-boomerang/头像_圆.png",
+  "sheet": "characters/Livia/11-boomerang/sheet.png"
+}

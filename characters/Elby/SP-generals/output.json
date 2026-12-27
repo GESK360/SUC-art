@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Elby/SP-generals",
+  "episode": "characters/Elby/SP-generals",
+  "role": "Elby",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀 · 特别篇",
+  "number": "SP",
+  "portrait": "characters/Elby/SP-generals/master.png",
+  "sha256": "FD41465493BBD886DE6BB14ACC3DF919D1E50F191F62E54E9B0FF0E1D4255DAA",
+  "atlases": [
+    "characters/Elby/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Elby/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Elby/SP-generals/portrait.txt",
+    "characters/Elby/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Elby/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        7,
+        8,
+        355,
+        333
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Elby/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        369,
+        8,
+        717,
+        333
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Elby/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        731,
+        8,
+        1079,
+        333
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Elby/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        1093,
+        8,
+        1441,
+        333
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Elby/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        7,
+        371,
+        355,
+        696
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Elby/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        369,
+        371,
+        717,
+        696
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Elby/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        730,
+        371,
+        1079,
+        696
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Elby/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        1093,
+        371,
+        1441,
+        696
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Elby/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        7,
+        733,
+        355,
+        1058
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Elby/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        369,
+        733,
+        717,
+        1058
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Elby/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        731,
+        733,
+        1079,
+        1058
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Elby/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        1093,
+        733,
+        1441,
+        1058
+      ]
+    }
+  ],
+  "overlay": "characters/Elby/SP-generals/overlay.png",
+  "square": "characters/Elby/SP-generals/头像_方.png",
+  "circle": "characters/Elby/SP-generals/头像_圆.png",
+  "sheet": "characters/Elby/SP-generals/sheet.png"
+}
