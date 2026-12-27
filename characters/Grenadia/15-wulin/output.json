@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Grenadia/15-wulin",
+  "episode": "characters/Grenadia/15-wulin",
+  "role": "Grenadia",
+  "costume": "武侠服",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "title": "武林大会",
+  "number": "15",
+  "portrait": "characters/Grenadia/15-wulin/master.png",
+  "sha256": "AF8D999D04C1800410A14C9033323D0F74C2B93295D5765AF558D3BA81082850",
+  "atlases": [
+    "characters/Grenadia/15-wulin/atlas.png"
+  ],
+  "atlas": "characters/Grenadia/15-wulin/atlas.png",
+  "prompts": [
+    "characters/Grenadia/15-wulin/portrait.txt",
+    "characters/Grenadia/15-wulin/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grenadia/15-wulin/expressions/01_常态.png",
+      "bounds": [
+        54,
+        9,
+        346,
+        332
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grenadia/15-wulin/expressions/02_开心.png",
+      "bounds": [
+        404,
+        10,
+        698,
+        333
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grenadia/15-wulin/expressions/03_得意.png",
+      "bounds": [
+        756,
+        10,
+        1049,
+        332
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grenadia/15-wulin/expressions/04_生气.png",
+      "bounds": [
+        1110,
+        10,
+        1404,
+        332
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grenadia/15-wulin/expressions/05_伤心.png",
+      "bounds": [
+        55,
+        371,
+        345,
+        694
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grenadia/15-wulin/expressions/06_震惊.png",
+      "bounds": [
+        401,
+        371,
+        695,
+        694
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grenadia/15-wulin/expressions/07_无语.png",
+      "bounds": [
+        757,
+        372,
+        1049,
+        694
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grenadia/15-wulin/expressions/08_思考.png",
+      "bounds": [
+        1111,
+        371,
+        1404,
+        694
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grenadia/15-wulin/expressions/09_流口水.png",
+      "bounds": [
+        54,
+        734,
+        345,
+        1057
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grenadia/15-wulin/expressions/10_头顶铁盆.png",
+      "bounds": [
+        403,
+        735,
+        697,
+        1057
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grenadia/15-wulin/expressions/11_尴尬地笑.png",
+      "bounds": [
+        755,
+        735,
+        1050,
+        1058
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grenadia/15-wulin/expressions/12_犯困.png",
+      "bounds": [
+        1109,
+        734,
+        1405,
+        1057
+      ]
+    }
+  ],
+  "overlay": "characters/Grenadia/15-wulin/overlay.png",
+  "square": "characters/Grenadia/15-wulin/头像_方.png",
+  "circle": "characters/Grenadia/15-wulin/头像_圆.png",
+  "sheet": "characters/Grenadia/15-wulin/sheet.png"
+}

@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Ako/13-soccer",
+  "episode": "characters/Ako/13-soccer",
+  "role": "Ako",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "number": "13",
+  "portrait": "characters/Ako/13-soccer/master.png",
+  "sha256": "632257AD412FE4F0BF92F2DEDFC20DB1533454F095B61DFDFB971ECF16C34E50",
+  "atlases": [
+    "characters/Ako/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Ako/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Ako/13-soccer/portrait.txt",
+    "characters/Ako/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Ako/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        45,
+        7,
+        333,
+        343
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Ako/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        405,
+        7,
+        692,
+        343
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Ako/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        763,
+        7,
+        1050,
+        343
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Ako/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        1119,
+        7,
+        1407,
+        343
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Ako/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        45,
+        371,
+        334,
+        705
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Ako/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        404,
+        371,
+        692,
+        705
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Ako/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        763,
+        371,
+        1051,
+        705
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Ako/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        1128,
+        369,
+        1416,
+        705
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Ako/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        45,
+        732,
+        333,
+        1068
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Ako/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        404,
+        745,
+        692,
+        1068
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Ako/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        763,
+        732,
+        1051,
+        1068
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Ako/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        1119,
+        733,
+        1409,
+        1068
+      ]
+    }
+  ],
+  "overlay": "characters/Ako/13-soccer/overlay.png",
+  "square": "characters/Ako/13-soccer/头像_方.png",
+  "circle": "characters/Ako/13-soccer/头像_圆.png",
+  "sheet": "characters/Ako/13-soccer/sheet.png"
+}

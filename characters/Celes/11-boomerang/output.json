@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Celes/11-boomerang",
+  "episode": "characters/Celes/11-boomerang",
+  "role": "Celes",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "number": "11",
+  "portrait": "characters/Celes/11-boomerang/master.png",
+  "sha256": "FBCB86BF01C41AA4F3896AC7E4C669F747A17A9C603905A1794719406771AB69",
+  "atlases": [
+    "characters/Celes/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Celes/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Celes/11-boomerang/portrait.txt",
+    "characters/Celes/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Celes/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        50,
+        6,
+        340,
+        340
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Celes/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        407,
+        6,
+        694,
+        340
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Celes/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        762,
+        6,
+        1049,
+        340
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Celes/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        1113,
+        6,
+        1405,
+        340
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Celes/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        47,
+        369,
+        344,
+        703
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Celes/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        410,
+        369,
+        695,
+        703
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Celes/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        762,
+        369,
+        1053,
+        703
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Celes/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        1118,
+        369,
+        1413,
+        703
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Celes/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        52,
+        733,
+        341,
+        1068
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Celes/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        402,
+        741,
+        697,
+        1068
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Celes/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        761,
+        733,
+        1059,
+        1068
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Celes/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        1115,
+        733,
+        1415,
+        1068
+      ]
+    }
+  ],
+  "overlay": "characters/Celes/11-boomerang/overlay.png",
+  "square": "characters/Celes/11-boomerang/头像_方.png",
+  "circle": "characters/Celes/11-boomerang/头像_圆.png",
+  "sheet": "characters/Celes/11-boomerang/sheet.png"
+}

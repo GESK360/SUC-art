@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Grenadia/14-suit",
+  "episode": "characters/Grenadia/14-suit",
+  "role": "Grenadia",
+  "costume": "西装",
+  "outfit": "西装",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷 · 新人",
+  "number": "14B",
+  "portrait": "characters/Grenadia/14-suit/master.png",
+  "sha256": "58EB06374E3F64961DEE4B4420D96FB7F0EEF9E1A29ECB9C979471C83769BB05",
+  "atlases": [
+    "characters/Grenadia/14-suit/atlas.png"
+  ],
+  "atlas": "characters/Grenadia/14-suit/atlas.png",
+  "prompts": [
+    "characters/Grenadia/14-suit/portrait.txt",
+    "characters/Grenadia/14-suit/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grenadia/14-suit/expressions/01_常态.png",
+      "bounds": [
+        57,
+        8,
+        324,
+        321
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grenadia/14-suit/expressions/02_开心.png",
+      "bounds": [
+        415,
+        7,
+        680,
+        321
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grenadia/14-suit/expressions/03_得意.png",
+      "bounds": [
+        773,
+        8,
+        1038,
+        321
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grenadia/14-suit/expressions/04_生气.png",
+      "bounds": [
+        1130,
+        8,
+        1397,
+        321
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grenadia/14-suit/expressions/05_伤心.png",
+      "bounds": [
+        57,
+        372,
+        324,
+        686
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grenadia/14-suit/expressions/06_震惊.png",
+      "bounds": [
+        416,
+        372,
+        681,
+        686
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grenadia/14-suit/expressions/07_无语.png",
+      "bounds": [
+        773,
+        373,
+        1039,
+        686
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grenadia/14-suit/expressions/08_思考.png",
+      "bounds": [
+        1130,
+        373,
+        1398,
+        686
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grenadia/14-suit/expressions/09_流口水.png",
+      "bounds": [
+        58,
+        739,
+        324,
+        1051
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grenadia/14-suit/expressions/10_头顶铁盆.png",
+      "bounds": [
+        413,
+        733,
+        683,
+        1051
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grenadia/14-suit/expressions/11_尴尬地笑.png",
+      "bounds": [
+        773,
+        740,
+        1039,
+        1052
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grenadia/14-suit/expressions/12_犯困.png",
+      "bounds": [
+        1131,
+        741,
+        1400,
+        1052
+      ]
+    }
+  ],
+  "overlay": "characters/Grenadia/14-suit/overlay.png",
+  "square": "characters/Grenadia/14-suit/头像_方.png",
+  "circle": "characters/Grenadia/14-suit/头像_圆.png",
+  "sheet": "characters/Grenadia/14-suit/sheet.png"
+}

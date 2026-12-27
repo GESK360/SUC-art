@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Mil/14-suit",
+  "episode": "characters/Mil/14-suit",
+  "role": "Mil",
+  "costume": "西装",
+  "outfit": "西装",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷 · 新人",
+  "number": "14B",
+  "portrait": "characters/Mil/14-suit/master.png",
+  "sha256": "6D355EAD99D4F0F0B76FCE0C233DF332AC57518A5409BD3C03294D1735EBB259",
+  "atlases": [
+    "characters/Mil/14-suit/atlas.png"
+  ],
+  "atlas": "characters/Mil/14-suit/atlas.png",
+  "prompts": [
+    "characters/Mil/14-suit/portrait.txt",
+    "characters/Mil/14-suit/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Mil/14-suit/expressions/01_常态.png",
+      "bounds": [
+        24,
+        4,
+        338,
+        331
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Mil/14-suit/expressions/02_开心.png",
+      "bounds": [
+        386,
+        4,
+        700,
+        331
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Mil/14-suit/expressions/03_得意.png",
+      "bounds": [
+        748,
+        4,
+        1062,
+        331
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Mil/14-suit/expressions/04_生气.png",
+      "bounds": [
+        1110,
+        4,
+        1424,
+        331
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Mil/14-suit/expressions/05_伤心.png",
+      "bounds": [
+        24,
+        366,
+        338,
+        694
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Mil/14-suit/expressions/06_震惊.png",
+      "bounds": [
+        386,
+        366,
+        700,
+        694
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Mil/14-suit/expressions/07_无语.png",
+      "bounds": [
+        748,
+        366,
+        1063,
+        694
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Mil/14-suit/expressions/08_思考.png",
+      "bounds": [
+        1116,
+        366,
+        1420,
+        694
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Mil/14-suit/expressions/09_流口水.png",
+      "bounds": [
+        24,
+        728,
+        338,
+        1056
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Mil/14-suit/expressions/10_头顶铁盆.png",
+      "bounds": [
+        386,
+        741,
+        700,
+        1056
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Mil/14-suit/expressions/11_尴尬地笑.png",
+      "bounds": [
+        748,
+        728,
+        1063,
+        1056
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Mil/14-suit/expressions/12_犯困.png",
+      "bounds": [
+        1110,
+        728,
+        1424,
+        1056
+      ]
+    }
+  ],
+  "overlay": "characters/Mil/14-suit/overlay.png",
+  "square": "characters/Mil/14-suit/头像_方.png",
+  "circle": "characters/Mil/14-suit/头像_圆.png",
+  "sheet": "characters/Mil/14-suit/sheet.png"
+}

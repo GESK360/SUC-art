@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Sera/13-soccer",
+  "episode": "characters/Sera/13-soccer",
+  "role": "Sera",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "number": "13",
+  "portrait": "characters/Sera/13-soccer/master.png",
+  "sha256": "F15C2C0981E6A261DB80DAD3461D3A0AB2D76081A15C38A5566614583EF78932",
+  "atlases": [
+    "characters/Sera/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Sera/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Sera/13-soccer/portrait.txt",
+    "characters/Sera/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Sera/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        71,
+        2,
+        324,
+        344
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Sera/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        423,
+        3,
+        677,
+        344
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Sera/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        775,
+        2,
+        1029,
+        344
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Sera/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        1126,
+        2,
+        1379,
+        344
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Sera/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        71,
+        365,
+        325,
+        706
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Sera/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        423,
+        365,
+        678,
+        705
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Sera/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        774,
+        365,
+        1033,
+        705
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Sera/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        1133,
+        364,
+        1393,
+        705
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Sera/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        72,
+        726,
+        330,
+        1068
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Sera/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        424,
+        748,
+        680,
+        1068
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Sera/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        776,
+        726,
+        1033,
+        1068
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Sera/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        1129,
+        726,
+        1390,
+        1068
+      ]
+    }
+  ],
+  "overlay": "characters/Sera/13-soccer/overlay.png",
+  "square": "characters/Sera/13-soccer/头像_方.png",
+  "circle": "characters/Sera/13-soccer/头像_圆.png",
+  "sheet": "characters/Sera/13-soccer/sheet.png"
+}

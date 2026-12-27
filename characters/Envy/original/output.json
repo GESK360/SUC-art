@@ -8,12 +8,150 @@
   "title": "原版",
   "portrait": "characters/Envy/original/master.jpeg",
   "sha256": "79FA3B2C17DFC920ED549204CB0CA331ABF9586B36F3CEB561060DE71AF3C217",
-  "portraitOnly": true,
-  "atlases": [],
+  "atlases": [
+    "characters/Envy/original/atlas.png"
+  ],
+  "atlas": "characters/Envy/original/atlas.png",
   "prompts": [
     "characters/Envy/original/portrait.txt",
     "characters/Envy/original/atlas.txt"
   ],
   "size": 768,
-  "items": []
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Envy/original/expressions/01_常态.png",
+      "bounds": [
+        32,
+        5,
+        343,
+        347
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Envy/original/expressions/02_开心.png",
+      "bounds": [
+        394,
+        5,
+        705,
+        347
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Envy/original/expressions/03_得意.png",
+      "bounds": [
+        756,
+        5,
+        1067,
+        347
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Envy/original/expressions/04_生气.png",
+      "bounds": [
+        1118,
+        5,
+        1429,
+        347
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Envy/original/expressions/05_伤心.png",
+      "bounds": [
+        32,
+        368,
+        343,
+        710
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Envy/original/expressions/06_震惊.png",
+      "bounds": [
+        394,
+        368,
+        705,
+        710
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Envy/original/expressions/07_无语.png",
+      "bounds": [
+        756,
+        368,
+        1067,
+        710
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Envy/original/expressions/08_思考.png",
+      "bounds": [
+        1118,
+        368,
+        1436,
+        710
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Envy/original/expressions/09_流口水.png",
+      "bounds": [
+        32,
+        731,
+        342,
+        1072
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Envy/original/expressions/10_头顶铁盆.png",
+      "bounds": [
+        394,
+        733,
+        705,
+        1072
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Envy/original/expressions/11_尴尬地笑.png",
+      "bounds": [
+        756,
+        730,
+        1067,
+        1072
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Envy/original/expressions/12_犯困.png",
+      "bounds": [
+        1118,
+        730,
+        1429,
+        1072
+      ]
+    }
+  ],
+  "square": "characters/Envy/original/头像_方.png",
+  "circle": "characters/Envy/original/头像_圆.png",
+  "sheet": "characters/Envy/original/sheet.png"
 }

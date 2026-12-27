@@ -8,12 +8,150 @@
   "title": "原版",
   "portrait": "characters/Grenadia/original/master.jpeg",
   "sha256": "7E04A1AB0018566604D90DF73CEE1A397E32A258234D20956704145EB4A62D0A",
-  "portraitOnly": true,
-  "atlases": [],
+  "atlases": [
+    "characters/Grenadia/original/atlas.png"
+  ],
+  "atlas": "characters/Grenadia/original/atlas.png",
   "prompts": [
     "characters/Grenadia/original/portrait.txt",
     "characters/Grenadia/original/atlas.txt"
   ],
   "size": 768,
-  "items": []
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grenadia/original/expressions/01_常态.png",
+      "bounds": [
+        71,
+        9,
+        345,
+        351
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grenadia/original/expressions/02_开心.png",
+      "bounds": [
+        421,
+        9,
+        691,
+        351
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grenadia/original/expressions/03_得意.png",
+      "bounds": [
+        763,
+        9,
+        1034,
+        350
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grenadia/original/expressions/04_生气.png",
+      "bounds": [
+        1105,
+        10,
+        1373,
+        350
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grenadia/original/expressions/05_伤心.png",
+      "bounds": [
+        72,
+        369,
+        345,
+        713
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grenadia/original/expressions/06_震惊.png",
+      "bounds": [
+        417,
+        369,
+        694,
+        713
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grenadia/original/expressions/07_无语.png",
+      "bounds": [
+        762,
+        369,
+        1037,
+        713
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grenadia/original/expressions/08_思考.png",
+      "bounds": [
+        1106,
+        370,
+        1381,
+        712
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grenadia/original/expressions/09_流口水.png",
+      "bounds": [
+        72,
+        732,
+        343,
+        1075
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grenadia/original/expressions/10_头顶铁盆.png",
+      "bounds": [
+        417,
+        732,
+        691,
+        1075
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grenadia/original/expressions/11_尴尬地笑.png",
+      "bounds": [
+        763,
+        733,
+        1040,
+        1075
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grenadia/original/expressions/12_犯困.png",
+      "bounds": [
+        1109,
+        733,
+        1382,
+        1075
+      ]
+    }
+  ],
+  "square": "characters/Grenadia/original/头像_方.png",
+  "circle": "characters/Grenadia/original/头像_圆.png",
+  "sheet": "characters/Grenadia/original/sheet.png"
 }

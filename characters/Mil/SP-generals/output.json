@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Mil/SP-generals",
+  "episode": "characters/Mil/SP-generals",
+  "role": "Mil",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀 · 特别篇",
+  "number": "SP",
+  "portrait": "characters/Mil/SP-generals/master.png",
+  "sha256": "801663C0607FC5D13C8FA779C541EA93C0DDFF789B8F15DB8CF8C693745B535F",
+  "atlases": [
+    "characters/Mil/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Mil/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Mil/SP-generals/portrait.txt",
+    "characters/Mil/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Mil/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        10,
+        3,
+        355,
+        334
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Mil/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        372,
+        3,
+        717,
+        334
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Mil/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        734,
+        3,
+        1079,
+        334
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Mil/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        1096,
+        3,
+        1441,
+        334
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Mil/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        10,
+        366,
+        355,
+        696
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Mil/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        372,
+        366,
+        717,
+        696
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Mil/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        734,
+        366,
+        1079,
+        696
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Mil/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        1096,
+        366,
+        1441,
+        696
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Mil/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        10,
+        727,
+        355,
+        1059
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Mil/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        372,
+        736,
+        717,
+        1059
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Mil/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        734,
+        728,
+        1079,
+        1059
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Mil/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        1096,
+        727,
+        1441,
+        1059
+      ]
+    }
+  ],
+  "overlay": "characters/Mil/SP-generals/overlay.png",
+  "square": "characters/Mil/SP-generals/头像_方.png",
+  "circle": "characters/Mil/SP-generals/头像_圆.png",
+  "sheet": "characters/Mil/SP-generals/sheet.png"
+}

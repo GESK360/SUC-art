@@ -8,12 +8,151 @@
   "title": "原版",
   "portrait": "characters/Celes/original/master.png",
   "sha256": "8F91522F03AEC9EF70AA005EA970910AB3123F1B786CD638FB8ABC2A53D43DD2",
-  "portraitOnly": true,
-  "atlases": [],
+  "atlases": [
+    "characters/Celes/original/atlas.png"
+  ],
+  "atlas": "characters/Celes/original/atlas.png",
   "prompts": [
     "characters/Celes/original/portrait.txt",
     "characters/Celes/original/atlas.txt"
   ],
   "size": 768,
-  "items": []
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Celes/original/expressions/01_常态.png",
+      "bounds": [
+        62,
+        0,
+        328,
+        339
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Celes/original/expressions/02_开心.png",
+      "bounds": [
+        425,
+        0,
+        690,
+        339
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Celes/original/expressions/03_得意.png",
+      "bounds": [
+        786,
+        1,
+        1052,
+        339
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Celes/original/expressions/04_生气.png",
+      "bounds": [
+        1149,
+        0,
+        1414,
+        339
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Celes/original/expressions/05_伤心.png",
+      "bounds": [
+        63,
+        363,
+        328,
+        701
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Celes/original/expressions/06_震惊.png",
+      "bounds": [
+        424,
+        363,
+        690,
+        701
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Celes/original/expressions/07_无语.png",
+      "bounds": [
+        787,
+        363,
+        1052,
+        701
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Celes/original/expressions/08_思考.png",
+      "bounds": [
+        1149,
+        363,
+        1414,
+        701
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Celes/original/expressions/09_流口水.png",
+      "bounds": [
+        62,
+        726,
+        328,
+        1063
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Celes/original/expressions/10_头顶铁盆.png",
+      "bounds": [
+        425,
+        732,
+        690,
+        1063
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Celes/original/expressions/11_尴尬地笑.png",
+      "bounds": [
+        787,
+        725,
+        1052,
+        1063
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Celes/original/expressions/12_犯困.png",
+      "bounds": [
+        1149,
+        725,
+        1414,
+        1063
+      ]
+    }
+  ],
+  "overlay": "characters/Celes/original/overlay.png",
+  "square": "characters/Celes/original/头像_方.png",
+  "circle": "characters/Celes/original/头像_圆.png",
+  "sheet": "characters/Celes/original/sheet.png"
 }

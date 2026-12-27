@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Ako/12-team",
+  "episode": "characters/Ako/12-team",
+  "role": "Ako",
+  "costume": "战队制服",
+  "outfit": "战队制服",
+  "theme": "回旋镖团队赛",
+  "title": "回旋镖团队赛",
+  "number": "12",
+  "portrait": "characters/Ako/12-team/master.png",
+  "sha256": "050994C6AA735B2018803C8CF98E4E15E80BAA18B15983C2F1DAD8E8C7929DBE",
+  "atlases": [
+    "characters/Ako/12-team/atlas.png"
+  ],
+  "atlas": "characters/Ako/12-team/atlas.png",
+  "prompts": [
+    "characters/Ako/12-team/portrait.txt",
+    "characters/Ako/12-team/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Ako/12-team/expressions/01_常态.png",
+      "bounds": [
+        38,
+        0,
+        326,
+        345
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Ako/12-team/expressions/02_开心.png",
+      "bounds": [
+        400,
+        0,
+        688,
+        345
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Ako/12-team/expressions/03_得意.png",
+      "bounds": [
+        762,
+        1,
+        1050,
+        345
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Ako/12-team/expressions/04_生气.png",
+      "bounds": [
+        1124,
+        0,
+        1412,
+        345
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Ako/12-team/expressions/05_伤心.png",
+      "bounds": [
+        38,
+        363,
+        326,
+        708
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Ako/12-team/expressions/06_震惊.png",
+      "bounds": [
+        400,
+        363,
+        688,
+        709
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Ako/12-team/expressions/07_无语.png",
+      "bounds": [
+        762,
+        363,
+        1050,
+        708
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Ako/12-team/expressions/08_思考.png",
+      "bounds": [
+        1122,
+        363,
+        1412,
+        709
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Ako/12-team/expressions/09_流口水.png",
+      "bounds": [
+        38,
+        726,
+        326,
+        1070
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Ako/12-team/expressions/10_头顶铁盆.png",
+      "bounds": [
+        400,
+        742,
+        688,
+        1070
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Ako/12-team/expressions/11_尴尬地笑.png",
+      "bounds": [
+        762,
+        726,
+        1050,
+        1070
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Ako/12-team/expressions/12_犯困.png",
+      "bounds": [
+        1124,
+        725,
+        1412,
+        1070
+      ]
+    }
+  ],
+  "overlay": "characters/Ako/12-team/overlay.png",
+  "square": "characters/Ako/12-team/头像_方.png",
+  "circle": "characters/Ako/12-team/头像_圆.png",
+  "sheet": "characters/Ako/12-team/sheet.png"
+}

@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Mil/11-boomerang",
+  "episode": "characters/Mil/11-boomerang",
+  "role": "Mil",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "number": "11",
+  "portrait": "characters/Mil/11-boomerang/master.png",
+  "sha256": "27469CE8853AC19EE66CCF6474E51B3FABA85FC1CF23925B94F3692DE42216FF",
+  "atlases": [
+    "characters/Mil/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Mil/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Mil/11-boomerang/portrait.txt",
+    "characters/Mil/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Mil/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        33,
+        7,
+        328,
+        334
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Mil/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        395,
+        7,
+        690,
+        334
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Mil/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        756,
+        7,
+        1052,
+        334
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Mil/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        1119,
+        7,
+        1414,
+        334
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Mil/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        32,
+        370,
+        328,
+        696
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Mil/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        395,
+        370,
+        691,
+        696
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Mil/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        756,
+        370,
+        1052,
+        696
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Mil/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        1120,
+        370,
+        1419,
+        695
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Mil/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        33,
+        732,
+        328,
+        1057
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Mil/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        395,
+        745,
+        690,
+        1057
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Mil/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        757,
+        732,
+        1052,
+        1058
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Mil/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        1119,
+        732,
+        1414,
+        1058
+      ]
+    }
+  ],
+  "overlay": "characters/Mil/11-boomerang/overlay.png",
+  "square": "characters/Mil/11-boomerang/头像_方.png",
+  "circle": "characters/Mil/11-boomerang/头像_圆.png",
+  "sheet": "characters/Mil/11-boomerang/sheet.png"
+}

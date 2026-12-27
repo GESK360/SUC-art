@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Celes/10-battle",
+  "episode": "characters/Celes/10-battle",
+  "role": "Celes",
+  "costume": "指挥官制服",
+  "outfit": "指挥官制服",
+  "theme": "纸上谈兵",
+  "title": "纸上谈兵",
+  "number": "10",
+  "portrait": "characters/Celes/10-battle/master.png",
+  "sha256": "C7975B08C9E5B9CD1AF0054F77EF011FDF30248B69689B877F0A24535F51400A",
+  "atlases": [
+    "characters/Celes/10-battle/atlas.png"
+  ],
+  "atlas": "characters/Celes/10-battle/atlas.png",
+  "prompts": [
+    "characters/Celes/10-battle/portrait.txt",
+    "characters/Celes/10-battle/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Celes/10-battle/expressions/01_常态.png",
+      "bounds": [
+        54,
+        4,
+        330,
+        338
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Celes/10-battle/expressions/02_开心.png",
+      "bounds": [
+        415,
+        4,
+        692,
+        338
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Celes/10-battle/expressions/03_得意.png",
+      "bounds": [
+        778,
+        4,
+        1054,
+        338
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Celes/10-battle/expressions/04_生气.png",
+      "bounds": [
+        1140,
+        4,
+        1416,
+        338
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Celes/10-battle/expressions/05_伤心.png",
+      "bounds": [
+        54,
+        367,
+        330,
+        699
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Celes/10-battle/expressions/06_震惊.png",
+      "bounds": [
+        415,
+        367,
+        692,
+        700
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Celes/10-battle/expressions/07_无语.png",
+      "bounds": [
+        778,
+        367,
+        1054,
+        700
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Celes/10-battle/expressions/08_思考.png",
+      "bounds": [
+        1140,
+        367,
+        1416,
+        700
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Celes/10-battle/expressions/09_流口水.png",
+      "bounds": [
+        54,
+        729,
+        330,
+        1062
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Celes/10-battle/expressions/10_头顶铁盆.png",
+      "bounds": [
+        416,
+        731,
+        692,
+        1062
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Celes/10-battle/expressions/11_尴尬地笑.png",
+      "bounds": [
+        778,
+        729,
+        1054,
+        1062
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Celes/10-battle/expressions/12_犯困.png",
+      "bounds": [
+        1140,
+        729,
+        1416,
+        1062
+      ]
+    }
+  ],
+  "overlay": "characters/Celes/10-battle/overlay.png",
+  "square": "characters/Celes/10-battle/头像_方.png",
+  "circle": "characters/Celes/10-battle/头像_圆.png",
+  "sheet": "characters/Celes/10-battle/sheet.png"
+}

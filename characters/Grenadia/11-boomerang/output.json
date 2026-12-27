@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Grenadia/11-boomerang",
+  "episode": "characters/Grenadia/11-boomerang",
+  "role": "Grenadia",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "number": "11",
+  "portrait": "characters/Grenadia/11-boomerang/master.png",
+  "sha256": "DC2AF2E8B08850BEF1BCA766D5973F26F58219371021749E43F7995D29D2076C",
+  "atlases": [
+    "characters/Grenadia/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Grenadia/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Grenadia/11-boomerang/portrait.txt",
+    "characters/Grenadia/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grenadia/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        50,
+        13,
+        330,
+        328
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grenadia/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        408,
+        14,
+        687,
+        328
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grenadia/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        765,
+        13,
+        1044,
+        328
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grenadia/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        1122,
+        13,
+        1401,
+        328
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grenadia/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        51,
+        379,
+        330,
+        693
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grenadia/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        407,
+        380,
+        686,
+        693
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grenadia/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        765,
+        380,
+        1043,
+        693
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grenadia/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        1122,
+        380,
+        1405,
+        693
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grenadia/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        52,
+        741,
+        331,
+        1056
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grenadia/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        408,
+        749,
+        687,
+        1056
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grenadia/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        766,
+        742,
+        1044,
+        1056
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grenadia/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        1123,
+        742,
+        1405,
+        1056
+      ]
+    }
+  ],
+  "overlay": "characters/Grenadia/11-boomerang/overlay.png",
+  "square": "characters/Grenadia/11-boomerang/头像_方.png",
+  "circle": "characters/Grenadia/11-boomerang/头像_圆.png",
+  "sheet": "characters/Grenadia/11-boomerang/sheet.png"
+}

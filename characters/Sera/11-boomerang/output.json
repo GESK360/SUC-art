@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Sera/11-boomerang",
+  "episode": "characters/Sera/11-boomerang",
+  "role": "Sera",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "number": "11",
+  "portrait": "characters/Sera/11-boomerang/master.png",
+  "sha256": "5681F0A3A35FBE5335F8635B64289C831F39877C80D7C4E42877EC5D4FEA1BA7",
+  "atlases": [
+    "characters/Sera/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Sera/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Sera/11-boomerang/portrait.txt",
+    "characters/Sera/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Sera/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        83,
+        4,
+        326,
+        333
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Sera/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        434,
+        4,
+        677,
+        333
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Sera/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        787,
+        4,
+        1034,
+        333
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Sera/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        1137,
+        4,
+        1382,
+        333
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Sera/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        84,
+        369,
+        330,
+        696
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Sera/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        432,
+        369,
+        679,
+        696
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Sera/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        784,
+        369,
+        1037,
+        696
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Sera/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        1138,
+        369,
+        1396,
+        696
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Sera/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        82,
+        730,
+        334,
+        1063
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Sera/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        430,
+        730,
+        681,
+        1063
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Sera/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        784,
+        731,
+        1034,
+        1064
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Sera/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        1135,
+        730,
+        1391,
+        1064
+      ]
+    }
+  ],
+  "overlay": "characters/Sera/11-boomerang/overlay.png",
+  "square": "characters/Sera/11-boomerang/头像_方.png",
+  "circle": "characters/Sera/11-boomerang/头像_圆.png",
+  "sheet": "characters/Sera/11-boomerang/sheet.png"
+}

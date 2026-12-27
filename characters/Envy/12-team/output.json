@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Envy/12-team",
+  "episode": "characters/Envy/12-team",
+  "role": "Envy",
+  "costume": "战队制服",
+  "outfit": "战队制服",
+  "theme": "回旋镖团队赛",
+  "title": "回旋镖团队赛",
+  "number": "12",
+  "portrait": "characters/Envy/12-team/master.png",
+  "sha256": "65F8F03283C2FBD627E96B370725484135375E6B94F62A111094659B6156F763",
+  "atlases": [
+    "characters/Envy/12-team/atlas.png"
+  ],
+  "atlas": "characters/Envy/12-team/atlas.png",
+  "prompts": [
+    "characters/Envy/12-team/portrait.txt",
+    "characters/Envy/12-team/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Envy/12-team/expressions/01_常态.png",
+      "bounds": [
+        28,
+        2,
+        334,
+        340
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Envy/12-team/expressions/02_开心.png",
+      "bounds": [
+        391,
+        2,
+        696,
+        340
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Envy/12-team/expressions/03_得意.png",
+      "bounds": [
+        753,
+        2,
+        1058,
+        340
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Envy/12-team/expressions/04_生气.png",
+      "bounds": [
+        1115,
+        2,
+        1420,
+        340
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Envy/12-team/expressions/05_伤心.png",
+      "bounds": [
+        28,
+        364,
+        334,
+        702
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Envy/12-team/expressions/06_震惊.png",
+      "bounds": [
+        390,
+        364,
+        696,
+        702
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Envy/12-team/expressions/07_无语.png",
+      "bounds": [
+        752,
+        364,
+        1058,
+        702
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Envy/12-team/expressions/08_思考.png",
+      "bounds": [
+        1115,
+        365,
+        1419,
+        702
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Envy/12-team/expressions/09_流口水.png",
+      "bounds": [
+        28,
+        727,
+        334,
+        1065
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Envy/12-team/expressions/10_头顶铁盆.png",
+      "bounds": [
+        390,
+        730,
+        696,
+        1066
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Envy/12-team/expressions/11_尴尬地笑.png",
+      "bounds": [
+        752,
+        727,
+        1058,
+        1066
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Envy/12-team/expressions/12_犯困.png",
+      "bounds": [
+        1115,
+        727,
+        1420,
+        1066
+      ]
+    }
+  ],
+  "overlay": "characters/Envy/12-team/overlay.png",
+  "square": "characters/Envy/12-team/头像_方.png",
+  "circle": "characters/Envy/12-team/头像_圆.png",
+  "sheet": "characters/Envy/12-team/sheet.png"
+}

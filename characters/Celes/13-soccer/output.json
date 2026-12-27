@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Celes/13-soccer",
+  "episode": "characters/Celes/13-soccer",
+  "role": "Celes",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "number": "13",
+  "portrait": "characters/Celes/13-soccer/master.png",
+  "sha256": "A24BAAA5E05791328873CD7D775D2125E49C49E19A64F9C3DF829F5E405629D8",
+  "atlases": [
+    "characters/Celes/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Celes/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Celes/13-soccer/portrait.txt",
+    "characters/Celes/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Celes/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        53,
+        3,
+        341,
+        333
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Celes/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        415,
+        3,
+        704,
+        333
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Celes/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        777,
+        3,
+        1066,
+        333
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Celes/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        1139,
+        2,
+        1427,
+        333
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Celes/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        53,
+        367,
+        342,
+        695
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Celes/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        414,
+        367,
+        705,
+        695
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Celes/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        776,
+        367,
+        1066,
+        695
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Celes/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        1140,
+        367,
+        1430,
+        695
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Celes/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        53,
+        729,
+        343,
+        1057
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Celes/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        411,
+        740,
+        704,
+        1057
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Celes/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        777,
+        729,
+        1066,
+        1057
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Celes/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        1140,
+        729,
+        1428,
+        1057
+      ]
+    }
+  ],
+  "overlay": "characters/Celes/13-soccer/overlay.png",
+  "square": "characters/Celes/13-soccer/头像_方.png",
+  "circle": "characters/Celes/13-soccer/头像_圆.png",
+  "sheet": "characters/Celes/13-soccer/sheet.png"
+}

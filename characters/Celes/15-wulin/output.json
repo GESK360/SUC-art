@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Celes/15-wulin",
+  "episode": "characters/Celes/15-wulin",
+  "role": "Celes",
+  "costume": "武侠服",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "title": "武林大会",
+  "number": "15",
+  "portrait": "characters/Celes/15-wulin/master.png",
+  "sha256": "2C0FD81F255969F8DA6A80CFE2EF26F83C5D714328C6C91671632A5EC0739B66",
+  "atlases": [
+    "characters/Celes/15-wulin/atlas.png"
+  ],
+  "atlas": "characters/Celes/15-wulin/atlas.png",
+  "prompts": [
+    "characters/Celes/15-wulin/portrait.txt",
+    "characters/Celes/15-wulin/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Celes/15-wulin/expressions/01_常态.png",
+      "bounds": [
+        46,
+        2,
+        341,
+        328
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Celes/15-wulin/expressions/02_开心.png",
+      "bounds": [
+        408,
+        2,
+        703,
+        328
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Celes/15-wulin/expressions/03_得意.png",
+      "bounds": [
+        770,
+        2,
+        1065,
+        328
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Celes/15-wulin/expressions/04_生气.png",
+      "bounds": [
+        1132,
+        2,
+        1428,
+        328
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Celes/15-wulin/expressions/05_伤心.png",
+      "bounds": [
+        46,
+        365,
+        341,
+        691
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Celes/15-wulin/expressions/06_震惊.png",
+      "bounds": [
+        408,
+        365,
+        704,
+        691
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Celes/15-wulin/expressions/07_无语.png",
+      "bounds": [
+        770,
+        365,
+        1065,
+        691
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Celes/15-wulin/expressions/08_思考.png",
+      "bounds": [
+        1132,
+        365,
+        1428,
+        691
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Celes/15-wulin/expressions/09_流口水.png",
+      "bounds": [
+        46,
+        727,
+        341,
+        1053
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Celes/15-wulin/expressions/10_头顶铁盆.png",
+      "bounds": [
+        408,
+        740,
+        703,
+        1053
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Celes/15-wulin/expressions/11_尴尬地笑.png",
+      "bounds": [
+        770,
+        727,
+        1065,
+        1053
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Celes/15-wulin/expressions/12_犯困.png",
+      "bounds": [
+        1132,
+        727,
+        1428,
+        1053
+      ]
+    }
+  ],
+  "overlay": "characters/Celes/15-wulin/overlay.png",
+  "square": "characters/Celes/15-wulin/头像_方.png",
+  "circle": "characters/Celes/15-wulin/头像_圆.png",
+  "sheet": "characters/Celes/15-wulin/sheet.png"
+}

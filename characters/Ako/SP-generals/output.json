@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Ako/SP-generals",
+  "episode": "characters/Ako/SP-generals",
+  "role": "Ako",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀 · 特别篇",
+  "number": "SP",
+  "portrait": "characters/Ako/SP-generals/master.png",
+  "sha256": "6BC8CD3AA4905DF8881380842705D4BA4167964247D912323EA4E4A45A3C35ED",
+  "atlases": [
+    "characters/Ako/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Ako/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Ako/SP-generals/portrait.txt",
+    "characters/Ako/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Ako/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        18,
+        6,
+        356,
+        340
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Ako/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        378,
+        6,
+        717,
+        340
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Ako/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        738,
+        6,
+        1078,
+        340
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Ako/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        1099,
+        7,
+        1438,
+        340
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Ako/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        19,
+        367,
+        357,
+        698
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Ako/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        381,
+        367,
+        717,
+        698
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Ako/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        740,
+        367,
+        1078,
+        699
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Ako/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        1099,
+        366,
+        1440,
+        699
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Ako/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        18,
+        727,
+        358,
+        1066
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Ako/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        378,
+        725,
+        717,
+        1066
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Ako/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        740,
+        729,
+        1079,
+        1066
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Ako/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        1101,
+        728,
+        1440,
+        1066
+      ]
+    }
+  ],
+  "overlay": "characters/Ako/SP-generals/overlay.png",
+  "square": "characters/Ako/SP-generals/头像_方.png",
+  "circle": "characters/Ako/SP-generals/头像_圆.png",
+  "sheet": "characters/Ako/SP-generals/sheet.png"
+}

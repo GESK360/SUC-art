@@ -21,7 +21,7 @@ const seasons=['春季','夏季','秋季','冬季'];
 const collection=seasons.flatMap(theme=>entries.filter(p=>p.theme===theme));
 for(const p of entries){
  assert.equal(match(p,{theme:'@seasons'}),seasons.includes(p.theme));
- assert.equal(match(p,{theme:'@custom'}),p.dir.startsWith('characters/')&&!seasons.includes(p.theme));
+ assert.equal(match(p,{theme:'@custom'}),p.dir.startsWith('characters/')&&(!p.number||p.number==='00')&&p.theme!=='原版'&&!seasons.includes(p.theme));
  const baseQuery={role:p.role,theme:p.theme,outfit:p.outfit,emotion:''};
  assert(match(p,baseQuery));
  assert(!match(p,{...baseQuery,role:p.role+'!'}));
@@ -35,8 +35,21 @@ for(const theme of ['@seasons',...seasons])assert(html.includes('data-season="'+
 assert.deepEqual(open(''),entries.filter(p=>!defaults.outfit||p.outfit===defaults.outfit));
 for(const p of entries){
  open('');
- assert(change('role',p.role).includes(p));
+ assert.deepEqual(change('role',p.role),entries.filter(f=>f.role===p.role&&(!defaults.outfit||f.outfit===defaults.outfit)));
  assert.deepEqual(open('#role='+encodeURIComponent(p.role)),entries.filter(f=>f.role===p.role&&(!defaults.outfit||f.outfit===defaults.outfit)));
+}
+const series=entries.filter(p=>p.number&&p.number!=='00');
+if(series.length){
+ assert.deepEqual(new Set(open('#theme=@episodes')),new Set(series));
+ for(const p of series){
+  const same=series.filter(x=>x.number===p.number);
+  assert.deepEqual(new Set(open('#theme=@ep-'+p.number)),new Set(same));
+  assert(change('role',p.role).includes(p));
+  assert(change('outfit',p.outfit).includes(p));
+  assert(change('emotion',p.items[0].expression).includes(p));
+ }
+ const elevator=series.filter(p=>['14A','14B'].includes(p.number));
+ if(elevator.length)assert.deepEqual(new Set(open('#theme=@ep-14')),new Set(elevator));
 }
 if(collection.length){
  const all=open('#theme=@seasons');
@@ -53,4 +66,4 @@ if(collection.length){
  }
 }
 for(const id of ['episodes','episode','library','guide','viewer','prev','next','reset','home','save','cards','filters','seasons','raw','manual','docs','browse','repo','total','count','close','large','position','caption'])assert(html.includes('id="'+id+'"'),id);
-console.log('已验证离线图集、默认立绘视图、四季系列及角色与服装的组合筛选');
+console.log('已验证离线图集、默认视图、分集、四季及角色与服装的组合筛选');

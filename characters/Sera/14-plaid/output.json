@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Sera/14-plaid",
+  "episode": "characters/Sera/14-plaid",
+  "role": "Sera",
+  "costume": "格子衫",
+  "outfit": "格子衫",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷 · 老员工",
+  "number": "14A",
+  "portrait": "characters/Sera/14-plaid/master.png",
+  "sha256": "A65DF2EF179F0C2A95B6C397C3B66B15C6D7AE36C1CCF07AF706A5BC1F707E8D",
+  "atlases": [
+    "characters/Sera/14-plaid/atlas.png"
+  ],
+  "atlas": "characters/Sera/14-plaid/atlas.png",
+  "prompts": [
+    "characters/Sera/14-plaid/portrait.txt",
+    "characters/Sera/14-plaid/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Sera/14-plaid/expressions/01_常态.png",
+      "bounds": [
+        68,
+        4,
+        321,
+        340
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Sera/14-plaid/expressions/02_开心.png",
+      "bounds": [
+        430,
+        4,
+        683,
+        340
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Sera/14-plaid/expressions/03_得意.png",
+      "bounds": [
+        791,
+        4,
+        1045,
+        340
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Sera/14-plaid/expressions/04_生气.png",
+      "bounds": [
+        1154,
+        4,
+        1407,
+        340
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Sera/14-plaid/expressions/05_伤心.png",
+      "bounds": [
+        68,
+        366,
+        321,
+        701
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Sera/14-plaid/expressions/06_震惊.png",
+      "bounds": [
+        430,
+        366,
+        683,
+        701
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Sera/14-plaid/expressions/07_无语.png",
+      "bounds": [
+        792,
+        366,
+        1045,
+        701
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Sera/14-plaid/expressions/08_思考.png",
+      "bounds": [
+        1154,
+        366,
+        1413,
+        701
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Sera/14-plaid/expressions/09_流口水.png",
+      "bounds": [
+        69,
+        726,
+        321,
+        1064
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Sera/14-plaid/expressions/10_头顶铁盆.png",
+      "bounds": [
+        431,
+        771,
+        683,
+        1064
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Sera/14-plaid/expressions/11_尴尬地笑.png",
+      "bounds": [
+        793,
+        726,
+        1045,
+        1064
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Sera/14-plaid/expressions/12_犯困.png",
+      "bounds": [
+        1155,
+        726,
+        1410,
+        1064
+      ]
+    }
+  ],
+  "overlay": "characters/Sera/14-plaid/overlay.png",
+  "square": "characters/Sera/14-plaid/头像_方.png",
+  "circle": "characters/Sera/14-plaid/头像_圆.png",
+  "sheet": "characters/Sera/14-plaid/sheet.png"
+}

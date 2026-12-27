@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Sera/15-wulin",
+  "episode": "characters/Sera/15-wulin",
+  "role": "Sera",
+  "costume": "武侠服",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "title": "武林大会",
+  "number": "15",
+  "portrait": "characters/Sera/15-wulin/master.png",
+  "sha256": "C911C164DC3AF0DA7DC89FA73CF70DDD4D33F642B755556F1F8113CD2A70B6AB",
+  "atlases": [
+    "characters/Sera/15-wulin/atlas.png"
+  ],
+  "atlas": "characters/Sera/15-wulin/atlas.png",
+  "prompts": [
+    "characters/Sera/15-wulin/portrait.txt",
+    "characters/Sera/15-wulin/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Sera/15-wulin/expressions/01_常态.png",
+      "bounds": [
+        75,
+        3,
+        347,
+        345
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Sera/15-wulin/expressions/02_开心.png",
+      "bounds": [
+        422,
+        3,
+        693,
+        345
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Sera/15-wulin/expressions/03_得意.png",
+      "bounds": [
+        766,
+        3,
+        1039,
+        345
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Sera/15-wulin/expressions/04_生气.png",
+      "bounds": [
+        1119,
+        3,
+        1388,
+        345
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Sera/15-wulin/expressions/05_伤心.png",
+      "bounds": [
+        75,
+        367,
+        347,
+        709
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Sera/15-wulin/expressions/06_震惊.png",
+      "bounds": [
+        418,
+        367,
+        691,
+        709
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Sera/15-wulin/expressions/07_无语.png",
+      "bounds": [
+        767,
+        366,
+        1041,
+        709
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Sera/15-wulin/expressions/08_思考.png",
+      "bounds": [
+        1125,
+        367,
+        1403,
+        709
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Sera/15-wulin/expressions/09_流口水.png",
+      "bounds": [
+        75,
+        726,
+        347,
+        1070
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Sera/15-wulin/expressions/10_头顶铁盆.png",
+      "bounds": [
+        422,
+        771,
+        693,
+        1070
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Sera/15-wulin/expressions/11_尴尬地笑.png",
+      "bounds": [
+        771,
+        726,
+        1043,
+        1070
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Sera/15-wulin/expressions/12_犯困.png",
+      "bounds": [
+        1120,
+        726,
+        1393,
+        1070
+      ]
+    }
+  ],
+  "overlay": "characters/Sera/15-wulin/overlay.png",
+  "square": "characters/Sera/15-wulin/头像_方.png",
+  "circle": "characters/Sera/15-wulin/头像_圆.png",
+  "sheet": "characters/Sera/15-wulin/sheet.png"
+}

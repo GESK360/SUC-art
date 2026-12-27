@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Sera/10-battle",
+  "episode": "characters/Sera/10-battle",
+  "role": "Sera",
+  "costume": "指挥官制服",
+  "outfit": "指挥官制服",
+  "theme": "纸上谈兵",
+  "title": "纸上谈兵",
+  "number": "10",
+  "portrait": "characters/Sera/10-battle/master.png",
+  "sha256": "022A3DB6146BE4BC0DF3BE98ADC7D83E2A0224F3EE22D05990DB4BD3C72A4EC6",
+  "atlases": [
+    "characters/Sera/10-battle/atlas.png"
+  ],
+  "atlas": "characters/Sera/10-battle/atlas.png",
+  "prompts": [
+    "characters/Sera/10-battle/portrait.txt",
+    "characters/Sera/10-battle/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Sera/10-battle/expressions/01_常态.png",
+      "bounds": [
+        37,
+        0,
+        325,
+        345
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Sera/10-battle/expressions/02_开心.png",
+      "bounds": [
+        399,
+        0,
+        688,
+        345
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Sera/10-battle/expressions/03_得意.png",
+      "bounds": [
+        761,
+        0,
+        1049,
+        346
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Sera/10-battle/expressions/04_生气.png",
+      "bounds": [
+        1123,
+        0,
+        1412,
+        346
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Sera/10-battle/expressions/05_伤心.png",
+      "bounds": [
+        37,
+        359,
+        326,
+        708
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Sera/10-battle/expressions/06_震惊.png",
+      "bounds": [
+        398,
+        360,
+        687,
+        709
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Sera/10-battle/expressions/07_无语.png",
+      "bounds": [
+        761,
+        362,
+        1049,
+        708
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Sera/10-battle/expressions/08_思考.png",
+      "bounds": [
+        1123,
+        359,
+        1417,
+        709
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Sera/10-battle/expressions/09_流口水.png",
+      "bounds": [
+        37,
+        725,
+        326,
+        1070
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Sera/10-battle/expressions/10_头顶铁盆.png",
+      "bounds": [
+        399,
+        766,
+        688,
+        1070
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Sera/10-battle/expressions/11_尴尬地笑.png",
+      "bounds": [
+        761,
+        724,
+        1050,
+        1070
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Sera/10-battle/expressions/12_犯困.png",
+      "bounds": [
+        1123,
+        724,
+        1413,
+        1070
+      ]
+    }
+  ],
+  "overlay": "characters/Sera/10-battle/overlay.png",
+  "square": "characters/Sera/10-battle/头像_方.png",
+  "circle": "characters/Sera/10-battle/头像_圆.png",
+  "sheet": "characters/Sera/10-battle/sheet.png"
+}

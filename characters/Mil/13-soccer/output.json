@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Mil/13-soccer",
+  "episode": "characters/Mil/13-soccer",
+  "role": "Mil",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "number": "13",
+  "portrait": "characters/Mil/13-soccer/master.png",
+  "sha256": "B3884FC7169685EAC338A7E75A2EF6EA88C3E78F7EC7175C2C002E8074B12867",
+  "atlases": [
+    "characters/Mil/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Mil/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Mil/13-soccer/portrait.txt",
+    "characters/Mil/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Mil/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        35,
+        4,
+        343,
+        334
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Mil/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        397,
+        6,
+        706,
+        334
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Mil/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        758,
+        6,
+        1067,
+        334
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Mil/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        1121,
+        5,
+        1429,
+        334
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Mil/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        35,
+        369,
+        344,
+        696
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Mil/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        397,
+        369,
+        707,
+        696
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Mil/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        760,
+        369,
+        1067,
+        696
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Mil/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        1120,
+        370,
+        1431,
+        696
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Mil/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        36,
+        732,
+        344,
+        1059
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Mil/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        400,
+        734,
+        703,
+        1059
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Mil/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        759,
+        732,
+        1069,
+        1059
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Mil/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        1120,
+        732,
+        1432,
+        1059
+      ]
+    }
+  ],
+  "overlay": "characters/Mil/13-soccer/overlay.png",
+  "square": "characters/Mil/13-soccer/头像_方.png",
+  "circle": "characters/Mil/13-soccer/头像_圆.png",
+  "sheet": "characters/Mil/13-soccer/sheet.png"
+}

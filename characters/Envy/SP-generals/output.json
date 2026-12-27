@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Envy/SP-generals",
+  "episode": "characters/Envy/SP-generals",
+  "role": "Envy",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀 · 特别篇",
+  "number": "SP",
+  "portrait": "characters/Envy/SP-generals/master.png",
+  "sha256": "5B6C12E87294A90761841542CCB272E273023B2A4ACA98934F66EFF7EFD20F22",
+  "atlases": [
+    "characters/Envy/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Envy/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Envy/SP-generals/portrait.txt",
+    "characters/Envy/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Envy/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        3,
+        6,
+        358,
+        335
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Envy/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        365,
+        5,
+        719,
+        335
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Envy/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        727,
+        6,
+        1081,
+        335
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Envy/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        1089,
+        6,
+        1445,
+        335
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Envy/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        2,
+        368,
+        358,
+        697
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Envy/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        364,
+        368,
+        719,
+        697
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Envy/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        726,
+        368,
+        1082,
+        697
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Envy/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        1089,
+        368,
+        1447,
+        697
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Envy/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        3,
+        731,
+        358,
+        1059
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Envy/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        364,
+        733,
+        719,
+        1059
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Envy/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        727,
+        730,
+        1082,
+        1059
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Envy/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        1089,
+        730,
+        1444,
+        1059
+      ]
+    }
+  ],
+  "overlay": "characters/Envy/SP-generals/overlay.png",
+  "square": "characters/Envy/SP-generals/头像_方.png",
+  "circle": "characters/Envy/SP-generals/头像_圆.png",
+  "sheet": "characters/Envy/SP-generals/sheet.png"
+}

@@ -54,7 +54,9 @@ npm test
 
 ## 为已有原始立绘补齐表情包
 
-原始立绘目录当前配置了 `"portraitOnly": true`。后续制作好透明表情母版后，直接运行：
+本次六位角色的原版与分集造型均已配齐表情。分集配方使用 `number` 和 `title` 记录期号和标题，例如 `14A` 和「电梯埋雷 · 老员工」。
+
+如果今后新增的立绘目录配置了 `"portraitOnly": true`，后续制作好透明表情母版后，直接运行：
 
 ```powershell
 npm run prepareRefs -- Ako original

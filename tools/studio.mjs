@@ -53,7 +53,7 @@ for(const base of queue){
   if(!width||!height)throw Error('立绘图片无效 '+image);
   const sha256=createHash('sha256').update(fs.readFileSync(image)).digest('hex').toUpperCase();
   const existingPrompts=prompts.filter(f=>fs.existsSync(f));
-  const entry={dir:base,episode:base,role,costume:outfit,outfit,theme,title:theme,portrait:image,sha256,portraitOnly:true,atlases:[],prompts:existingPrompts,size,items:[]};
+  const entry={dir:base,episode:base,role,costume:outfit,outfit,theme,title:r.title||theme,number:r.number,portrait:image,sha256,portraitOnly:true,atlases:[],prompts:existingPrompts,size,items:[]};
   write(base+'/output.json',entry);
   console.log('完成（仅立绘）',base);
   continue;
@@ -61,7 +61,7 @@ for(const base of queue){
  if(!slug&&!fs.existsSync(base+'/output.json')&&![image,...atlases].every(f=>fs.existsSync(f))){console.log('跳过草稿',base);continue}
  for(const f of [image,...atlases,...prompts])if(!fs.existsSync(f))throw Error('缺少 '+f);
  const sha256=createHash('sha256').update(fs.readFileSync(image)).digest('hex').toUpperCase();
- const entry={dir:base,episode:base,role,costume:outfit,outfit,theme,title:theme,portrait:image,sha256,atlases,atlas:atlases[0],prompts,size,items:[]};
+ const entry={dir:base,episode:base,role,costume:outfit,outfit,theme,title:r.title||theme,number:r.number,portrait:image,sha256,atlases,atlas:atlases[0],prompts,size,items:[]};
  await produce(entry,cols,per,emotions);
  write(base+'/output.json',entry);
  console.log('完成',base);

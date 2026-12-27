@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Grenadia/SP-generals",
+  "episode": "characters/Grenadia/SP-generals",
+  "role": "Grenadia",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀 · 特别篇",
+  "number": "SP",
+  "portrait": "characters/Grenadia/SP-generals/master.png",
+  "sha256": "3D0E1756EA1991738302AE4F7A6F4FF3B3CB44EA8B95BB93D2872FA25DCBD1AD",
+  "atlases": [
+    "characters/Grenadia/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Grenadia/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Grenadia/SP-generals/portrait.txt",
+    "characters/Grenadia/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Grenadia/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        25,
+        4,
+        353,
+        327
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Grenadia/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        384,
+        4,
+        709,
+        327
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Grenadia/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        740,
+        4,
+        1065,
+        327
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Grenadia/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        1099,
+        5,
+        1424,
+        327
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Grenadia/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        26,
+        372,
+        353,
+        693
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Grenadia/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        385,
+        372,
+        709,
+        694
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Grenadia/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        741,
+        372,
+        1066,
+        693
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Grenadia/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        1099,
+        373,
+        1424,
+        693
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Grenadia/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        26,
+        739,
+        354,
+        1063
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Grenadia/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        384,
+        735,
+        710,
+        1063
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Grenadia/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        741,
+        740,
+        1066,
+        1063
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Grenadia/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        1098,
+        741,
+        1426,
+        1064
+      ]
+    }
+  ],
+  "overlay": "characters/Grenadia/SP-generals/overlay.png",
+  "square": "characters/Grenadia/SP-generals/头像_方.png",
+  "circle": "characters/Grenadia/SP-generals/头像_圆.png",
+  "sheet": "characters/Grenadia/SP-generals/sheet.png"
+}

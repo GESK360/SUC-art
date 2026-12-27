@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Ako/11-boomerang",
+  "episode": "characters/Ako/11-boomerang",
+  "role": "Ako",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "number": "11",
+  "portrait": "characters/Ako/11-boomerang/master.png",
+  "sha256": "FBCA114A156B39B1354FDDEC3D0DEDF5A805FCD81F92DDB75745BDD91ED089FC",
+  "atlases": [
+    "characters/Ako/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Ako/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Ako/11-boomerang/portrait.txt",
+    "characters/Ako/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Ako/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        57,
+        6,
+        306,
+        338
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Ako/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        420,
+        6,
+        668,
+        338
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Ako/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        782,
+        6,
+        1031,
+        338
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Ako/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        1144,
+        6,
+        1393,
+        338
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Ako/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        57,
+        369,
+        306,
+        700
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Ako/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        419,
+        369,
+        668,
+        700
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Ako/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        782,
+        369,
+        1031,
+        700
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Ako/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        1145,
+        369,
+        1395,
+        700
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Ako/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        57,
+        732,
+        306,
+        1063
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Ako/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        419,
+        757,
+        668,
+        1063
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Ako/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        782,
+        732,
+        1031,
+        1063
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Ako/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        1144,
+        732,
+        1393,
+        1063
+      ]
+    }
+  ],
+  "overlay": "characters/Ako/11-boomerang/overlay.png",
+  "square": "characters/Ako/11-boomerang/头像_方.png",
+  "circle": "characters/Ako/11-boomerang/头像_圆.png",
+  "sheet": "characters/Ako/11-boomerang/sheet.png"
+}

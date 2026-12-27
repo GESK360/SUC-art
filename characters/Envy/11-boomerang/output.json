@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Envy/11-boomerang",
+  "episode": "characters/Envy/11-boomerang",
+  "role": "Envy",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "number": "11",
+  "portrait": "characters/Envy/11-boomerang/master.png",
+  "sha256": "DADB5A369B2F1B287B4A1C42442775693F9C7B79F7706B3D22E6065E8E421944",
+  "atlases": [
+    "characters/Envy/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Envy/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Envy/11-boomerang/portrait.txt",
+    "characters/Envy/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Envy/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        48,
+        0,
+        318,
+        337
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Envy/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        410,
+        0,
+        680,
+        337
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Envy/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        772,
+        0,
+        1042,
+        337
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Envy/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        1134,
+        0,
+        1406,
+        337
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Envy/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        48,
+        363,
+        318,
+        700
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Envy/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        410,
+        363,
+        680,
+        700
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Envy/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        772,
+        363,
+        1042,
+        700
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Envy/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        1129,
+        363,
+        1408,
+        700
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Envy/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        48,
+        726,
+        318,
+        1062
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Envy/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        410,
+        726,
+        680,
+        1062
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Envy/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        772,
+        726,
+        1042,
+        1062
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Envy/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        1136,
+        726,
+        1406,
+        1062
+      ]
+    }
+  ],
+  "overlay": "characters/Envy/11-boomerang/overlay.png",
+  "square": "characters/Envy/11-boomerang/头像_方.png",
+  "circle": "characters/Envy/11-boomerang/头像_圆.png",
+  "sheet": "characters/Envy/11-boomerang/sheet.png"
+}

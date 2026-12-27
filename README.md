@@ -2,7 +2,7 @@
 
 [在线素材库](https://gesk360.github.io/SUC-art/) · [制作手册](docs/production.md) · [线上版本信息](https://gesk360.github.io/SUC-art/version.json)
 
-收录 SUC 系列角色的原始立绘、后续换装与无字透明表情素材。每套服装独立建档，支持先收录原始立绘，后续按需补齐 12 张透明表情、方形/圆形头像与预览图。
+六位 SUC 角色各有原版和 8 套「喵了个猫」分集造型，共 54 张立绘、648 张无字透明表情和 108 张头像。每套均含 12 张 768 × 768 的表情、方形和圆形头像。
 
 ![SUC 角色立绘总览](preview/portraits.png)
 
@@ -14,12 +14,27 @@ GitHub Pages 公开访问，无需登录。下载项目解压后双击 `index.ht
 
 | 角色 | 当前收录 | 目录 |
 | --- | --- | --- |
-| [Ako](https://gesk360.github.io/SUC-art/#role=Ako) | 原始立绘 | [characters/Ako/original/](characters/Ako/original/) |
-| [Celes](https://gesk360.github.io/SUC-art/#role=Celes) | 原始立绘 | [characters/Celes/original/](characters/Celes/original/) |
-| [Envy](https://gesk360.github.io/SUC-art/#role=Envy) | 原始立绘 | [characters/Envy/original/](characters/Envy/original/) |
-| [Grenadia](https://gesk360.github.io/SUC-art/#role=Grenadia) | 原始立绘 | [characters/Grenadia/original/](characters/Grenadia/original/) |
-| [Mil](https://gesk360.github.io/SUC-art/#role=Mil) | 原始立绘 | [characters/Mil/original/](characters/Mil/original/) |
-| [Sera](https://gesk360.github.io/SUC-art/#role=Sera) | 原始立绘 | [characters/Sera/original/](characters/Sera/original/) |
+| [Ako](https://gesk360.github.io/SUC-art/#role=Ako) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Ako&theme=@episodes) | [characters/Ako/](characters/Ako/) |
+| [Celes](https://gesk360.github.io/SUC-art/#role=Celes) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Celes&theme=@episodes) | [characters/Celes/](characters/Celes/) |
+| [Envy](https://gesk360.github.io/SUC-art/#role=Envy) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Envy&theme=@episodes) | [characters/Envy/](characters/Envy/) |
+| [Grenadia](https://gesk360.github.io/SUC-art/#role=Grenadia) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Grenadia&theme=@episodes) | [characters/Grenadia/](characters/Grenadia/) |
+| [Mil](https://gesk360.github.io/SUC-art/#role=Mil) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Mil&theme=@episodes) | [characters/Mil/](characters/Mil/) |
+| [Sera](https://gesk360.github.io/SUC-art/#role=Sera) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Sera&theme=@episodes) | [characters/Sera/](characters/Sera/) |
+
+## 喵了个猫分集
+
+[全部换装](https://gesk360.github.io/SUC-art/#theme=@episodes) · [全部表情总览](preview/expressions.png)
+
+- [10 纸上谈兵 · 指挥官制服](https://gesk360.github.io/SUC-art/#theme=@ep-10)
+- [11 回旋镖大作战 · 运动风衣](https://gesk360.github.io/SUC-art/#theme=@ep-11)
+- [12 回旋镖团队赛 · 战队制服](https://gesk360.github.io/SUC-art/#theme=@ep-12)
+- [13 训练 AI 踢足球 · 足球队服](https://gesk360.github.io/SUC-art/#theme=@ep-13)
+- [14A 电梯埋雷 · 老员工 · 格子衫](https://gesk360.github.io/SUC-art/#theme=@ep-14A)
+- [14B 电梯埋雷 · 新人 · 西装](https://gesk360.github.io/SUC-art/#theme=@ep-14B)
+- [15 武林大会 · 武侠服](https://gesk360.github.io/SUC-art/#theme=@ep-15)
+- [SP 名将杀 · 特别篇 · 武将装](https://gesk360.github.io/SUC-art/#theme=@ep-SP)
+
+第 14 期的[电梯埋雷](https://gesk360.github.io/SUC-art/#theme=@ep-14)可以同时查看老员工和新人。
 
 ## 后续扩充服装与表情
 
@@ -35,12 +50,6 @@ npm run new -- Ako spring "Ako" "春日风衣" "春季"
 ```powershell
 npm run make -- Ako spring
 npm run verify
-```
-
-如需为现有原始立绘补做表情包，只需生成透明母版后执行：
-
-```powershell
-npm run collect -- Ako original expressions "十二格母版.png"
 ```
 
 ## 目录与维护

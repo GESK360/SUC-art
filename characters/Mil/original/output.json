@@ -8,12 +8,150 @@
   "title": "原版",
   "portrait": "characters/Mil/original/master.jpeg",
   "sha256": "6375D5EDC322D9189998E6457A85328FB4D72DE29A8647F731E6285231F93B00",
-  "portraitOnly": true,
-  "atlases": [],
+  "atlases": [
+    "characters/Mil/original/atlas.png"
+  ],
+  "atlas": "characters/Mil/original/atlas.png",
   "prompts": [
     "characters/Mil/original/portrait.txt",
     "characters/Mil/original/atlas.txt"
   ],
   "size": 768,
-  "items": []
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Mil/original/expressions/01_常态.png",
+      "bounds": [
+        26,
+        5,
+        342,
+        344
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Mil/original/expressions/02_开心.png",
+      "bounds": [
+        388,
+        5,
+        704,
+        344
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Mil/original/expressions/03_得意.png",
+      "bounds": [
+        750,
+        5,
+        1067,
+        344
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Mil/original/expressions/04_生气.png",
+      "bounds": [
+        1113,
+        5,
+        1429,
+        344
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Mil/original/expressions/05_伤心.png",
+      "bounds": [
+        26,
+        368,
+        342,
+        706
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Mil/original/expressions/06_震惊.png",
+      "bounds": [
+        389,
+        368,
+        705,
+        706
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Mil/original/expressions/07_无语.png",
+      "bounds": [
+        750,
+        368,
+        1066,
+        706
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Mil/original/expressions/08_思考.png",
+      "bounds": [
+        1112,
+        368,
+        1429,
+        706
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Mil/original/expressions/09_流口水.png",
+      "bounds": [
+        26,
+        730,
+        342,
+        1069
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Mil/original/expressions/10_头顶铁盆.png",
+      "bounds": [
+        389,
+        743,
+        705,
+        1069
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Mil/original/expressions/11_尴尬地笑.png",
+      "bounds": [
+        750,
+        730,
+        1066,
+        1069
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Mil/original/expressions/12_犯困.png",
+      "bounds": [
+        1113,
+        730,
+        1429,
+        1069
+      ]
+    }
+  ],
+  "square": "characters/Mil/original/头像_方.png",
+  "circle": "characters/Mil/original/头像_圆.png",
+  "sheet": "characters/Mil/original/sheet.png"
 }

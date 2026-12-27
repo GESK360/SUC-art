@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Mil/15-wulin",
+  "episode": "characters/Mil/15-wulin",
+  "role": "Mil",
+  "costume": "武侠服",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "title": "武林大会",
+  "number": "15",
+  "portrait": "characters/Mil/15-wulin/master.png",
+  "sha256": "4BF1504688C9A3B6049F70C42E56683508E80ED13B57062A28081CDD749AB07D",
+  "atlases": [
+    "characters/Mil/15-wulin/atlas.png"
+  ],
+  "atlas": "characters/Mil/15-wulin/atlas.png",
+  "prompts": [
+    "characters/Mil/15-wulin/portrait.txt",
+    "characters/Mil/15-wulin/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Mil/15-wulin/expressions/01_常态.png",
+      "bounds": [
+        26,
+        9,
+        338,
+        327
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Mil/15-wulin/expressions/02_开心.png",
+      "bounds": [
+        389,
+        9,
+        700,
+        327
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Mil/15-wulin/expressions/03_得意.png",
+      "bounds": [
+        751,
+        9,
+        1062,
+        327
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Mil/15-wulin/expressions/04_生气.png",
+      "bounds": [
+        1113,
+        9,
+        1424,
+        327
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Mil/15-wulin/expressions/05_伤心.png",
+      "bounds": [
+        27,
+        371,
+        338,
+        690
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Mil/15-wulin/expressions/06_震惊.png",
+      "bounds": [
+        389,
+        371,
+        700,
+        690
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Mil/15-wulin/expressions/07_无语.png",
+      "bounds": [
+        751,
+        371,
+        1062,
+        690
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Mil/15-wulin/expressions/08_思考.png",
+      "bounds": [
+        1113,
+        371,
+        1424,
+        690
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Mil/15-wulin/expressions/09_流口水.png",
+      "bounds": [
+        27,
+        733,
+        338,
+        1052
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Mil/15-wulin/expressions/10_头顶铁盆.png",
+      "bounds": [
+        389,
+        737,
+        700,
+        1052
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Mil/15-wulin/expressions/11_尴尬地笑.png",
+      "bounds": [
+        751,
+        733,
+        1062,
+        1052
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Mil/15-wulin/expressions/12_犯困.png",
+      "bounds": [
+        1113,
+        733,
+        1424,
+        1052
+      ]
+    }
+  ],
+  "overlay": "characters/Mil/15-wulin/overlay.png",
+  "square": "characters/Mil/15-wulin/头像_方.png",
+  "circle": "characters/Mil/15-wulin/头像_圆.png",
+  "sheet": "characters/Mil/15-wulin/sheet.png"
+}

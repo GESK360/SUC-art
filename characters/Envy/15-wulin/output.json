@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Envy/15-wulin",
+  "episode": "characters/Envy/15-wulin",
+  "role": "Envy",
+  "costume": "武侠服",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "title": "武林大会",
+  "number": "15",
+  "portrait": "characters/Envy/15-wulin/master.png",
+  "sha256": "F522ED8CE143A185B292B3C5C8A39023641B46537AF0218208EA238A58D282C0",
+  "atlases": [
+    "characters/Envy/15-wulin/atlas.png"
+  ],
+  "atlas": "characters/Envy/15-wulin/atlas.png",
+  "prompts": [
+    "characters/Envy/15-wulin/portrait.txt",
+    "characters/Envy/15-wulin/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Envy/15-wulin/expressions/01_常态.png",
+      "bounds": [
+        53,
+        7,
+        319,
+        335
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Envy/15-wulin/expressions/02_开心.png",
+      "bounds": [
+        415,
+        7,
+        681,
+        335
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Envy/15-wulin/expressions/03_得意.png",
+      "bounds": [
+        777,
+        7,
+        1043,
+        335
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Envy/15-wulin/expressions/04_生气.png",
+      "bounds": [
+        1139,
+        7,
+        1405,
+        335
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Envy/15-wulin/expressions/05_伤心.png",
+      "bounds": [
+        53,
+        369,
+        319,
+        697
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Envy/15-wulin/expressions/06_震惊.png",
+      "bounds": [
+        415,
+        369,
+        681,
+        697
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Envy/15-wulin/expressions/07_无语.png",
+      "bounds": [
+        777,
+        369,
+        1043,
+        697
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Envy/15-wulin/expressions/08_思考.png",
+      "bounds": [
+        1139,
+        369,
+        1416,
+        697
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Envy/15-wulin/expressions/09_流口水.png",
+      "bounds": [
+        54,
+        731,
+        319,
+        1059
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Envy/15-wulin/expressions/10_头顶铁盆.png",
+      "bounds": [
+        416,
+        740,
+        681,
+        1059
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Envy/15-wulin/expressions/11_尴尬地笑.png",
+      "bounds": [
+        777,
+        731,
+        1043,
+        1059
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Envy/15-wulin/expressions/12_犯困.png",
+      "bounds": [
+        1140,
+        731,
+        1405,
+        1059
+      ]
+    }
+  ],
+  "overlay": "characters/Envy/15-wulin/overlay.png",
+  "square": "characters/Envy/15-wulin/头像_方.png",
+  "circle": "characters/Envy/15-wulin/头像_圆.png",
+  "sheet": "characters/Envy/15-wulin/sheet.png"
+}

@@ -23,8 +23,20 @@ async function slice(file,cols,count){
    if(data[j*4+3]<3)continue;
    if(ids.has(labels[j])||(!labels[j]&&[1,-1,w,-w,w-1,w+1,-w-1,-w+1].some(d=>ids.has(labels[j+d]))))data.copy(pixels,k,j*4,j*4+4);
   }
-  const input=await sharp(pixels,{raw:{width,height,channels:4}}).png().toBuffer();
-  crops.push({input,width,height,bounds:[x,y,x+width-1,y+height-1]});
+  // An adjacent halo can leave a faint glow below the shoulder line.
+  // Only trim an extended low-alpha tail, leaving normal antialiasing intact.
+  let bottom=height;
+  while(bottom>1){
+   let solid=false;
+   for(let j=(bottom-1)*width*4+3;j<bottom*width*4;j+=4){
+    if(pixels[j]>=100){solid=true;break}
+   }
+   if(solid)break;
+   bottom--;
+  }
+  const cropHeight=height-bottom>1?bottom:height;
+  const input=await sharp(pixels.subarray(0,width*cropHeight*4),{raw:{width,height:cropHeight,channels:4}}).png().toBuffer();
+  crops.push({input,width,height:cropHeight,bounds:[x,y,x+width-1,y+cropHeight-1]});
  }
  const sorted=crops.map(p=>p.height).sort((a,b)=>a-b);
  const median=(sorted[count/2]+sorted[count/2-1])/2;
@@ -51,8 +63,8 @@ export async function produce(entry,cols,count,names){
   grid.push({input:await sharp(file).resize(384).png().toBuffer(),left:(i%4)*384,top:Math.floor(i/4)*384});
  }
  entry.square=dir+'/头像_方.png';entry.circle=dir+'/头像_圆.png';entry.sheet=dir+'/sheet.png';
- const side=Math.round(size*.78);
- await sharp(entry.items[0].file).extract({left:Math.floor((size-side)/2),top:Math.round(size*.13),width:side,height:side}).resize(512).png().toFile(entry.square);
+ // Preserve horns, hats and halos above the hairline.
+ await sharp(entry.items[0].file).resize(512).png().toFile(entry.square);
  const disk=Buffer.from('<svg width="512" height="512"><circle cx="256" cy="256" r="255" fill="white"/></svg>');
  await sharp(entry.square).composite([{input:disk,blend:'dest-in'}]).png().toFile(entry.circle);
  await blank(1536,1152).composite(grid).png().toFile(entry.sheet);

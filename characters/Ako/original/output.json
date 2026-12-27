@@ -8,12 +8,150 @@
   "title": "原版",
   "portrait": "characters/Ako/original/master.jpeg",
   "sha256": "170004994866EFBFD66C3B759D257C4E740FFAF17270BA2143E04902999F9465",
-  "portraitOnly": true,
-  "atlases": [],
+  "atlases": [
+    "characters/Ako/original/atlas.png"
+  ],
+  "atlas": "characters/Ako/original/atlas.png",
   "prompts": [
     "characters/Ako/original/portrait.txt",
     "characters/Ako/original/atlas.txt"
   ],
   "size": 768,
-  "items": []
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Ako/original/expressions/01_常态.png",
+      "bounds": [
+        64,
+        3,
+        345,
+        347
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Ako/original/expressions/02_开心.png",
+      "bounds": [
+        412,
+        3,
+        691,
+        347
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Ako/original/expressions/03_得意.png",
+      "bounds": [
+        764,
+        3,
+        1047,
+        347
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Ako/original/expressions/04_生气.png",
+      "bounds": [
+        1115,
+        3,
+        1390,
+        347
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Ako/original/expressions/05_伤心.png",
+      "bounds": [
+        65,
+        362,
+        348,
+        708
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Ako/original/expressions/06_震惊.png",
+      "bounds": [
+        416,
+        362,
+        695,
+        708
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Ako/original/expressions/07_无语.png",
+      "bounds": [
+        763,
+        362,
+        1047,
+        708
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Ako/original/expressions/08_思考.png",
+      "bounds": [
+        1122,
+        365,
+        1397,
+        709
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Ako/original/expressions/09_流口水.png",
+      "bounds": [
+        69,
+        725,
+        351,
+        1075
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Ako/original/expressions/10_头顶铁盆.png",
+      "bounds": [
+        421,
+        750,
+        703,
+        1075
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Ako/original/expressions/11_尴尬地笑.png",
+      "bounds": [
+        765,
+        725,
+        1047,
+        1075
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Ako/original/expressions/12_犯困.png",
+      "bounds": [
+        1115,
+        725,
+        1396,
+        1075
+      ]
+    }
+  ],
+  "square": "characters/Ako/original/头像_方.png",
+  "circle": "characters/Ako/original/头像_圆.png",
+  "sheet": "characters/Ako/original/sheet.png"
 }

@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Sera/SP-generals",
+  "episode": "characters/Sera/SP-generals",
+  "role": "Sera",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀 · 特别篇",
+  "number": "SP",
+  "portrait": "characters/Sera/SP-generals/master.png",
+  "sha256": "F079129C06155E75746E6C4BC62F1315459F3D5B66F915D63F014DB6DD2811C1",
+  "atlases": [
+    "characters/Sera/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Sera/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Sera/SP-generals/portrait.txt",
+    "characters/Sera/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Sera/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        15,
+        5,
+        351,
+        342
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Sera/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        377,
+        5,
+        712,
+        342
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Sera/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        739,
+        5,
+        1075,
+        342
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Sera/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        1101,
+        5,
+        1437,
+        342
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Sera/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        15,
+        367,
+        351,
+        704
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Sera/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        377,
+        367,
+        712,
+        704
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Sera/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        739,
+        367,
+        1075,
+        704
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Sera/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        1101,
+        367,
+        1436,
+        704
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Sera/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        15,
+        729,
+        351,
+        1067
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Sera/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        377,
+        765,
+        712,
+        1067
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Sera/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        739,
+        729,
+        1075,
+        1067
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Sera/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        1101,
+        729,
+        1436,
+        1067
+      ]
+    }
+  ],
+  "overlay": "characters/Sera/SP-generals/overlay.png",
+  "square": "characters/Sera/SP-generals/头像_方.png",
+  "circle": "characters/Sera/SP-generals/头像_圆.png",
+  "sheet": "characters/Sera/SP-generals/sheet.png"
+}

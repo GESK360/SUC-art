@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Envy/13-soccer",
+  "episode": "characters/Envy/13-soccer",
+  "role": "Envy",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "number": "13",
+  "portrait": "characters/Envy/13-soccer/master.png",
+  "sha256": "B5E1CFDD16CB83083DC42BDF396012C2DF572E95660471D9435565E1077FE556",
+  "atlases": [
+    "characters/Envy/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Envy/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Envy/13-soccer/portrait.txt",
+    "characters/Envy/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Envy/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        41,
+        3,
+        326,
+        332
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Envy/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        403,
+        3,
+        688,
+        332
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Envy/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        765,
+        3,
+        1050,
+        332
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Envy/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        1127,
+        3,
+        1412,
+        332
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Envy/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        40,
+        366,
+        326,
+        694
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Envy/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        403,
+        366,
+        688,
+        694
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Envy/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        765,
+        366,
+        1050,
+        694
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Envy/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        1127,
+        365,
+        1412,
+        694
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Envy/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        40,
+        728,
+        326,
+        1056
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Envy/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        403,
+        731,
+        688,
+        1056
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Envy/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        765,
+        728,
+        1050,
+        1056
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Envy/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        1127,
+        728,
+        1412,
+        1056
+      ]
+    }
+  ],
+  "overlay": "characters/Envy/13-soccer/overlay.png",
+  "square": "characters/Envy/13-soccer/头像_方.png",
+  "circle": "characters/Envy/13-soccer/头像_圆.png",
+  "sheet": "characters/Envy/13-soccer/sheet.png"
+}

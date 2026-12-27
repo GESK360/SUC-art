@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Ako/14-plaid",
+  "episode": "characters/Ako/14-plaid",
+  "role": "Ako",
+  "costume": "格子衫",
+  "outfit": "格子衫",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷 · 老员工",
+  "number": "14A",
+  "portrait": "characters/Ako/14-plaid/master.png",
+  "sha256": "0DEC5E55D6BB2542E5CC8CEAF15EF7B5A85497D4A4EE8BBF1404289C35F5EF14",
+  "atlases": [
+    "characters/Ako/14-plaid/atlas.png"
+  ],
+  "atlas": "characters/Ako/14-plaid/atlas.png",
+  "prompts": [
+    "characters/Ako/14-plaid/portrait.txt",
+    "characters/Ako/14-plaid/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Ako/14-plaid/expressions/01_常态.png",
+      "bounds": [
+        59,
+        3,
+        313,
+        342
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Ako/14-plaid/expressions/02_开心.png",
+      "bounds": [
+        421,
+        4,
+        675,
+        342
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Ako/14-plaid/expressions/03_得意.png",
+      "bounds": [
+        783,
+        4,
+        1037,
+        342
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Ako/14-plaid/expressions/04_生气.png",
+      "bounds": [
+        1145,
+        4,
+        1399,
+        342
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Ako/14-plaid/expressions/05_伤心.png",
+      "bounds": [
+        59,
+        366,
+        313,
+        704
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Ako/14-plaid/expressions/06_震惊.png",
+      "bounds": [
+        421,
+        366,
+        675,
+        704
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Ako/14-plaid/expressions/07_无语.png",
+      "bounds": [
+        783,
+        366,
+        1037,
+        704
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Ako/14-plaid/expressions/08_思考.png",
+      "bounds": [
+        1145,
+        366,
+        1400,
+        705
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Ako/14-plaid/expressions/09_流口水.png",
+      "bounds": [
+        59,
+        729,
+        313,
+        1068
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Ako/14-plaid/expressions/10_头顶铁盆.png",
+      "bounds": [
+        421,
+        744,
+        679,
+        1068
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Ako/14-plaid/expressions/11_尴尬地笑.png",
+      "bounds": [
+        783,
+        729,
+        1037,
+        1068
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Ako/14-plaid/expressions/12_犯困.png",
+      "bounds": [
+        1145,
+        729,
+        1399,
+        1068
+      ]
+    }
+  ],
+  "overlay": "characters/Ako/14-plaid/overlay.png",
+  "square": "characters/Ako/14-plaid/头像_方.png",
+  "circle": "characters/Ako/14-plaid/头像_圆.png",
+  "sheet": "characters/Ako/14-plaid/sheet.png"
+}

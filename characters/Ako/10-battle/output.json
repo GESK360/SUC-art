@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Ako/10-battle",
+  "episode": "characters/Ako/10-battle",
+  "role": "Ako",
+  "costume": "指挥官制服",
+  "outfit": "指挥官制服",
+  "theme": "纸上谈兵",
+  "title": "纸上谈兵",
+  "number": "10",
+  "portrait": "characters/Ako/10-battle/master.png",
+  "sha256": "B351C092B5BAFAF799BC7814510F47E3DE2A2237797112DB8131CECFE79FD802",
+  "atlases": [
+    "characters/Ako/10-battle/atlas.png"
+  ],
+  "atlas": "characters/Ako/10-battle/atlas.png",
+  "prompts": [
+    "characters/Ako/10-battle/portrait.txt",
+    "characters/Ako/10-battle/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Ako/10-battle/expressions/01_常态.png",
+      "bounds": [
+        51,
+        6,
+        324,
+        334
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Ako/10-battle/expressions/02_开心.png",
+      "bounds": [
+        414,
+        6,
+        686,
+        334
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Ako/10-battle/expressions/03_得意.png",
+      "bounds": [
+        775,
+        6,
+        1048,
+        334
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Ako/10-battle/expressions/04_生气.png",
+      "bounds": [
+        1138,
+        6,
+        1410,
+        334
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Ako/10-battle/expressions/05_伤心.png",
+      "bounds": [
+        51,
+        369,
+        324,
+        696
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Ako/10-battle/expressions/06_震惊.png",
+      "bounds": [
+        414,
+        369,
+        686,
+        696
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Ako/10-battle/expressions/07_无语.png",
+      "bounds": [
+        775,
+        369,
+        1048,
+        696
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Ako/10-battle/expressions/08_思考.png",
+      "bounds": [
+        1138,
+        369,
+        1410,
+        696
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Ako/10-battle/expressions/09_流口水.png",
+      "bounds": [
+        52,
+        731,
+        324,
+        1059
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Ako/10-battle/expressions/10_头顶铁盆.png",
+      "bounds": [
+        413,
+        752,
+        686,
+        1059
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Ako/10-battle/expressions/11_尴尬地笑.png",
+      "bounds": [
+        775,
+        731,
+        1048,
+        1060
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Ako/10-battle/expressions/12_犯困.png",
+      "bounds": [
+        1138,
+        731,
+        1410,
+        1059
+      ]
+    }
+  ],
+  "overlay": "characters/Ako/10-battle/overlay.png",
+  "square": "characters/Ako/10-battle/头像_方.png",
+  "circle": "characters/Ako/10-battle/头像_圆.png",
+  "sheet": "characters/Ako/10-battle/sheet.png"
+}

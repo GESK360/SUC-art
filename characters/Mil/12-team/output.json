@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Mil/12-team",
+  "episode": "characters/Mil/12-team",
+  "role": "Mil",
+  "costume": "战队制服",
+  "outfit": "战队制服",
+  "theme": "回旋镖团队赛",
+  "title": "回旋镖团队赛",
+  "number": "12",
+  "portrait": "characters/Mil/12-team/master.png",
+  "sha256": "B7682FD9839E4A9B2D042BDB3265C5454179CB6D40D1EEB9FB9236B97DC43F9A",
+  "atlases": [
+    "characters/Mil/12-team/atlas.png"
+  ],
+  "atlas": "characters/Mil/12-team/atlas.png",
+  "prompts": [
+    "characters/Mil/12-team/portrait.txt",
+    "characters/Mil/12-team/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Mil/12-team/expressions/01_常态.png",
+      "bounds": [
+        34,
+        4,
+        347,
+        325
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Mil/12-team/expressions/02_开心.png",
+      "bounds": [
+        390,
+        4,
+        704,
+        325
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Mil/12-team/expressions/03_得意.png",
+      "bounds": [
+        746,
+        4,
+        1061,
+        325
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Mil/12-team/expressions/04_生气.png",
+      "bounds": [
+        1103,
+        4,
+        1419,
+        325
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Mil/12-team/expressions/05_伤心.png",
+      "bounds": [
+        35,
+        369,
+        348,
+        690
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Mil/12-team/expressions/06_震惊.png",
+      "bounds": [
+        391,
+        369,
+        705,
+        690
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Mil/12-team/expressions/07_无语.png",
+      "bounds": [
+        747,
+        369,
+        1062,
+        690
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Mil/12-team/expressions/08_思考.png",
+      "bounds": [
+        1108,
+        369,
+        1420,
+        690
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Mil/12-team/expressions/09_流口水.png",
+      "bounds": [
+        35,
+        734,
+        349,
+        1054
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Mil/12-team/expressions/10_头顶铁盆.png",
+      "bounds": [
+        395,
+        744,
+        706,
+        1054
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Mil/12-team/expressions/11_尴尬地笑.png",
+      "bounds": [
+        751,
+        734,
+        1062,
+        1054
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Mil/12-team/expressions/12_犯困.png",
+      "bounds": [
+        1108,
+        734,
+        1419,
+        1054
+      ]
+    }
+  ],
+  "overlay": "characters/Mil/12-team/overlay.png",
+  "square": "characters/Mil/12-team/头像_方.png",
+  "circle": "characters/Mil/12-team/头像_圆.png",
+  "sheet": "characters/Mil/12-team/sheet.png"
+}

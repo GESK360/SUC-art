@@ -9,14 +9,152 @@
     "title": "原版",
     "portrait": "characters/Ako/original/master.jpeg",
     "sha256": "170004994866EFBFD66C3B759D257C4E740FFAF17270BA2143E04902999F9465",
-    "portraitOnly": true,
-    "atlases": [],
+    "atlases": [
+      "characters/Ako/original/atlas.png"
+    ],
+    "atlas": "characters/Ako/original/atlas.png",
     "prompts": [
       "characters/Ako/original/portrait.txt",
       "characters/Ako/original/atlas.txt"
     ],
     "size": 768,
-    "items": []
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Ako/original/expressions/01_常态.png",
+        "bounds": [
+          64,
+          3,
+          345,
+          347
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Ako/original/expressions/02_开心.png",
+        "bounds": [
+          412,
+          3,
+          691,
+          347
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Ako/original/expressions/03_得意.png",
+        "bounds": [
+          764,
+          3,
+          1047,
+          347
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Ako/original/expressions/04_生气.png",
+        "bounds": [
+          1115,
+          3,
+          1390,
+          347
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Ako/original/expressions/05_伤心.png",
+        "bounds": [
+          65,
+          362,
+          348,
+          708
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Ako/original/expressions/06_震惊.png",
+        "bounds": [
+          416,
+          362,
+          695,
+          708
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Ako/original/expressions/07_无语.png",
+        "bounds": [
+          763,
+          362,
+          1047,
+          708
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Ako/original/expressions/08_思考.png",
+        "bounds": [
+          1122,
+          365,
+          1397,
+          709
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Ako/original/expressions/09_流口水.png",
+        "bounds": [
+          69,
+          725,
+          351,
+          1075
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Ako/original/expressions/10_头顶铁盆.png",
+        "bounds": [
+          421,
+          750,
+          703,
+          1075
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Ako/original/expressions/11_尴尬地笑.png",
+        "bounds": [
+          765,
+          725,
+          1047,
+          1075
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Ako/original/expressions/12_犯困.png",
+        "bounds": [
+          1115,
+          725,
+          1396,
+          1075
+        ]
+      }
+    ],
+    "square": "characters/Ako/original/头像_方.png",
+    "circle": "characters/Ako/original/头像_圆.png",
+    "sheet": "characters/Ako/original/sheet.png"
   },
   {
     "dir": "characters/Celes/original",
@@ -28,14 +166,153 @@
     "title": "原版",
     "portrait": "characters/Celes/original/master.png",
     "sha256": "8F91522F03AEC9EF70AA005EA970910AB3123F1B786CD638FB8ABC2A53D43DD2",
-    "portraitOnly": true,
-    "atlases": [],
+    "atlases": [
+      "characters/Celes/original/atlas.png"
+    ],
+    "atlas": "characters/Celes/original/atlas.png",
     "prompts": [
       "characters/Celes/original/portrait.txt",
       "characters/Celes/original/atlas.txt"
     ],
     "size": 768,
-    "items": []
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Celes/original/expressions/01_常态.png",
+        "bounds": [
+          62,
+          0,
+          328,
+          339
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Celes/original/expressions/02_开心.png",
+        "bounds": [
+          425,
+          0,
+          690,
+          339
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Celes/original/expressions/03_得意.png",
+        "bounds": [
+          786,
+          1,
+          1052,
+          339
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Celes/original/expressions/04_生气.png",
+        "bounds": [
+          1149,
+          0,
+          1414,
+          339
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Celes/original/expressions/05_伤心.png",
+        "bounds": [
+          63,
+          363,
+          328,
+          701
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Celes/original/expressions/06_震惊.png",
+        "bounds": [
+          424,
+          363,
+          690,
+          701
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Celes/original/expressions/07_无语.png",
+        "bounds": [
+          787,
+          363,
+          1052,
+          701
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Celes/original/expressions/08_思考.png",
+        "bounds": [
+          1149,
+          363,
+          1414,
+          701
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Celes/original/expressions/09_流口水.png",
+        "bounds": [
+          62,
+          726,
+          328,
+          1063
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Celes/original/expressions/10_头顶铁盆.png",
+        "bounds": [
+          425,
+          732,
+          690,
+          1063
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Celes/original/expressions/11_尴尬地笑.png",
+        "bounds": [
+          787,
+          725,
+          1052,
+          1063
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Celes/original/expressions/12_犯困.png",
+        "bounds": [
+          1149,
+          725,
+          1414,
+          1063
+        ]
+      }
+    ],
+    "overlay": "characters/Celes/original/overlay.png",
+    "square": "characters/Celes/original/头像_方.png",
+    "circle": "characters/Celes/original/头像_圆.png",
+    "sheet": "characters/Celes/original/sheet.png"
   },
   {
     "dir": "characters/Envy/original",
@@ -47,14 +324,152 @@
     "title": "原版",
     "portrait": "characters/Envy/original/master.jpeg",
     "sha256": "79FA3B2C17DFC920ED549204CB0CA331ABF9586B36F3CEB561060DE71AF3C217",
-    "portraitOnly": true,
-    "atlases": [],
+    "atlases": [
+      "characters/Envy/original/atlas.png"
+    ],
+    "atlas": "characters/Envy/original/atlas.png",
     "prompts": [
       "characters/Envy/original/portrait.txt",
       "characters/Envy/original/atlas.txt"
     ],
     "size": 768,
-    "items": []
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Envy/original/expressions/01_常态.png",
+        "bounds": [
+          32,
+          5,
+          343,
+          347
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Envy/original/expressions/02_开心.png",
+        "bounds": [
+          394,
+          5,
+          705,
+          347
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Envy/original/expressions/03_得意.png",
+        "bounds": [
+          756,
+          5,
+          1067,
+          347
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Envy/original/expressions/04_生气.png",
+        "bounds": [
+          1118,
+          5,
+          1429,
+          347
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Envy/original/expressions/05_伤心.png",
+        "bounds": [
+          32,
+          368,
+          343,
+          710
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Envy/original/expressions/06_震惊.png",
+        "bounds": [
+          394,
+          368,
+          705,
+          710
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Envy/original/expressions/07_无语.png",
+        "bounds": [
+          756,
+          368,
+          1067,
+          710
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Envy/original/expressions/08_思考.png",
+        "bounds": [
+          1118,
+          368,
+          1436,
+          710
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Envy/original/expressions/09_流口水.png",
+        "bounds": [
+          32,
+          731,
+          342,
+          1072
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Envy/original/expressions/10_头顶铁盆.png",
+        "bounds": [
+          394,
+          733,
+          705,
+          1072
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Envy/original/expressions/11_尴尬地笑.png",
+        "bounds": [
+          756,
+          730,
+          1067,
+          1072
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Envy/original/expressions/12_犯困.png",
+        "bounds": [
+          1118,
+          730,
+          1429,
+          1072
+        ]
+      }
+    ],
+    "square": "characters/Envy/original/头像_方.png",
+    "circle": "characters/Envy/original/头像_圆.png",
+    "sheet": "characters/Envy/original/sheet.png"
   },
   {
     "dir": "characters/Grenadia/original",
@@ -66,14 +481,152 @@
     "title": "原版",
     "portrait": "characters/Grenadia/original/master.jpeg",
     "sha256": "7E04A1AB0018566604D90DF73CEE1A397E32A258234D20956704145EB4A62D0A",
-    "portraitOnly": true,
-    "atlases": [],
+    "atlases": [
+      "characters/Grenadia/original/atlas.png"
+    ],
+    "atlas": "characters/Grenadia/original/atlas.png",
     "prompts": [
       "characters/Grenadia/original/portrait.txt",
       "characters/Grenadia/original/atlas.txt"
     ],
     "size": 768,
-    "items": []
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Grenadia/original/expressions/01_常态.png",
+        "bounds": [
+          71,
+          9,
+          345,
+          351
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Grenadia/original/expressions/02_开心.png",
+        "bounds": [
+          421,
+          9,
+          691,
+          351
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Grenadia/original/expressions/03_得意.png",
+        "bounds": [
+          763,
+          9,
+          1034,
+          350
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Grenadia/original/expressions/04_生气.png",
+        "bounds": [
+          1105,
+          10,
+          1373,
+          350
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Grenadia/original/expressions/05_伤心.png",
+        "bounds": [
+          72,
+          369,
+          345,
+          713
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Grenadia/original/expressions/06_震惊.png",
+        "bounds": [
+          417,
+          369,
+          694,
+          713
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Grenadia/original/expressions/07_无语.png",
+        "bounds": [
+          762,
+          369,
+          1037,
+          713
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Grenadia/original/expressions/08_思考.png",
+        "bounds": [
+          1106,
+          370,
+          1381,
+          712
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Grenadia/original/expressions/09_流口水.png",
+        "bounds": [
+          72,
+          732,
+          343,
+          1075
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Grenadia/original/expressions/10_头顶铁盆.png",
+        "bounds": [
+          417,
+          732,
+          691,
+          1075
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Grenadia/original/expressions/11_尴尬地笑.png",
+        "bounds": [
+          763,
+          733,
+          1040,
+          1075
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Grenadia/original/expressions/12_犯困.png",
+        "bounds": [
+          1109,
+          733,
+          1382,
+          1075
+        ]
+      }
+    ],
+    "square": "characters/Grenadia/original/头像_方.png",
+    "circle": "characters/Grenadia/original/头像_圆.png",
+    "sheet": "characters/Grenadia/original/sheet.png"
   },
   {
     "dir": "characters/Mil/original",
@@ -85,14 +638,152 @@
     "title": "原版",
     "portrait": "characters/Mil/original/master.jpeg",
     "sha256": "6375D5EDC322D9189998E6457A85328FB4D72DE29A8647F731E6285231F93B00",
-    "portraitOnly": true,
-    "atlases": [],
+    "atlases": [
+      "characters/Mil/original/atlas.png"
+    ],
+    "atlas": "characters/Mil/original/atlas.png",
     "prompts": [
       "characters/Mil/original/portrait.txt",
       "characters/Mil/original/atlas.txt"
     ],
     "size": 768,
-    "items": []
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Mil/original/expressions/01_常态.png",
+        "bounds": [
+          26,
+          5,
+          342,
+          344
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Mil/original/expressions/02_开心.png",
+        "bounds": [
+          388,
+          5,
+          704,
+          344
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Mil/original/expressions/03_得意.png",
+        "bounds": [
+          750,
+          5,
+          1067,
+          344
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Mil/original/expressions/04_生气.png",
+        "bounds": [
+          1113,
+          5,
+          1429,
+          344
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Mil/original/expressions/05_伤心.png",
+        "bounds": [
+          26,
+          368,
+          342,
+          706
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Mil/original/expressions/06_震惊.png",
+        "bounds": [
+          389,
+          368,
+          705,
+          706
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Mil/original/expressions/07_无语.png",
+        "bounds": [
+          750,
+          368,
+          1066,
+          706
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Mil/original/expressions/08_思考.png",
+        "bounds": [
+          1112,
+          368,
+          1429,
+          706
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Mil/original/expressions/09_流口水.png",
+        "bounds": [
+          26,
+          730,
+          342,
+          1069
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Mil/original/expressions/10_头顶铁盆.png",
+        "bounds": [
+          389,
+          743,
+          705,
+          1069
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Mil/original/expressions/11_尴尬地笑.png",
+        "bounds": [
+          750,
+          730,
+          1066,
+          1069
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Mil/original/expressions/12_犯困.png",
+        "bounds": [
+          1113,
+          730,
+          1429,
+          1069
+        ]
+      }
+    ],
+    "square": "characters/Mil/original/头像_方.png",
+    "circle": "characters/Mil/original/头像_圆.png",
+    "sheet": "characters/Mil/original/sheet.png"
   },
   {
     "dir": "characters/Sera/original",
@@ -104,13 +795,7783 @@
     "title": "原版",
     "portrait": "characters/Sera/original/master.jpeg",
     "sha256": "DE5911F5C5CF451EC16885FAB4BDDBD8AD5FEC899CF8D4DCEC60CD1A76391849",
-    "portraitOnly": true,
-    "atlases": [],
+    "atlases": [
+      "characters/Sera/original/atlas.png"
+    ],
+    "atlas": "characters/Sera/original/atlas.png",
     "prompts": [
       "characters/Sera/original/portrait.txt",
       "characters/Sera/original/atlas.txt"
     ],
     "size": 768,
-    "items": []
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Sera/original/expressions/01_常态.png",
+        "bounds": [
+          85,
+          5,
+          342,
+          347
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Sera/original/expressions/02_开心.png",
+        "bounds": [
+          434,
+          5,
+          691,
+          348
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Sera/original/expressions/03_得意.png",
+        "bounds": [
+          777,
+          5,
+          1034,
+          347
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Sera/original/expressions/04_生气.png",
+        "bounds": [
+          1113,
+          5,
+          1370,
+          348
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Sera/original/expressions/05_伤心.png",
+        "bounds": [
+          85,
+          366,
+          343,
+          708
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Sera/original/expressions/06_震惊.png",
+        "bounds": [
+          434,
+          366,
+          691,
+          708
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Sera/original/expressions/07_无语.png",
+        "bounds": [
+          781,
+          366,
+          1035,
+          708
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Sera/original/expressions/08_思考.png",
+        "bounds": [
+          1119,
+          366,
+          1386,
+          708
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Sera/original/expressions/09_流口水.png",
+        "bounds": [
+          85,
+          727,
+          345,
+          1074
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Sera/original/expressions/10_头顶铁盆.png",
+        "bounds": [
+          428,
+          753,
+          691,
+          1074
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Sera/original/expressions/11_尴尬地笑.png",
+        "bounds": [
+          781,
+          727,
+          1041,
+          1074
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Sera/original/expressions/12_犯困.png",
+        "bounds": [
+          1118,
+          727,
+          1383,
+          1074
+        ]
+      }
+    ],
+    "square": "characters/Sera/original/头像_方.png",
+    "circle": "characters/Sera/original/头像_圆.png",
+    "sheet": "characters/Sera/original/sheet.png"
+  },
+  {
+    "dir": "characters/Ako/10-battle",
+    "episode": "characters/Ako/10-battle",
+    "role": "Ako",
+    "costume": "指挥官制服",
+    "outfit": "指挥官制服",
+    "theme": "纸上谈兵",
+    "title": "纸上谈兵",
+    "number": "10",
+    "portrait": "characters/Ako/10-battle/master.png",
+    "sha256": "B351C092B5BAFAF799BC7814510F47E3DE2A2237797112DB8131CECFE79FD802",
+    "atlases": [
+      "characters/Ako/10-battle/atlas.png"
+    ],
+    "atlas": "characters/Ako/10-battle/atlas.png",
+    "prompts": [
+      "characters/Ako/10-battle/portrait.txt",
+      "characters/Ako/10-battle/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Ako/10-battle/expressions/01_常态.png",
+        "bounds": [
+          51,
+          6,
+          324,
+          334
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Ako/10-battle/expressions/02_开心.png",
+        "bounds": [
+          414,
+          6,
+          686,
+          334
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Ako/10-battle/expressions/03_得意.png",
+        "bounds": [
+          775,
+          6,
+          1048,
+          334
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Ako/10-battle/expressions/04_生气.png",
+        "bounds": [
+          1138,
+          6,
+          1410,
+          334
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Ako/10-battle/expressions/05_伤心.png",
+        "bounds": [
+          51,
+          369,
+          324,
+          696
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Ako/10-battle/expressions/06_震惊.png",
+        "bounds": [
+          414,
+          369,
+          686,
+          696
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Ako/10-battle/expressions/07_无语.png",
+        "bounds": [
+          775,
+          369,
+          1048,
+          696
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Ako/10-battle/expressions/08_思考.png",
+        "bounds": [
+          1138,
+          369,
+          1410,
+          696
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Ako/10-battle/expressions/09_流口水.png",
+        "bounds": [
+          52,
+          731,
+          324,
+          1059
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Ako/10-battle/expressions/10_头顶铁盆.png",
+        "bounds": [
+          413,
+          752,
+          686,
+          1059
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Ako/10-battle/expressions/11_尴尬地笑.png",
+        "bounds": [
+          775,
+          731,
+          1048,
+          1060
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Ako/10-battle/expressions/12_犯困.png",
+        "bounds": [
+          1138,
+          731,
+          1410,
+          1059
+        ]
+      }
+    ],
+    "overlay": "characters/Ako/10-battle/overlay.png",
+    "square": "characters/Ako/10-battle/头像_方.png",
+    "circle": "characters/Ako/10-battle/头像_圆.png",
+    "sheet": "characters/Ako/10-battle/sheet.png"
+  },
+  {
+    "dir": "characters/Celes/10-battle",
+    "episode": "characters/Celes/10-battle",
+    "role": "Celes",
+    "costume": "指挥官制服",
+    "outfit": "指挥官制服",
+    "theme": "纸上谈兵",
+    "title": "纸上谈兵",
+    "number": "10",
+    "portrait": "characters/Celes/10-battle/master.png",
+    "sha256": "C7975B08C9E5B9CD1AF0054F77EF011FDF30248B69689B877F0A24535F51400A",
+    "atlases": [
+      "characters/Celes/10-battle/atlas.png"
+    ],
+    "atlas": "characters/Celes/10-battle/atlas.png",
+    "prompts": [
+      "characters/Celes/10-battle/portrait.txt",
+      "characters/Celes/10-battle/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Celes/10-battle/expressions/01_常态.png",
+        "bounds": [
+          54,
+          4,
+          330,
+          338
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Celes/10-battle/expressions/02_开心.png",
+        "bounds": [
+          415,
+          4,
+          692,
+          338
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Celes/10-battle/expressions/03_得意.png",
+        "bounds": [
+          778,
+          4,
+          1054,
+          338
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Celes/10-battle/expressions/04_生气.png",
+        "bounds": [
+          1140,
+          4,
+          1416,
+          338
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Celes/10-battle/expressions/05_伤心.png",
+        "bounds": [
+          54,
+          367,
+          330,
+          699
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Celes/10-battle/expressions/06_震惊.png",
+        "bounds": [
+          415,
+          367,
+          692,
+          700
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Celes/10-battle/expressions/07_无语.png",
+        "bounds": [
+          778,
+          367,
+          1054,
+          700
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Celes/10-battle/expressions/08_思考.png",
+        "bounds": [
+          1140,
+          367,
+          1416,
+          700
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Celes/10-battle/expressions/09_流口水.png",
+        "bounds": [
+          54,
+          729,
+          330,
+          1062
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Celes/10-battle/expressions/10_头顶铁盆.png",
+        "bounds": [
+          416,
+          731,
+          692,
+          1062
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Celes/10-battle/expressions/11_尴尬地笑.png",
+        "bounds": [
+          778,
+          729,
+          1054,
+          1062
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Celes/10-battle/expressions/12_犯困.png",
+        "bounds": [
+          1140,
+          729,
+          1416,
+          1062
+        ]
+      }
+    ],
+    "overlay": "characters/Celes/10-battle/overlay.png",
+    "square": "characters/Celes/10-battle/头像_方.png",
+    "circle": "characters/Celes/10-battle/头像_圆.png",
+    "sheet": "characters/Celes/10-battle/sheet.png"
+  },
+  {
+    "dir": "characters/Envy/10-battle",
+    "episode": "characters/Envy/10-battle",
+    "role": "Envy",
+    "costume": "指挥官制服",
+    "outfit": "指挥官制服",
+    "theme": "纸上谈兵",
+    "title": "纸上谈兵",
+    "number": "10",
+    "portrait": "characters/Envy/10-battle/master.png",
+    "sha256": "30EB3176BC09515D74721B1C6DC4C0EE00028DBC8647F0C1711F672D237FEEC0",
+    "atlases": [
+      "characters/Envy/10-battle/atlas.png"
+    ],
+    "atlas": "characters/Envy/10-battle/atlas.png",
+    "prompts": [
+      "characters/Envy/10-battle/portrait.txt",
+      "characters/Envy/10-battle/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Envy/10-battle/expressions/01_常态.png",
+        "bounds": [
+          27,
+          2,
+          337,
+          341
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Envy/10-battle/expressions/02_开心.png",
+        "bounds": [
+          389,
+          2,
+          699,
+          341
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Envy/10-battle/expressions/03_得意.png",
+        "bounds": [
+          751,
+          3,
+          1061,
+          341
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Envy/10-battle/expressions/04_生气.png",
+        "bounds": [
+          1113,
+          3,
+          1423,
+          341
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Envy/10-battle/expressions/05_伤心.png",
+        "bounds": [
+          27,
+          366,
+          337,
+          704
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Envy/10-battle/expressions/06_震惊.png",
+        "bounds": [
+          389,
+          366,
+          699,
+          704
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Envy/10-battle/expressions/07_无语.png",
+        "bounds": [
+          750,
+          366,
+          1061,
+          705
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Envy/10-battle/expressions/08_思考.png",
+        "bounds": [
+          1112,
+          366,
+          1423,
+          705
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Envy/10-battle/expressions/09_流口水.png",
+        "bounds": [
+          27,
+          728,
+          337,
+          1067
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Envy/10-battle/expressions/10_头顶铁盆.png",
+        "bounds": [
+          389,
+          731,
+          699,
+          1067
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Envy/10-battle/expressions/11_尴尬地笑.png",
+        "bounds": [
+          751,
+          728,
+          1061,
+          1067
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Envy/10-battle/expressions/12_犯困.png",
+        "bounds": [
+          1113,
+          728,
+          1423,
+          1067
+        ]
+      }
+    ],
+    "overlay": "characters/Envy/10-battle/overlay.png",
+    "square": "characters/Envy/10-battle/头像_方.png",
+    "circle": "characters/Envy/10-battle/头像_圆.png",
+    "sheet": "characters/Envy/10-battle/sheet.png"
+  },
+  {
+    "dir": "characters/Grenadia/10-battle",
+    "episode": "characters/Grenadia/10-battle",
+    "role": "Grenadia",
+    "costume": "指挥官制服",
+    "outfit": "指挥官制服",
+    "theme": "纸上谈兵",
+    "title": "纸上谈兵",
+    "number": "10",
+    "portrait": "characters/Grenadia/10-battle/master.png",
+    "sha256": "789DDC555E7E738F72B5B0020EB645D2E9F52815EF495A49680DC58533FD0C8C",
+    "atlases": [
+      "characters/Grenadia/10-battle/atlas.png"
+    ],
+    "atlas": "characters/Grenadia/10-battle/atlas.png",
+    "prompts": [
+      "characters/Grenadia/10-battle/portrait.txt",
+      "characters/Grenadia/10-battle/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Grenadia/10-battle/expressions/01_常态.png",
+        "bounds": [
+          55,
+          11,
+          348,
+          332
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Grenadia/10-battle/expressions/02_开心.png",
+        "bounds": [
+          405,
+          11,
+          694,
+          332
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Grenadia/10-battle/expressions/03_得意.png",
+        "bounds": [
+          755,
+          11,
+          1047,
+          332
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Grenadia/10-battle/expressions/04_生气.png",
+        "bounds": [
+          1106,
+          12,
+          1397,
+          332
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Grenadia/10-battle/expressions/05_伤心.png",
+        "bounds": [
+          55,
+          377,
+          347,
+          696
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Grenadia/10-battle/expressions/06_震惊.png",
+        "bounds": [
+          404,
+          377,
+          696,
+          696
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Grenadia/10-battle/expressions/07_无语.png",
+        "bounds": [
+          755,
+          377,
+          1048,
+          696
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Grenadia/10-battle/expressions/08_思考.png",
+        "bounds": [
+          1107,
+          377,
+          1401,
+          696
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Grenadia/10-battle/expressions/09_流口水.png",
+        "bounds": [
+          56,
+          741,
+          349,
+          1060
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Grenadia/10-battle/expressions/10_头顶铁盆.png",
+        "bounds": [
+          404,
+          738,
+          697,
+          1060
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Grenadia/10-battle/expressions/11_尴尬地笑.png",
+        "bounds": [
+          755,
+          741,
+          1049,
+          1060
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Grenadia/10-battle/expressions/12_犯困.png",
+        "bounds": [
+          1105,
+          741,
+          1399,
+          1061
+        ]
+      }
+    ],
+    "overlay": "characters/Grenadia/10-battle/overlay.png",
+    "square": "characters/Grenadia/10-battle/头像_方.png",
+    "circle": "characters/Grenadia/10-battle/头像_圆.png",
+    "sheet": "characters/Grenadia/10-battle/sheet.png"
+  },
+  {
+    "dir": "characters/Mil/10-battle",
+    "episode": "characters/Mil/10-battle",
+    "role": "Mil",
+    "costume": "指挥官制服",
+    "outfit": "指挥官制服",
+    "theme": "纸上谈兵",
+    "title": "纸上谈兵",
+    "number": "10",
+    "portrait": "characters/Mil/10-battle/master.png",
+    "sha256": "9E7F1CB5D827281A12936E428500E47ED8F5BFBF8917DA3D2E702BFFD511430C",
+    "atlases": [
+      "characters/Mil/10-battle/atlas.png"
+    ],
+    "atlas": "characters/Mil/10-battle/atlas.png",
+    "prompts": [
+      "characters/Mil/10-battle/portrait.txt",
+      "characters/Mil/10-battle/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Mil/10-battle/expressions/01_常态.png",
+        "bounds": [
+          16,
+          1,
+          347,
+          334
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Mil/10-battle/expressions/02_开心.png",
+        "bounds": [
+          378,
+          1,
+          709,
+          334
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Mil/10-battle/expressions/03_得意.png",
+        "bounds": [
+          740,
+          1,
+          1071,
+          334
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Mil/10-battle/expressions/04_生气.png",
+        "bounds": [
+          1102,
+          1,
+          1433,
+          334
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Mil/10-battle/expressions/05_伤心.png",
+        "bounds": [
+          16,
+          364,
+          347,
+          696
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Mil/10-battle/expressions/06_震惊.png",
+        "bounds": [
+          378,
+          364,
+          710,
+          696
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Mil/10-battle/expressions/07_无语.png",
+        "bounds": [
+          740,
+          364,
+          1071,
+          696
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Mil/10-battle/expressions/08_思考.png",
+        "bounds": [
+          1102,
+          364,
+          1434,
+          696
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Mil/10-battle/expressions/09_流口水.png",
+        "bounds": [
+          16,
+          726,
+          347,
+          1058
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Mil/10-battle/expressions/10_头顶铁盆.png",
+        "bounds": [
+          379,
+          741,
+          709,
+          1058
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Mil/10-battle/expressions/11_尴尬地笑.png",
+        "bounds": [
+          741,
+          727,
+          1071,
+          1058
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Mil/10-battle/expressions/12_犯困.png",
+        "bounds": [
+          1102,
+          726,
+          1433,
+          1058
+        ]
+      }
+    ],
+    "overlay": "characters/Mil/10-battle/overlay.png",
+    "square": "characters/Mil/10-battle/头像_方.png",
+    "circle": "characters/Mil/10-battle/头像_圆.png",
+    "sheet": "characters/Mil/10-battle/sheet.png"
+  },
+  {
+    "dir": "characters/Sera/10-battle",
+    "episode": "characters/Sera/10-battle",
+    "role": "Sera",
+    "costume": "指挥官制服",
+    "outfit": "指挥官制服",
+    "theme": "纸上谈兵",
+    "title": "纸上谈兵",
+    "number": "10",
+    "portrait": "characters/Sera/10-battle/master.png",
+    "sha256": "022A3DB6146BE4BC0DF3BE98ADC7D83E2A0224F3EE22D05990DB4BD3C72A4EC6",
+    "atlases": [
+      "characters/Sera/10-battle/atlas.png"
+    ],
+    "atlas": "characters/Sera/10-battle/atlas.png",
+    "prompts": [
+      "characters/Sera/10-battle/portrait.txt",
+      "characters/Sera/10-battle/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Sera/10-battle/expressions/01_常态.png",
+        "bounds": [
+          37,
+          0,
+          325,
+          345
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Sera/10-battle/expressions/02_开心.png",
+        "bounds": [
+          399,
+          0,
+          688,
+          345
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Sera/10-battle/expressions/03_得意.png",
+        "bounds": [
+          761,
+          0,
+          1049,
+          346
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Sera/10-battle/expressions/04_生气.png",
+        "bounds": [
+          1123,
+          0,
+          1412,
+          346
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Sera/10-battle/expressions/05_伤心.png",
+        "bounds": [
+          37,
+          359,
+          326,
+          708
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Sera/10-battle/expressions/06_震惊.png",
+        "bounds": [
+          398,
+          360,
+          687,
+          709
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Sera/10-battle/expressions/07_无语.png",
+        "bounds": [
+          761,
+          362,
+          1049,
+          708
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Sera/10-battle/expressions/08_思考.png",
+        "bounds": [
+          1123,
+          359,
+          1417,
+          709
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Sera/10-battle/expressions/09_流口水.png",
+        "bounds": [
+          37,
+          725,
+          326,
+          1070
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Sera/10-battle/expressions/10_头顶铁盆.png",
+        "bounds": [
+          399,
+          766,
+          688,
+          1070
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Sera/10-battle/expressions/11_尴尬地笑.png",
+        "bounds": [
+          761,
+          724,
+          1050,
+          1070
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Sera/10-battle/expressions/12_犯困.png",
+        "bounds": [
+          1123,
+          724,
+          1413,
+          1070
+        ]
+      }
+    ],
+    "overlay": "characters/Sera/10-battle/overlay.png",
+    "square": "characters/Sera/10-battle/头像_方.png",
+    "circle": "characters/Sera/10-battle/头像_圆.png",
+    "sheet": "characters/Sera/10-battle/sheet.png"
+  },
+  {
+    "dir": "characters/Ako/11-boomerang",
+    "episode": "characters/Ako/11-boomerang",
+    "role": "Ako",
+    "costume": "运动风衣",
+    "outfit": "运动风衣",
+    "theme": "回旋镖大作战",
+    "title": "回旋镖大作战",
+    "number": "11",
+    "portrait": "characters/Ako/11-boomerang/master.png",
+    "sha256": "FBCA114A156B39B1354FDDEC3D0DEDF5A805FCD81F92DDB75745BDD91ED089FC",
+    "atlases": [
+      "characters/Ako/11-boomerang/atlas.png"
+    ],
+    "atlas": "characters/Ako/11-boomerang/atlas.png",
+    "prompts": [
+      "characters/Ako/11-boomerang/portrait.txt",
+      "characters/Ako/11-boomerang/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Ako/11-boomerang/expressions/01_常态.png",
+        "bounds": [
+          57,
+          6,
+          306,
+          338
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Ako/11-boomerang/expressions/02_开心.png",
+        "bounds": [
+          420,
+          6,
+          668,
+          338
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Ako/11-boomerang/expressions/03_得意.png",
+        "bounds": [
+          782,
+          6,
+          1031,
+          338
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Ako/11-boomerang/expressions/04_生气.png",
+        "bounds": [
+          1144,
+          6,
+          1393,
+          338
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Ako/11-boomerang/expressions/05_伤心.png",
+        "bounds": [
+          57,
+          369,
+          306,
+          700
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Ako/11-boomerang/expressions/06_震惊.png",
+        "bounds": [
+          419,
+          369,
+          668,
+          700
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Ako/11-boomerang/expressions/07_无语.png",
+        "bounds": [
+          782,
+          369,
+          1031,
+          700
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Ako/11-boomerang/expressions/08_思考.png",
+        "bounds": [
+          1145,
+          369,
+          1395,
+          700
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Ako/11-boomerang/expressions/09_流口水.png",
+        "bounds": [
+          57,
+          732,
+          306,
+          1063
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Ako/11-boomerang/expressions/10_头顶铁盆.png",
+        "bounds": [
+          419,
+          757,
+          668,
+          1063
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Ako/11-boomerang/expressions/11_尴尬地笑.png",
+        "bounds": [
+          782,
+          732,
+          1031,
+          1063
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Ako/11-boomerang/expressions/12_犯困.png",
+        "bounds": [
+          1144,
+          732,
+          1393,
+          1063
+        ]
+      }
+    ],
+    "overlay": "characters/Ako/11-boomerang/overlay.png",
+    "square": "characters/Ako/11-boomerang/头像_方.png",
+    "circle": "characters/Ako/11-boomerang/头像_圆.png",
+    "sheet": "characters/Ako/11-boomerang/sheet.png"
+  },
+  {
+    "dir": "characters/Celes/11-boomerang",
+    "episode": "characters/Celes/11-boomerang",
+    "role": "Celes",
+    "costume": "运动风衣",
+    "outfit": "运动风衣",
+    "theme": "回旋镖大作战",
+    "title": "回旋镖大作战",
+    "number": "11",
+    "portrait": "characters/Celes/11-boomerang/master.png",
+    "sha256": "FBCB86BF01C41AA4F3896AC7E4C669F747A17A9C603905A1794719406771AB69",
+    "atlases": [
+      "characters/Celes/11-boomerang/atlas.png"
+    ],
+    "atlas": "characters/Celes/11-boomerang/atlas.png",
+    "prompts": [
+      "characters/Celes/11-boomerang/portrait.txt",
+      "characters/Celes/11-boomerang/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Celes/11-boomerang/expressions/01_常态.png",
+        "bounds": [
+          50,
+          6,
+          340,
+          340
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Celes/11-boomerang/expressions/02_开心.png",
+        "bounds": [
+          407,
+          6,
+          694,
+          340
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Celes/11-boomerang/expressions/03_得意.png",
+        "bounds": [
+          762,
+          6,
+          1049,
+          340
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Celes/11-boomerang/expressions/04_生气.png",
+        "bounds": [
+          1113,
+          6,
+          1405,
+          340
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Celes/11-boomerang/expressions/05_伤心.png",
+        "bounds": [
+          47,
+          369,
+          344,
+          703
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Celes/11-boomerang/expressions/06_震惊.png",
+        "bounds": [
+          410,
+          369,
+          695,
+          703
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Celes/11-boomerang/expressions/07_无语.png",
+        "bounds": [
+          762,
+          369,
+          1053,
+          703
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Celes/11-boomerang/expressions/08_思考.png",
+        "bounds": [
+          1118,
+          369,
+          1413,
+          703
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Celes/11-boomerang/expressions/09_流口水.png",
+        "bounds": [
+          52,
+          733,
+          341,
+          1068
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Celes/11-boomerang/expressions/10_头顶铁盆.png",
+        "bounds": [
+          402,
+          741,
+          697,
+          1068
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Celes/11-boomerang/expressions/11_尴尬地笑.png",
+        "bounds": [
+          761,
+          733,
+          1059,
+          1068
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Celes/11-boomerang/expressions/12_犯困.png",
+        "bounds": [
+          1115,
+          733,
+          1415,
+          1068
+        ]
+      }
+    ],
+    "overlay": "characters/Celes/11-boomerang/overlay.png",
+    "square": "characters/Celes/11-boomerang/头像_方.png",
+    "circle": "characters/Celes/11-boomerang/头像_圆.png",
+    "sheet": "characters/Celes/11-boomerang/sheet.png"
+  },
+  {
+    "dir": "characters/Envy/11-boomerang",
+    "episode": "characters/Envy/11-boomerang",
+    "role": "Envy",
+    "costume": "运动风衣",
+    "outfit": "运动风衣",
+    "theme": "回旋镖大作战",
+    "title": "回旋镖大作战",
+    "number": "11",
+    "portrait": "characters/Envy/11-boomerang/master.png",
+    "sha256": "DADB5A369B2F1B287B4A1C42442775693F9C7B79F7706B3D22E6065E8E421944",
+    "atlases": [
+      "characters/Envy/11-boomerang/atlas.png"
+    ],
+    "atlas": "characters/Envy/11-boomerang/atlas.png",
+    "prompts": [
+      "characters/Envy/11-boomerang/portrait.txt",
+      "characters/Envy/11-boomerang/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Envy/11-boomerang/expressions/01_常态.png",
+        "bounds": [
+          48,
+          0,
+          318,
+          337
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Envy/11-boomerang/expressions/02_开心.png",
+        "bounds": [
+          410,
+          0,
+          680,
+          337
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Envy/11-boomerang/expressions/03_得意.png",
+        "bounds": [
+          772,
+          0,
+          1042,
+          337
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Envy/11-boomerang/expressions/04_生气.png",
+        "bounds": [
+          1134,
+          0,
+          1406,
+          337
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Envy/11-boomerang/expressions/05_伤心.png",
+        "bounds": [
+          48,
+          363,
+          318,
+          700
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Envy/11-boomerang/expressions/06_震惊.png",
+        "bounds": [
+          410,
+          363,
+          680,
+          700
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Envy/11-boomerang/expressions/07_无语.png",
+        "bounds": [
+          772,
+          363,
+          1042,
+          700
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Envy/11-boomerang/expressions/08_思考.png",
+        "bounds": [
+          1129,
+          363,
+          1408,
+          700
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Envy/11-boomerang/expressions/09_流口水.png",
+        "bounds": [
+          48,
+          726,
+          318,
+          1062
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Envy/11-boomerang/expressions/10_头顶铁盆.png",
+        "bounds": [
+          410,
+          726,
+          680,
+          1062
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Envy/11-boomerang/expressions/11_尴尬地笑.png",
+        "bounds": [
+          772,
+          726,
+          1042,
+          1062
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Envy/11-boomerang/expressions/12_犯困.png",
+        "bounds": [
+          1136,
+          726,
+          1406,
+          1062
+        ]
+      }
+    ],
+    "overlay": "characters/Envy/11-boomerang/overlay.png",
+    "square": "characters/Envy/11-boomerang/头像_方.png",
+    "circle": "characters/Envy/11-boomerang/头像_圆.png",
+    "sheet": "characters/Envy/11-boomerang/sheet.png"
+  },
+  {
+    "dir": "characters/Grenadia/11-boomerang",
+    "episode": "characters/Grenadia/11-boomerang",
+    "role": "Grenadia",
+    "costume": "运动风衣",
+    "outfit": "运动风衣",
+    "theme": "回旋镖大作战",
+    "title": "回旋镖大作战",
+    "number": "11",
+    "portrait": "characters/Grenadia/11-boomerang/master.png",
+    "sha256": "DC2AF2E8B08850BEF1BCA766D5973F26F58219371021749E43F7995D29D2076C",
+    "atlases": [
+      "characters/Grenadia/11-boomerang/atlas.png"
+    ],
+    "atlas": "characters/Grenadia/11-boomerang/atlas.png",
+    "prompts": [
+      "characters/Grenadia/11-boomerang/portrait.txt",
+      "characters/Grenadia/11-boomerang/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Grenadia/11-boomerang/expressions/01_常态.png",
+        "bounds": [
+          50,
+          13,
+          330,
+          328
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Grenadia/11-boomerang/expressions/02_开心.png",
+        "bounds": [
+          408,
+          14,
+          687,
+          328
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Grenadia/11-boomerang/expressions/03_得意.png",
+        "bounds": [
+          765,
+          13,
+          1044,
+          328
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Grenadia/11-boomerang/expressions/04_生气.png",
+        "bounds": [
+          1122,
+          13,
+          1401,
+          328
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Grenadia/11-boomerang/expressions/05_伤心.png",
+        "bounds": [
+          51,
+          379,
+          330,
+          693
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Grenadia/11-boomerang/expressions/06_震惊.png",
+        "bounds": [
+          407,
+          380,
+          686,
+          693
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Grenadia/11-boomerang/expressions/07_无语.png",
+        "bounds": [
+          765,
+          380,
+          1043,
+          693
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Grenadia/11-boomerang/expressions/08_思考.png",
+        "bounds": [
+          1122,
+          380,
+          1405,
+          693
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Grenadia/11-boomerang/expressions/09_流口水.png",
+        "bounds": [
+          52,
+          741,
+          331,
+          1056
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Grenadia/11-boomerang/expressions/10_头顶铁盆.png",
+        "bounds": [
+          408,
+          749,
+          687,
+          1056
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Grenadia/11-boomerang/expressions/11_尴尬地笑.png",
+        "bounds": [
+          766,
+          742,
+          1044,
+          1056
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Grenadia/11-boomerang/expressions/12_犯困.png",
+        "bounds": [
+          1123,
+          742,
+          1405,
+          1056
+        ]
+      }
+    ],
+    "overlay": "characters/Grenadia/11-boomerang/overlay.png",
+    "square": "characters/Grenadia/11-boomerang/头像_方.png",
+    "circle": "characters/Grenadia/11-boomerang/头像_圆.png",
+    "sheet": "characters/Grenadia/11-boomerang/sheet.png"
+  },
+  {
+    "dir": "characters/Mil/11-boomerang",
+    "episode": "characters/Mil/11-boomerang",
+    "role": "Mil",
+    "costume": "运动风衣",
+    "outfit": "运动风衣",
+    "theme": "回旋镖大作战",
+    "title": "回旋镖大作战",
+    "number": "11",
+    "portrait": "characters/Mil/11-boomerang/master.png",
+    "sha256": "27469CE8853AC19EE66CCF6474E51B3FABA85FC1CF23925B94F3692DE42216FF",
+    "atlases": [
+      "characters/Mil/11-boomerang/atlas.png"
+    ],
+    "atlas": "characters/Mil/11-boomerang/atlas.png",
+    "prompts": [
+      "characters/Mil/11-boomerang/portrait.txt",
+      "characters/Mil/11-boomerang/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Mil/11-boomerang/expressions/01_常态.png",
+        "bounds": [
+          33,
+          7,
+          328,
+          334
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Mil/11-boomerang/expressions/02_开心.png",
+        "bounds": [
+          395,
+          7,
+          690,
+          334
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Mil/11-boomerang/expressions/03_得意.png",
+        "bounds": [
+          756,
+          7,
+          1052,
+          334
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Mil/11-boomerang/expressions/04_生气.png",
+        "bounds": [
+          1119,
+          7,
+          1414,
+          334
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Mil/11-boomerang/expressions/05_伤心.png",
+        "bounds": [
+          32,
+          370,
+          328,
+          696
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Mil/11-boomerang/expressions/06_震惊.png",
+        "bounds": [
+          395,
+          370,
+          691,
+          696
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Mil/11-boomerang/expressions/07_无语.png",
+        "bounds": [
+          756,
+          370,
+          1052,
+          696
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Mil/11-boomerang/expressions/08_思考.png",
+        "bounds": [
+          1120,
+          370,
+          1419,
+          695
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Mil/11-boomerang/expressions/09_流口水.png",
+        "bounds": [
+          33,
+          732,
+          328,
+          1057
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Mil/11-boomerang/expressions/10_头顶铁盆.png",
+        "bounds": [
+          395,
+          745,
+          690,
+          1057
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Mil/11-boomerang/expressions/11_尴尬地笑.png",
+        "bounds": [
+          757,
+          732,
+          1052,
+          1058
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Mil/11-boomerang/expressions/12_犯困.png",
+        "bounds": [
+          1119,
+          732,
+          1414,
+          1058
+        ]
+      }
+    ],
+    "overlay": "characters/Mil/11-boomerang/overlay.png",
+    "square": "characters/Mil/11-boomerang/头像_方.png",
+    "circle": "characters/Mil/11-boomerang/头像_圆.png",
+    "sheet": "characters/Mil/11-boomerang/sheet.png"
+  },
+  {
+    "dir": "characters/Sera/11-boomerang",
+    "episode": "characters/Sera/11-boomerang",
+    "role": "Sera",
+    "costume": "运动风衣",
+    "outfit": "运动风衣",
+    "theme": "回旋镖大作战",
+    "title": "回旋镖大作战",
+    "number": "11",
+    "portrait": "characters/Sera/11-boomerang/master.png",
+    "sha256": "5681F0A3A35FBE5335F8635B64289C831F39877C80D7C4E42877EC5D4FEA1BA7",
+    "atlases": [
+      "characters/Sera/11-boomerang/atlas.png"
+    ],
+    "atlas": "characters/Sera/11-boomerang/atlas.png",
+    "prompts": [
+      "characters/Sera/11-boomerang/portrait.txt",
+      "characters/Sera/11-boomerang/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Sera/11-boomerang/expressions/01_常态.png",
+        "bounds": [
+          83,
+          4,
+          326,
+          333
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Sera/11-boomerang/expressions/02_开心.png",
+        "bounds": [
+          434,
+          4,
+          677,
+          333
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Sera/11-boomerang/expressions/03_得意.png",
+        "bounds": [
+          787,
+          4,
+          1034,
+          333
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Sera/11-boomerang/expressions/04_生气.png",
+        "bounds": [
+          1137,
+          4,
+          1382,
+          333
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Sera/11-boomerang/expressions/05_伤心.png",
+        "bounds": [
+          84,
+          369,
+          330,
+          696
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Sera/11-boomerang/expressions/06_震惊.png",
+        "bounds": [
+          432,
+          369,
+          679,
+          696
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Sera/11-boomerang/expressions/07_无语.png",
+        "bounds": [
+          784,
+          369,
+          1037,
+          696
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Sera/11-boomerang/expressions/08_思考.png",
+        "bounds": [
+          1138,
+          369,
+          1396,
+          696
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Sera/11-boomerang/expressions/09_流口水.png",
+        "bounds": [
+          82,
+          730,
+          334,
+          1063
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Sera/11-boomerang/expressions/10_头顶铁盆.png",
+        "bounds": [
+          430,
+          730,
+          681,
+          1063
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Sera/11-boomerang/expressions/11_尴尬地笑.png",
+        "bounds": [
+          784,
+          731,
+          1034,
+          1064
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Sera/11-boomerang/expressions/12_犯困.png",
+        "bounds": [
+          1135,
+          730,
+          1391,
+          1064
+        ]
+      }
+    ],
+    "overlay": "characters/Sera/11-boomerang/overlay.png",
+    "square": "characters/Sera/11-boomerang/头像_方.png",
+    "circle": "characters/Sera/11-boomerang/头像_圆.png",
+    "sheet": "characters/Sera/11-boomerang/sheet.png"
+  },
+  {
+    "dir": "characters/Ako/12-team",
+    "episode": "characters/Ako/12-team",
+    "role": "Ako",
+    "costume": "战队制服",
+    "outfit": "战队制服",
+    "theme": "回旋镖团队赛",
+    "title": "回旋镖团队赛",
+    "number": "12",
+    "portrait": "characters/Ako/12-team/master.png",
+    "sha256": "050994C6AA735B2018803C8CF98E4E15E80BAA18B15983C2F1DAD8E8C7929DBE",
+    "atlases": [
+      "characters/Ako/12-team/atlas.png"
+    ],
+    "atlas": "characters/Ako/12-team/atlas.png",
+    "prompts": [
+      "characters/Ako/12-team/portrait.txt",
+      "characters/Ako/12-team/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Ako/12-team/expressions/01_常态.png",
+        "bounds": [
+          38,
+          0,
+          326,
+          345
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Ako/12-team/expressions/02_开心.png",
+        "bounds": [
+          400,
+          0,
+          688,
+          345
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Ako/12-team/expressions/03_得意.png",
+        "bounds": [
+          762,
+          1,
+          1050,
+          345
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Ako/12-team/expressions/04_生气.png",
+        "bounds": [
+          1124,
+          0,
+          1412,
+          345
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Ako/12-team/expressions/05_伤心.png",
+        "bounds": [
+          38,
+          363,
+          326,
+          708
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Ako/12-team/expressions/06_震惊.png",
+        "bounds": [
+          400,
+          363,
+          688,
+          709
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Ako/12-team/expressions/07_无语.png",
+        "bounds": [
+          762,
+          363,
+          1050,
+          708
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Ako/12-team/expressions/08_思考.png",
+        "bounds": [
+          1122,
+          363,
+          1412,
+          709
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Ako/12-team/expressions/09_流口水.png",
+        "bounds": [
+          38,
+          726,
+          326,
+          1070
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Ako/12-team/expressions/10_头顶铁盆.png",
+        "bounds": [
+          400,
+          742,
+          688,
+          1070
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Ako/12-team/expressions/11_尴尬地笑.png",
+        "bounds": [
+          762,
+          726,
+          1050,
+          1070
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Ako/12-team/expressions/12_犯困.png",
+        "bounds": [
+          1124,
+          725,
+          1412,
+          1070
+        ]
+      }
+    ],
+    "overlay": "characters/Ako/12-team/overlay.png",
+    "square": "characters/Ako/12-team/头像_方.png",
+    "circle": "characters/Ako/12-team/头像_圆.png",
+    "sheet": "characters/Ako/12-team/sheet.png"
+  },
+  {
+    "dir": "characters/Celes/12-team",
+    "episode": "characters/Celes/12-team",
+    "role": "Celes",
+    "costume": "战队制服",
+    "outfit": "战队制服",
+    "theme": "回旋镖团队赛",
+    "title": "回旋镖团队赛",
+    "number": "12",
+    "portrait": "characters/Celes/12-team/master.png",
+    "sha256": "7CA1F7ACC30290631F28D176F7B72F609BF31B2E5C0CE118B184B7ED06C92D92",
+    "atlases": [
+      "characters/Celes/12-team/atlas.png"
+    ],
+    "atlas": "characters/Celes/12-team/atlas.png",
+    "prompts": [
+      "characters/Celes/12-team/portrait.txt",
+      "characters/Celes/12-team/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Celes/12-team/expressions/01_常态.png",
+        "bounds": [
+          68,
+          3,
+          355,
+          332
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Celes/12-team/expressions/02_开心.png",
+        "bounds": [
+          403,
+          3,
+          689,
+          332
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Celes/12-team/expressions/03_得意.png",
+        "bounds": [
+          739,
+          5,
+          1022,
+          332
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Celes/12-team/expressions/04_生气.png",
+        "bounds": [
+          1072,
+          5,
+          1355,
+          332
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Celes/12-team/expressions/05_伤心.png",
+        "bounds": [
+          67,
+          368,
+          356,
+          697
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Celes/12-team/expressions/06_震惊.png",
+        "bounds": [
+          403,
+          369,
+          688,
+          697
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Celes/12-team/expressions/07_无语.png",
+        "bounds": [
+          737,
+          369,
+          1022,
+          697
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Celes/12-team/expressions/08_思考.png",
+        "bounds": [
+          1073,
+          369,
+          1360,
+          697
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Celes/12-team/expressions/09_流口水.png",
+        "bounds": [
+          69,
+          733,
+          357,
+          1062
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Celes/12-team/expressions/10_头顶铁盆.png",
+        "bounds": [
+          404,
+          737,
+          691,
+          1062
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Celes/12-team/expressions/11_尴尬地笑.png",
+        "bounds": [
+          738,
+          733,
+          1026,
+          1062
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Celes/12-team/expressions/12_犯困.png",
+        "bounds": [
+          1074,
+          734,
+          1360,
+          1062
+        ]
+      }
+    ],
+    "overlay": "characters/Celes/12-team/overlay.png",
+    "square": "characters/Celes/12-team/头像_方.png",
+    "circle": "characters/Celes/12-team/头像_圆.png",
+    "sheet": "characters/Celes/12-team/sheet.png"
+  },
+  {
+    "dir": "characters/Envy/12-team",
+    "episode": "characters/Envy/12-team",
+    "role": "Envy",
+    "costume": "战队制服",
+    "outfit": "战队制服",
+    "theme": "回旋镖团队赛",
+    "title": "回旋镖团队赛",
+    "number": "12",
+    "portrait": "characters/Envy/12-team/master.png",
+    "sha256": "65F8F03283C2FBD627E96B370725484135375E6B94F62A111094659B6156F763",
+    "atlases": [
+      "characters/Envy/12-team/atlas.png"
+    ],
+    "atlas": "characters/Envy/12-team/atlas.png",
+    "prompts": [
+      "characters/Envy/12-team/portrait.txt",
+      "characters/Envy/12-team/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Envy/12-team/expressions/01_常态.png",
+        "bounds": [
+          28,
+          2,
+          334,
+          340
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Envy/12-team/expressions/02_开心.png",
+        "bounds": [
+          391,
+          2,
+          696,
+          340
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Envy/12-team/expressions/03_得意.png",
+        "bounds": [
+          753,
+          2,
+          1058,
+          340
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Envy/12-team/expressions/04_生气.png",
+        "bounds": [
+          1115,
+          2,
+          1420,
+          340
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Envy/12-team/expressions/05_伤心.png",
+        "bounds": [
+          28,
+          364,
+          334,
+          702
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Envy/12-team/expressions/06_震惊.png",
+        "bounds": [
+          390,
+          364,
+          696,
+          702
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Envy/12-team/expressions/07_无语.png",
+        "bounds": [
+          752,
+          364,
+          1058,
+          702
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Envy/12-team/expressions/08_思考.png",
+        "bounds": [
+          1115,
+          365,
+          1419,
+          702
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Envy/12-team/expressions/09_流口水.png",
+        "bounds": [
+          28,
+          727,
+          334,
+          1065
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Envy/12-team/expressions/10_头顶铁盆.png",
+        "bounds": [
+          390,
+          730,
+          696,
+          1066
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Envy/12-team/expressions/11_尴尬地笑.png",
+        "bounds": [
+          752,
+          727,
+          1058,
+          1066
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Envy/12-team/expressions/12_犯困.png",
+        "bounds": [
+          1115,
+          727,
+          1420,
+          1066
+        ]
+      }
+    ],
+    "overlay": "characters/Envy/12-team/overlay.png",
+    "square": "characters/Envy/12-team/头像_方.png",
+    "circle": "characters/Envy/12-team/头像_圆.png",
+    "sheet": "characters/Envy/12-team/sheet.png"
+  },
+  {
+    "dir": "characters/Grenadia/12-team",
+    "episode": "characters/Grenadia/12-team",
+    "role": "Grenadia",
+    "costume": "战队制服",
+    "outfit": "战队制服",
+    "theme": "回旋镖团队赛",
+    "title": "回旋镖团队赛",
+    "number": "12",
+    "portrait": "characters/Grenadia/12-team/master.png",
+    "sha256": "94AC488C7A01B61282769159D81E27A1FB62FE427E3F8EE542BF8A41C4F31AD9",
+    "atlases": [
+      "characters/Grenadia/12-team/atlas.png"
+    ],
+    "atlas": "characters/Grenadia/12-team/atlas.png",
+    "prompts": [
+      "characters/Grenadia/12-team/portrait.txt",
+      "characters/Grenadia/12-team/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Grenadia/12-team/expressions/01_常态.png",
+        "bounds": [
+          45,
+          5,
+          340,
+          335
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Grenadia/12-team/expressions/02_开心.png",
+        "bounds": [
+          407,
+          5,
+          702,
+          335
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Grenadia/12-team/expressions/03_得意.png",
+        "bounds": [
+          769,
+          5,
+          1064,
+          335
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Grenadia/12-team/expressions/04_生气.png",
+        "bounds": [
+          1131,
+          5,
+          1426,
+          335
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Grenadia/12-team/expressions/05_伤心.png",
+        "bounds": [
+          45,
+          368,
+          340,
+          697
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Grenadia/12-team/expressions/06_震惊.png",
+        "bounds": [
+          408,
+          368,
+          701,
+          697
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Grenadia/12-team/expressions/07_无语.png",
+        "bounds": [
+          769,
+          368,
+          1064,
+          697
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Grenadia/12-team/expressions/08_思考.png",
+        "bounds": [
+          1137,
+          368,
+          1427,
+          697
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Grenadia/12-team/expressions/09_流口水.png",
+        "bounds": [
+          45,
+          730,
+          339,
+          1059
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Grenadia/12-team/expressions/10_头顶铁盆.png",
+        "bounds": [
+          408,
+          731,
+          702,
+          1059
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Grenadia/12-team/expressions/11_尴尬地笑.png",
+        "bounds": [
+          769,
+          730,
+          1064,
+          1059
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Grenadia/12-team/expressions/12_犯困.png",
+        "bounds": [
+          1131,
+          730,
+          1426,
+          1059
+        ]
+      }
+    ],
+    "overlay": "characters/Grenadia/12-team/overlay.png",
+    "square": "characters/Grenadia/12-team/头像_方.png",
+    "circle": "characters/Grenadia/12-team/头像_圆.png",
+    "sheet": "characters/Grenadia/12-team/sheet.png"
+  },
+  {
+    "dir": "characters/Mil/12-team",
+    "episode": "characters/Mil/12-team",
+    "role": "Mil",
+    "costume": "战队制服",
+    "outfit": "战队制服",
+    "theme": "回旋镖团队赛",
+    "title": "回旋镖团队赛",
+    "number": "12",
+    "portrait": "characters/Mil/12-team/master.png",
+    "sha256": "B7682FD9839E4A9B2D042BDB3265C5454179CB6D40D1EEB9FB9236B97DC43F9A",
+    "atlases": [
+      "characters/Mil/12-team/atlas.png"
+    ],
+    "atlas": "characters/Mil/12-team/atlas.png",
+    "prompts": [
+      "characters/Mil/12-team/portrait.txt",
+      "characters/Mil/12-team/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Mil/12-team/expressions/01_常态.png",
+        "bounds": [
+          34,
+          4,
+          347,
+          325
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Mil/12-team/expressions/02_开心.png",
+        "bounds": [
+          390,
+          4,
+          704,
+          325
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Mil/12-team/expressions/03_得意.png",
+        "bounds": [
+          746,
+          4,
+          1061,
+          325
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Mil/12-team/expressions/04_生气.png",
+        "bounds": [
+          1103,
+          4,
+          1419,
+          325
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Mil/12-team/expressions/05_伤心.png",
+        "bounds": [
+          35,
+          369,
+          348,
+          690
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Mil/12-team/expressions/06_震惊.png",
+        "bounds": [
+          391,
+          369,
+          705,
+          690
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Mil/12-team/expressions/07_无语.png",
+        "bounds": [
+          747,
+          369,
+          1062,
+          690
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Mil/12-team/expressions/08_思考.png",
+        "bounds": [
+          1108,
+          369,
+          1420,
+          690
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Mil/12-team/expressions/09_流口水.png",
+        "bounds": [
+          35,
+          734,
+          349,
+          1054
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Mil/12-team/expressions/10_头顶铁盆.png",
+        "bounds": [
+          395,
+          744,
+          706,
+          1054
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Mil/12-team/expressions/11_尴尬地笑.png",
+        "bounds": [
+          751,
+          734,
+          1062,
+          1054
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Mil/12-team/expressions/12_犯困.png",
+        "bounds": [
+          1108,
+          734,
+          1419,
+          1054
+        ]
+      }
+    ],
+    "overlay": "characters/Mil/12-team/overlay.png",
+    "square": "characters/Mil/12-team/头像_方.png",
+    "circle": "characters/Mil/12-team/头像_圆.png",
+    "sheet": "characters/Mil/12-team/sheet.png"
+  },
+  {
+    "dir": "characters/Sera/12-team",
+    "episode": "characters/Sera/12-team",
+    "role": "Sera",
+    "costume": "战队制服",
+    "outfit": "战队制服",
+    "theme": "回旋镖团队赛",
+    "title": "回旋镖团队赛",
+    "number": "12",
+    "portrait": "characters/Sera/12-team/master.png",
+    "sha256": "168C6BA28A7AF952BE1E7B2C7709F4A4C37D0DBE48B42F4C45F71EDDB99CEE3C",
+    "atlases": [
+      "characters/Sera/12-team/atlas.png"
+    ],
+    "atlas": "characters/Sera/12-team/atlas.png",
+    "prompts": [
+      "characters/Sera/12-team/portrait.txt",
+      "characters/Sera/12-team/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Sera/12-team/expressions/01_常态.png",
+        "bounds": [
+          68,
+          1,
+          346,
+          345
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Sera/12-team/expressions/02_开心.png",
+        "bounds": [
+          413,
+          3,
+          691,
+          345
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Sera/12-team/expressions/03_得意.png",
+        "bounds": [
+          759,
+          2,
+          1037,
+          345
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Sera/12-team/expressions/04_生气.png",
+        "bounds": [
+          1103,
+          2,
+          1383,
+          345
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Sera/12-team/expressions/05_伤心.png",
+        "bounds": [
+          68,
+          366,
+          347,
+          707
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Sera/12-team/expressions/06_震惊.png",
+        "bounds": [
+          413,
+          367,
+          691,
+          707
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Sera/12-team/expressions/07_无语.png",
+        "bounds": [
+          759,
+          367,
+          1038,
+          707
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Sera/12-team/expressions/08_思考.png",
+        "bounds": [
+          1103,
+          367,
+          1384,
+          707
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Sera/12-team/expressions/09_流口水.png",
+        "bounds": [
+          68,
+          728,
+          347,
+          1069
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Sera/12-team/expressions/10_头顶铁盆.png",
+        "bounds": [
+          413,
+          757,
+          691,
+          1069
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Sera/12-team/expressions/11_尴尬地笑.png",
+        "bounds": [
+          759,
+          728,
+          1038,
+          1069
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Sera/12-team/expressions/12_犯困.png",
+        "bounds": [
+          1103,
+          728,
+          1384,
+          1069
+        ]
+      }
+    ],
+    "overlay": "characters/Sera/12-team/overlay.png",
+    "square": "characters/Sera/12-team/头像_方.png",
+    "circle": "characters/Sera/12-team/头像_圆.png",
+    "sheet": "characters/Sera/12-team/sheet.png"
+  },
+  {
+    "dir": "characters/Ako/13-soccer",
+    "episode": "characters/Ako/13-soccer",
+    "role": "Ako",
+    "costume": "足球队服",
+    "outfit": "足球队服",
+    "theme": "训练 AI 踢足球",
+    "title": "训练 AI 踢足球",
+    "number": "13",
+    "portrait": "characters/Ako/13-soccer/master.png",
+    "sha256": "632257AD412FE4F0BF92F2DEDFC20DB1533454F095B61DFDFB971ECF16C34E50",
+    "atlases": [
+      "characters/Ako/13-soccer/atlas.png"
+    ],
+    "atlas": "characters/Ako/13-soccer/atlas.png",
+    "prompts": [
+      "characters/Ako/13-soccer/portrait.txt",
+      "characters/Ako/13-soccer/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Ako/13-soccer/expressions/01_常态.png",
+        "bounds": [
+          45,
+          7,
+          333,
+          343
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Ako/13-soccer/expressions/02_开心.png",
+        "bounds": [
+          405,
+          7,
+          692,
+          343
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Ako/13-soccer/expressions/03_得意.png",
+        "bounds": [
+          763,
+          7,
+          1050,
+          343
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Ako/13-soccer/expressions/04_生气.png",
+        "bounds": [
+          1119,
+          7,
+          1407,
+          343
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Ako/13-soccer/expressions/05_伤心.png",
+        "bounds": [
+          45,
+          371,
+          334,
+          705
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Ako/13-soccer/expressions/06_震惊.png",
+        "bounds": [
+          404,
+          371,
+          692,
+          705
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Ako/13-soccer/expressions/07_无语.png",
+        "bounds": [
+          763,
+          371,
+          1051,
+          705
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Ako/13-soccer/expressions/08_思考.png",
+        "bounds": [
+          1128,
+          369,
+          1416,
+          705
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Ako/13-soccer/expressions/09_流口水.png",
+        "bounds": [
+          45,
+          732,
+          333,
+          1068
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Ako/13-soccer/expressions/10_头顶铁盆.png",
+        "bounds": [
+          404,
+          745,
+          692,
+          1068
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Ako/13-soccer/expressions/11_尴尬地笑.png",
+        "bounds": [
+          763,
+          732,
+          1051,
+          1068
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Ako/13-soccer/expressions/12_犯困.png",
+        "bounds": [
+          1119,
+          733,
+          1409,
+          1068
+        ]
+      }
+    ],
+    "overlay": "characters/Ako/13-soccer/overlay.png",
+    "square": "characters/Ako/13-soccer/头像_方.png",
+    "circle": "characters/Ako/13-soccer/头像_圆.png",
+    "sheet": "characters/Ako/13-soccer/sheet.png"
+  },
+  {
+    "dir": "characters/Celes/13-soccer",
+    "episode": "characters/Celes/13-soccer",
+    "role": "Celes",
+    "costume": "足球队服",
+    "outfit": "足球队服",
+    "theme": "训练 AI 踢足球",
+    "title": "训练 AI 踢足球",
+    "number": "13",
+    "portrait": "characters/Celes/13-soccer/master.png",
+    "sha256": "A24BAAA5E05791328873CD7D775D2125E49C49E19A64F9C3DF829F5E405629D8",
+    "atlases": [
+      "characters/Celes/13-soccer/atlas.png"
+    ],
+    "atlas": "characters/Celes/13-soccer/atlas.png",
+    "prompts": [
+      "characters/Celes/13-soccer/portrait.txt",
+      "characters/Celes/13-soccer/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Celes/13-soccer/expressions/01_常态.png",
+        "bounds": [
+          53,
+          3,
+          341,
+          333
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Celes/13-soccer/expressions/02_开心.png",
+        "bounds": [
+          415,
+          3,
+          704,
+          333
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Celes/13-soccer/expressions/03_得意.png",
+        "bounds": [
+          777,
+          3,
+          1066,
+          333
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Celes/13-soccer/expressions/04_生气.png",
+        "bounds": [
+          1139,
+          2,
+          1427,
+          333
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Celes/13-soccer/expressions/05_伤心.png",
+        "bounds": [
+          53,
+          367,
+          342,
+          695
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Celes/13-soccer/expressions/06_震惊.png",
+        "bounds": [
+          414,
+          367,
+          705,
+          695
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Celes/13-soccer/expressions/07_无语.png",
+        "bounds": [
+          776,
+          367,
+          1066,
+          695
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Celes/13-soccer/expressions/08_思考.png",
+        "bounds": [
+          1140,
+          367,
+          1430,
+          695
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Celes/13-soccer/expressions/09_流口水.png",
+        "bounds": [
+          53,
+          729,
+          343,
+          1057
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Celes/13-soccer/expressions/10_头顶铁盆.png",
+        "bounds": [
+          411,
+          740,
+          704,
+          1057
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Celes/13-soccer/expressions/11_尴尬地笑.png",
+        "bounds": [
+          777,
+          729,
+          1066,
+          1057
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Celes/13-soccer/expressions/12_犯困.png",
+        "bounds": [
+          1140,
+          729,
+          1428,
+          1057
+        ]
+      }
+    ],
+    "overlay": "characters/Celes/13-soccer/overlay.png",
+    "square": "characters/Celes/13-soccer/头像_方.png",
+    "circle": "characters/Celes/13-soccer/头像_圆.png",
+    "sheet": "characters/Celes/13-soccer/sheet.png"
+  },
+  {
+    "dir": "characters/Envy/13-soccer",
+    "episode": "characters/Envy/13-soccer",
+    "role": "Envy",
+    "costume": "足球队服",
+    "outfit": "足球队服",
+    "theme": "训练 AI 踢足球",
+    "title": "训练 AI 踢足球",
+    "number": "13",
+    "portrait": "characters/Envy/13-soccer/master.png",
+    "sha256": "B5E1CFDD16CB83083DC42BDF396012C2DF572E95660471D9435565E1077FE556",
+    "atlases": [
+      "characters/Envy/13-soccer/atlas.png"
+    ],
+    "atlas": "characters/Envy/13-soccer/atlas.png",
+    "prompts": [
+      "characters/Envy/13-soccer/portrait.txt",
+      "characters/Envy/13-soccer/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Envy/13-soccer/expressions/01_常态.png",
+        "bounds": [
+          41,
+          3,
+          326,
+          332
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Envy/13-soccer/expressions/02_开心.png",
+        "bounds": [
+          403,
+          3,
+          688,
+          332
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Envy/13-soccer/expressions/03_得意.png",
+        "bounds": [
+          765,
+          3,
+          1050,
+          332
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Envy/13-soccer/expressions/04_生气.png",
+        "bounds": [
+          1127,
+          3,
+          1412,
+          332
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Envy/13-soccer/expressions/05_伤心.png",
+        "bounds": [
+          40,
+          366,
+          326,
+          694
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Envy/13-soccer/expressions/06_震惊.png",
+        "bounds": [
+          403,
+          366,
+          688,
+          694
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Envy/13-soccer/expressions/07_无语.png",
+        "bounds": [
+          765,
+          366,
+          1050,
+          694
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Envy/13-soccer/expressions/08_思考.png",
+        "bounds": [
+          1127,
+          365,
+          1412,
+          694
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Envy/13-soccer/expressions/09_流口水.png",
+        "bounds": [
+          40,
+          728,
+          326,
+          1056
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Envy/13-soccer/expressions/10_头顶铁盆.png",
+        "bounds": [
+          403,
+          731,
+          688,
+          1056
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Envy/13-soccer/expressions/11_尴尬地笑.png",
+        "bounds": [
+          765,
+          728,
+          1050,
+          1056
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Envy/13-soccer/expressions/12_犯困.png",
+        "bounds": [
+          1127,
+          728,
+          1412,
+          1056
+        ]
+      }
+    ],
+    "overlay": "characters/Envy/13-soccer/overlay.png",
+    "square": "characters/Envy/13-soccer/头像_方.png",
+    "circle": "characters/Envy/13-soccer/头像_圆.png",
+    "sheet": "characters/Envy/13-soccer/sheet.png"
+  },
+  {
+    "dir": "characters/Grenadia/13-soccer",
+    "episode": "characters/Grenadia/13-soccer",
+    "role": "Grenadia",
+    "costume": "足球队服",
+    "outfit": "足球队服",
+    "theme": "训练 AI 踢足球",
+    "title": "训练 AI 踢足球",
+    "number": "13",
+    "portrait": "characters/Grenadia/13-soccer/master.png",
+    "sha256": "BC0451D49624F986BFC630DB10326E83BDF2F23BFED8260556217EFCD01167F0",
+    "atlases": [
+      "characters/Grenadia/13-soccer/atlas.png"
+    ],
+    "atlas": "characters/Grenadia/13-soccer/atlas.png",
+    "prompts": [
+      "characters/Grenadia/13-soccer/portrait.txt",
+      "characters/Grenadia/13-soccer/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Grenadia/13-soccer/expressions/01_常态.png",
+        "bounds": [
+          44,
+          12,
+          333,
+          330
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Grenadia/13-soccer/expressions/02_开心.png",
+        "bounds": [
+          401,
+          12,
+          688,
+          330
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Grenadia/13-soccer/expressions/03_得意.png",
+        "bounds": [
+          760,
+          12,
+          1046,
+          330
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Grenadia/13-soccer/expressions/04_生气.png",
+        "bounds": [
+          1118,
+          12,
+          1400,
+          330
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Grenadia/13-soccer/expressions/05_伤心.png",
+        "bounds": [
+          44,
+          378,
+          334,
+          695
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Grenadia/13-soccer/expressions/06_震惊.png",
+        "bounds": [
+          401,
+          379,
+          691,
+          695
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Grenadia/13-soccer/expressions/07_无语.png",
+        "bounds": [
+          759,
+          379,
+          1047,
+          695
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Grenadia/13-soccer/expressions/08_思考.png",
+        "bounds": [
+          1121,
+          381,
+          1405,
+          694
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Grenadia/13-soccer/expressions/09_流口水.png",
+        "bounds": [
+          44,
+          741,
+          334,
+          1058
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Grenadia/13-soccer/expressions/10_头顶铁盆.png",
+        "bounds": [
+          403,
+          742,
+          691,
+          1058
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Grenadia/13-soccer/expressions/11_尴尬地笑.png",
+        "bounds": [
+          761,
+          741,
+          1047,
+          1058
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Grenadia/13-soccer/expressions/12_犯困.png",
+        "bounds": [
+          1120,
+          742,
+          1408,
+          1058
+        ]
+      }
+    ],
+    "overlay": "characters/Grenadia/13-soccer/overlay.png",
+    "square": "characters/Grenadia/13-soccer/头像_方.png",
+    "circle": "characters/Grenadia/13-soccer/头像_圆.png",
+    "sheet": "characters/Grenadia/13-soccer/sheet.png"
+  },
+  {
+    "dir": "characters/Mil/13-soccer",
+    "episode": "characters/Mil/13-soccer",
+    "role": "Mil",
+    "costume": "足球队服",
+    "outfit": "足球队服",
+    "theme": "训练 AI 踢足球",
+    "title": "训练 AI 踢足球",
+    "number": "13",
+    "portrait": "characters/Mil/13-soccer/master.png",
+    "sha256": "B3884FC7169685EAC338A7E75A2EF6EA88C3E78F7EC7175C2C002E8074B12867",
+    "atlases": [
+      "characters/Mil/13-soccer/atlas.png"
+    ],
+    "atlas": "characters/Mil/13-soccer/atlas.png",
+    "prompts": [
+      "characters/Mil/13-soccer/portrait.txt",
+      "characters/Mil/13-soccer/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Mil/13-soccer/expressions/01_常态.png",
+        "bounds": [
+          35,
+          4,
+          343,
+          334
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Mil/13-soccer/expressions/02_开心.png",
+        "bounds": [
+          397,
+          6,
+          706,
+          334
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Mil/13-soccer/expressions/03_得意.png",
+        "bounds": [
+          758,
+          6,
+          1067,
+          334
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Mil/13-soccer/expressions/04_生气.png",
+        "bounds": [
+          1121,
+          5,
+          1429,
+          334
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Mil/13-soccer/expressions/05_伤心.png",
+        "bounds": [
+          35,
+          369,
+          344,
+          696
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Mil/13-soccer/expressions/06_震惊.png",
+        "bounds": [
+          397,
+          369,
+          707,
+          696
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Mil/13-soccer/expressions/07_无语.png",
+        "bounds": [
+          760,
+          369,
+          1067,
+          696
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Mil/13-soccer/expressions/08_思考.png",
+        "bounds": [
+          1120,
+          370,
+          1431,
+          696
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Mil/13-soccer/expressions/09_流口水.png",
+        "bounds": [
+          36,
+          732,
+          344,
+          1059
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Mil/13-soccer/expressions/10_头顶铁盆.png",
+        "bounds": [
+          400,
+          734,
+          703,
+          1059
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Mil/13-soccer/expressions/11_尴尬地笑.png",
+        "bounds": [
+          759,
+          732,
+          1069,
+          1059
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Mil/13-soccer/expressions/12_犯困.png",
+        "bounds": [
+          1120,
+          732,
+          1432,
+          1059
+        ]
+      }
+    ],
+    "overlay": "characters/Mil/13-soccer/overlay.png",
+    "square": "characters/Mil/13-soccer/头像_方.png",
+    "circle": "characters/Mil/13-soccer/头像_圆.png",
+    "sheet": "characters/Mil/13-soccer/sheet.png"
+  },
+  {
+    "dir": "characters/Sera/13-soccer",
+    "episode": "characters/Sera/13-soccer",
+    "role": "Sera",
+    "costume": "足球队服",
+    "outfit": "足球队服",
+    "theme": "训练 AI 踢足球",
+    "title": "训练 AI 踢足球",
+    "number": "13",
+    "portrait": "characters/Sera/13-soccer/master.png",
+    "sha256": "F15C2C0981E6A261DB80DAD3461D3A0AB2D76081A15C38A5566614583EF78932",
+    "atlases": [
+      "characters/Sera/13-soccer/atlas.png"
+    ],
+    "atlas": "characters/Sera/13-soccer/atlas.png",
+    "prompts": [
+      "characters/Sera/13-soccer/portrait.txt",
+      "characters/Sera/13-soccer/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Sera/13-soccer/expressions/01_常态.png",
+        "bounds": [
+          71,
+          2,
+          324,
+          344
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Sera/13-soccer/expressions/02_开心.png",
+        "bounds": [
+          423,
+          3,
+          677,
+          344
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Sera/13-soccer/expressions/03_得意.png",
+        "bounds": [
+          775,
+          2,
+          1029,
+          344
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Sera/13-soccer/expressions/04_生气.png",
+        "bounds": [
+          1126,
+          2,
+          1379,
+          344
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Sera/13-soccer/expressions/05_伤心.png",
+        "bounds": [
+          71,
+          365,
+          325,
+          706
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Sera/13-soccer/expressions/06_震惊.png",
+        "bounds": [
+          423,
+          365,
+          678,
+          705
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Sera/13-soccer/expressions/07_无语.png",
+        "bounds": [
+          774,
+          365,
+          1033,
+          705
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Sera/13-soccer/expressions/08_思考.png",
+        "bounds": [
+          1133,
+          364,
+          1393,
+          705
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Sera/13-soccer/expressions/09_流口水.png",
+        "bounds": [
+          72,
+          726,
+          330,
+          1068
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Sera/13-soccer/expressions/10_头顶铁盆.png",
+        "bounds": [
+          424,
+          748,
+          680,
+          1068
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Sera/13-soccer/expressions/11_尴尬地笑.png",
+        "bounds": [
+          776,
+          726,
+          1033,
+          1068
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Sera/13-soccer/expressions/12_犯困.png",
+        "bounds": [
+          1129,
+          726,
+          1390,
+          1068
+        ]
+      }
+    ],
+    "overlay": "characters/Sera/13-soccer/overlay.png",
+    "square": "characters/Sera/13-soccer/头像_方.png",
+    "circle": "characters/Sera/13-soccer/头像_圆.png",
+    "sheet": "characters/Sera/13-soccer/sheet.png"
+  },
+  {
+    "dir": "characters/Ako/14-plaid",
+    "episode": "characters/Ako/14-plaid",
+    "role": "Ako",
+    "costume": "格子衫",
+    "outfit": "格子衫",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 老员工",
+    "number": "14A",
+    "portrait": "characters/Ako/14-plaid/master.png",
+    "sha256": "0DEC5E55D6BB2542E5CC8CEAF15EF7B5A85497D4A4EE8BBF1404289C35F5EF14",
+    "atlases": [
+      "characters/Ako/14-plaid/atlas.png"
+    ],
+    "atlas": "characters/Ako/14-plaid/atlas.png",
+    "prompts": [
+      "characters/Ako/14-plaid/portrait.txt",
+      "characters/Ako/14-plaid/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Ako/14-plaid/expressions/01_常态.png",
+        "bounds": [
+          59,
+          3,
+          313,
+          342
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Ako/14-plaid/expressions/02_开心.png",
+        "bounds": [
+          421,
+          4,
+          675,
+          342
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Ako/14-plaid/expressions/03_得意.png",
+        "bounds": [
+          783,
+          4,
+          1037,
+          342
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Ako/14-plaid/expressions/04_生气.png",
+        "bounds": [
+          1145,
+          4,
+          1399,
+          342
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Ako/14-plaid/expressions/05_伤心.png",
+        "bounds": [
+          59,
+          366,
+          313,
+          704
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Ako/14-plaid/expressions/06_震惊.png",
+        "bounds": [
+          421,
+          366,
+          675,
+          704
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Ako/14-plaid/expressions/07_无语.png",
+        "bounds": [
+          783,
+          366,
+          1037,
+          704
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Ako/14-plaid/expressions/08_思考.png",
+        "bounds": [
+          1145,
+          366,
+          1400,
+          705
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Ako/14-plaid/expressions/09_流口水.png",
+        "bounds": [
+          59,
+          729,
+          313,
+          1068
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Ako/14-plaid/expressions/10_头顶铁盆.png",
+        "bounds": [
+          421,
+          744,
+          679,
+          1068
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Ako/14-plaid/expressions/11_尴尬地笑.png",
+        "bounds": [
+          783,
+          729,
+          1037,
+          1068
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Ako/14-plaid/expressions/12_犯困.png",
+        "bounds": [
+          1145,
+          729,
+          1399,
+          1068
+        ]
+      }
+    ],
+    "overlay": "characters/Ako/14-plaid/overlay.png",
+    "square": "characters/Ako/14-plaid/头像_方.png",
+    "circle": "characters/Ako/14-plaid/头像_圆.png",
+    "sheet": "characters/Ako/14-plaid/sheet.png"
+  },
+  {
+    "dir": "characters/Celes/14-plaid",
+    "episode": "characters/Celes/14-plaid",
+    "role": "Celes",
+    "costume": "格子衫",
+    "outfit": "格子衫",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 老员工",
+    "number": "14A",
+    "portrait": "characters/Celes/14-plaid/master.png",
+    "sha256": "3E70F60DEABD7DAB96E6FF328B351D01DAE771F58C3A861B451D312848F27A8B",
+    "atlases": [
+      "characters/Celes/14-plaid/atlas.png"
+    ],
+    "atlas": "characters/Celes/14-plaid/atlas.png",
+    "prompts": [
+      "characters/Celes/14-plaid/portrait.txt",
+      "characters/Celes/14-plaid/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Celes/14-plaid/expressions/01_常态.png",
+        "bounds": [
+          62,
+          0,
+          340,
+          329
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Celes/14-plaid/expressions/02_开心.png",
+        "bounds": [
+          417,
+          0,
+          695,
+          329
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Celes/14-plaid/expressions/03_得意.png",
+        "bounds": [
+          775,
+          0,
+          1052,
+          329
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Celes/14-plaid/expressions/04_生气.png",
+        "bounds": [
+          1131,
+          0,
+          1405,
+          329
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Celes/14-plaid/expressions/05_伤心.png",
+        "bounds": [
+          60,
+          361,
+          340,
+          693
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Celes/14-plaid/expressions/06_震惊.png",
+        "bounds": [
+          417,
+          361,
+          695,
+          693
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Celes/14-plaid/expressions/07_无语.png",
+        "bounds": [
+          773,
+          362,
+          1052,
+          693
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Celes/14-plaid/expressions/08_思考.png",
+        "bounds": [
+          1131,
+          362,
+          1413,
+          693
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Celes/14-plaid/expressions/09_流口水.png",
+        "bounds": [
+          61,
+          724,
+          340,
+          1055
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Celes/14-plaid/expressions/10_头顶铁盆.png",
+        "bounds": [
+          414,
+          732,
+          698,
+          1055
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Celes/14-plaid/expressions/11_尴尬地笑.png",
+        "bounds": [
+          774,
+          725,
+          1053,
+          1055
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Celes/14-plaid/expressions/12_犯困.png",
+        "bounds": [
+          1132,
+          725,
+          1413,
+          1055
+        ]
+      }
+    ],
+    "overlay": "characters/Celes/14-plaid/overlay.png",
+    "square": "characters/Celes/14-plaid/头像_方.png",
+    "circle": "characters/Celes/14-plaid/头像_圆.png",
+    "sheet": "characters/Celes/14-plaid/sheet.png"
+  },
+  {
+    "dir": "characters/Envy/14-plaid",
+    "episode": "characters/Envy/14-plaid",
+    "role": "Envy",
+    "costume": "格子衫",
+    "outfit": "格子衫",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 老员工",
+    "number": "14A",
+    "portrait": "characters/Envy/14-plaid/master.png",
+    "sha256": "3C4AAAA07B4B5A106730607D30EE0FFF1621ED892E142111ACF3AEA485F222BA",
+    "atlases": [
+      "characters/Envy/14-plaid/atlas.png"
+    ],
+    "atlas": "characters/Envy/14-plaid/atlas.png",
+    "prompts": [
+      "characters/Envy/14-plaid/portrait.txt",
+      "characters/Envy/14-plaid/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Envy/14-plaid/expressions/01_常态.png",
+        "bounds": [
+          45,
+          4,
+          320,
+          335
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Envy/14-plaid/expressions/02_开心.png",
+        "bounds": [
+          408,
+          4,
+          682,
+          335
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Envy/14-plaid/expressions/03_得意.png",
+        "bounds": [
+          769,
+          4,
+          1044,
+          335
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Envy/14-plaid/expressions/04_生气.png",
+        "bounds": [
+          1132,
+          4,
+          1406,
+          335
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Envy/14-plaid/expressions/05_伤心.png",
+        "bounds": [
+          45,
+          367,
+          320,
+          697
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Envy/14-plaid/expressions/06_震惊.png",
+        "bounds": [
+          407,
+          367,
+          683,
+          697
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Envy/14-plaid/expressions/07_无语.png",
+        "bounds": [
+          770,
+          367,
+          1045,
+          697
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Envy/14-plaid/expressions/08_思考.png",
+        "bounds": [
+          1132,
+          367,
+          1406,
+          697
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Envy/14-plaid/expressions/09_流口水.png",
+        "bounds": [
+          46,
+          729,
+          320,
+          1059
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Envy/14-plaid/expressions/10_头顶铁盆.png",
+        "bounds": [
+          408,
+          736,
+          682,
+          1059
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Envy/14-plaid/expressions/11_尴尬地笑.png",
+        "bounds": [
+          770,
+          729,
+          1044,
+          1059
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Envy/14-plaid/expressions/12_犯困.png",
+        "bounds": [
+          1132,
+          729,
+          1406,
+          1059
+        ]
+      }
+    ],
+    "overlay": "characters/Envy/14-plaid/overlay.png",
+    "square": "characters/Envy/14-plaid/头像_方.png",
+    "circle": "characters/Envy/14-plaid/头像_圆.png",
+    "sheet": "characters/Envy/14-plaid/sheet.png"
+  },
+  {
+    "dir": "characters/Grenadia/14-plaid",
+    "episode": "characters/Grenadia/14-plaid",
+    "role": "Grenadia",
+    "costume": "格子衫",
+    "outfit": "格子衫",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 老员工",
+    "number": "14A",
+    "portrait": "characters/Grenadia/14-plaid/master.png",
+    "sha256": "E742EF1906F48B8A2A3862CE6493C4D31D132816D358E898FE9462F4343F1ACC",
+    "atlases": [
+      "characters/Grenadia/14-plaid/atlas.png"
+    ],
+    "atlas": "characters/Grenadia/14-plaid/atlas.png",
+    "prompts": [
+      "characters/Grenadia/14-plaid/portrait.txt",
+      "characters/Grenadia/14-plaid/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Grenadia/14-plaid/expressions/01_常态.png",
+        "bounds": [
+          71,
+          6,
+          362,
+          337
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Grenadia/14-plaid/expressions/02_开心.png",
+        "bounds": [
+          414,
+          7,
+          704,
+          337
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Grenadia/14-plaid/expressions/03_得意.png",
+        "bounds": [
+          752,
+          8,
+          1044,
+          337
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Grenadia/14-plaid/expressions/04_生气.png",
+        "bounds": [
+          1091,
+          9,
+          1381,
+          337
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Grenadia/14-plaid/expressions/05_伤心.png",
+        "bounds": [
+          72,
+          372,
+          362,
+          697
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Grenadia/14-plaid/expressions/06_震惊.png",
+        "bounds": [
+          413,
+          371,
+          703,
+          697
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Grenadia/14-plaid/expressions/07_无语.png",
+        "bounds": [
+          753,
+          371,
+          1044,
+          697
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Grenadia/14-plaid/expressions/08_思考.png",
+        "bounds": [
+          1092,
+          372,
+          1385,
+          697
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Grenadia/14-plaid/expressions/09_流口水.png",
+        "bounds": [
+          69,
+          737,
+          363,
+          1066
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Grenadia/14-plaid/expressions/10_头顶铁盆.png",
+        "bounds": [
+          406,
+          742,
+          710,
+          1066
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Grenadia/14-plaid/expressions/11_尴尬地笑.png",
+        "bounds": [
+          752,
+          737,
+          1047,
+          1066
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Grenadia/14-plaid/expressions/12_犯困.png",
+        "bounds": [
+          1092,
+          740,
+          1385,
+          1066
+        ]
+      }
+    ],
+    "overlay": "characters/Grenadia/14-plaid/overlay.png",
+    "square": "characters/Grenadia/14-plaid/头像_方.png",
+    "circle": "characters/Grenadia/14-plaid/头像_圆.png",
+    "sheet": "characters/Grenadia/14-plaid/sheet.png"
+  },
+  {
+    "dir": "characters/Mil/14-plaid",
+    "episode": "characters/Mil/14-plaid",
+    "role": "Mil",
+    "costume": "格子衫",
+    "outfit": "格子衫",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 老员工",
+    "number": "14A",
+    "portrait": "characters/Mil/14-plaid/master.png",
+    "sha256": "30F9A42ABA536D7DF1BE70A3C9723283301991B503ED01964396C7F0AF48D038",
+    "atlases": [
+      "characters/Mil/14-plaid/atlas.png"
+    ],
+    "atlas": "characters/Mil/14-plaid/atlas.png",
+    "prompts": [
+      "characters/Mil/14-plaid/portrait.txt",
+      "characters/Mil/14-plaid/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Mil/14-plaid/expressions/01_常态.png",
+        "bounds": [
+          27,
+          5,
+          343,
+          335
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Mil/14-plaid/expressions/02_开心.png",
+        "bounds": [
+          388,
+          5,
+          705,
+          335
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Mil/14-plaid/expressions/03_得意.png",
+        "bounds": [
+          751,
+          5,
+          1067,
+          335
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Mil/14-plaid/expressions/04_生气.png",
+        "bounds": [
+          1112,
+          5,
+          1429,
+          335
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Mil/14-plaid/expressions/05_伤心.png",
+        "bounds": [
+          27,
+          368,
+          343,
+          697
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Mil/14-plaid/expressions/06_震惊.png",
+        "bounds": [
+          388,
+          368,
+          705,
+          697
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Mil/14-plaid/expressions/07_无语.png",
+        "bounds": [
+          751,
+          368,
+          1067,
+          697
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Mil/14-plaid/expressions/08_思考.png",
+        "bounds": [
+          1123,
+          368,
+          1435,
+          697
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Mil/14-plaid/expressions/09_流口水.png",
+        "bounds": [
+          27,
+          730,
+          343,
+          1060
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Mil/14-plaid/expressions/10_头顶铁盆.png",
+        "bounds": [
+          388,
+          744,
+          705,
+          1060
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Mil/14-plaid/expressions/11_尴尬地笑.png",
+        "bounds": [
+          751,
+          730,
+          1067,
+          1060
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Mil/14-plaid/expressions/12_犯困.png",
+        "bounds": [
+          1112,
+          730,
+          1429,
+          1060
+        ]
+      }
+    ],
+    "overlay": "characters/Mil/14-plaid/overlay.png",
+    "square": "characters/Mil/14-plaid/头像_方.png",
+    "circle": "characters/Mil/14-plaid/头像_圆.png",
+    "sheet": "characters/Mil/14-plaid/sheet.png"
+  },
+  {
+    "dir": "characters/Sera/14-plaid",
+    "episode": "characters/Sera/14-plaid",
+    "role": "Sera",
+    "costume": "格子衫",
+    "outfit": "格子衫",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 老员工",
+    "number": "14A",
+    "portrait": "characters/Sera/14-plaid/master.png",
+    "sha256": "A65DF2EF179F0C2A95B6C397C3B66B15C6D7AE36C1CCF07AF706A5BC1F707E8D",
+    "atlases": [
+      "characters/Sera/14-plaid/atlas.png"
+    ],
+    "atlas": "characters/Sera/14-plaid/atlas.png",
+    "prompts": [
+      "characters/Sera/14-plaid/portrait.txt",
+      "characters/Sera/14-plaid/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Sera/14-plaid/expressions/01_常态.png",
+        "bounds": [
+          68,
+          4,
+          321,
+          340
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Sera/14-plaid/expressions/02_开心.png",
+        "bounds": [
+          430,
+          4,
+          683,
+          340
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Sera/14-plaid/expressions/03_得意.png",
+        "bounds": [
+          791,
+          4,
+          1045,
+          340
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Sera/14-plaid/expressions/04_生气.png",
+        "bounds": [
+          1154,
+          4,
+          1407,
+          340
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Sera/14-plaid/expressions/05_伤心.png",
+        "bounds": [
+          68,
+          366,
+          321,
+          701
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Sera/14-plaid/expressions/06_震惊.png",
+        "bounds": [
+          430,
+          366,
+          683,
+          701
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Sera/14-plaid/expressions/07_无语.png",
+        "bounds": [
+          792,
+          366,
+          1045,
+          701
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Sera/14-plaid/expressions/08_思考.png",
+        "bounds": [
+          1154,
+          366,
+          1413,
+          701
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Sera/14-plaid/expressions/09_流口水.png",
+        "bounds": [
+          69,
+          726,
+          321,
+          1064
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Sera/14-plaid/expressions/10_头顶铁盆.png",
+        "bounds": [
+          431,
+          771,
+          683,
+          1064
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Sera/14-plaid/expressions/11_尴尬地笑.png",
+        "bounds": [
+          793,
+          726,
+          1045,
+          1064
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Sera/14-plaid/expressions/12_犯困.png",
+        "bounds": [
+          1155,
+          726,
+          1410,
+          1064
+        ]
+      }
+    ],
+    "overlay": "characters/Sera/14-plaid/overlay.png",
+    "square": "characters/Sera/14-plaid/头像_方.png",
+    "circle": "characters/Sera/14-plaid/头像_圆.png",
+    "sheet": "characters/Sera/14-plaid/sheet.png"
+  },
+  {
+    "dir": "characters/Ako/14-suit",
+    "episode": "characters/Ako/14-suit",
+    "role": "Ako",
+    "costume": "西装",
+    "outfit": "西装",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 新人",
+    "number": "14B",
+    "portrait": "characters/Ako/14-suit/master.png",
+    "sha256": "58990EF99CB43C2DCAD16FA0EE1462CB0390D3AC0868DF99A93FFE3ADA9E69CC",
+    "atlases": [
+      "characters/Ako/14-suit/atlas.png"
+    ],
+    "atlas": "characters/Ako/14-suit/atlas.png",
+    "prompts": [
+      "characters/Ako/14-suit/portrait.txt",
+      "characters/Ako/14-suit/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Ako/14-suit/expressions/01_常态.png",
+        "bounds": [
+          42,
+          2,
+          321,
+          335
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Ako/14-suit/expressions/02_开心.png",
+        "bounds": [
+          405,
+          2,
+          684,
+          335
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Ako/14-suit/expressions/03_得意.png",
+        "bounds": [
+          767,
+          2,
+          1045,
+          335
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Ako/14-suit/expressions/04_生气.png",
+        "bounds": [
+          1131,
+          2,
+          1408,
+          335
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Ako/14-suit/expressions/05_伤心.png",
+        "bounds": [
+          44,
+          365,
+          322,
+          696
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Ako/14-suit/expressions/06_震惊.png",
+        "bounds": [
+          406,
+          365,
+          684,
+          696
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Ako/14-suit/expressions/07_无语.png",
+        "bounds": [
+          767,
+          365,
+          1046,
+          696
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Ako/14-suit/expressions/08_思考.png",
+        "bounds": [
+          1135,
+          365,
+          1417,
+          697
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Ako/14-suit/expressions/09_流口水.png",
+        "bounds": [
+          42,
+          728,
+          325,
+          1059
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Ako/14-suit/expressions/10_头顶铁盆.png",
+        "bounds": [
+          406,
+          757,
+          684,
+          1059
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Ako/14-suit/expressions/11_尴尬地笑.png",
+        "bounds": [
+          768,
+          728,
+          1046,
+          1059
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Ako/14-suit/expressions/12_犯困.png",
+        "bounds": [
+          1131,
+          728,
+          1408,
+          1059
+        ]
+      }
+    ],
+    "overlay": "characters/Ako/14-suit/overlay.png",
+    "square": "characters/Ako/14-suit/头像_方.png",
+    "circle": "characters/Ako/14-suit/头像_圆.png",
+    "sheet": "characters/Ako/14-suit/sheet.png"
+  },
+  {
+    "dir": "characters/Celes/14-suit",
+    "episode": "characters/Celes/14-suit",
+    "role": "Celes",
+    "costume": "西装",
+    "outfit": "西装",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 新人",
+    "number": "14B",
+    "portrait": "characters/Celes/14-suit/master.png",
+    "sha256": "B30FC9DF3338CE21F6377808AE99248B9768B7440993B8F05E1F3B89CECDD8B9",
+    "atlases": [
+      "characters/Celes/14-suit/atlas.png"
+    ],
+    "atlas": "characters/Celes/14-suit/atlas.png",
+    "prompts": [
+      "characters/Celes/14-suit/portrait.txt",
+      "characters/Celes/14-suit/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Celes/14-suit/expressions/01_常态.png",
+        "bounds": [
+          46,
+          2,
+          332,
+          337
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Celes/14-suit/expressions/02_开心.png",
+        "bounds": [
+          408,
+          2,
+          694,
+          337
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Celes/14-suit/expressions/03_得意.png",
+        "bounds": [
+          770,
+          2,
+          1056,
+          337
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Celes/14-suit/expressions/04_生气.png",
+        "bounds": [
+          1132,
+          2,
+          1418,
+          337
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Celes/14-suit/expressions/05_伤心.png",
+        "bounds": [
+          46,
+          365,
+          332,
+          699
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Celes/14-suit/expressions/06_震惊.png",
+        "bounds": [
+          408,
+          365,
+          694,
+          699
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Celes/14-suit/expressions/07_无语.png",
+        "bounds": [
+          770,
+          365,
+          1056,
+          699
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Celes/14-suit/expressions/08_思考.png",
+        "bounds": [
+          1132,
+          365,
+          1423,
+          699
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Celes/14-suit/expressions/09_流口水.png",
+        "bounds": [
+          46,
+          728,
+          332,
+          1061
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Celes/14-suit/expressions/10_头顶铁盆.png",
+        "bounds": [
+          408,
+          737,
+          694,
+          1061
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Celes/14-suit/expressions/11_尴尬地笑.png",
+        "bounds": [
+          770,
+          728,
+          1056,
+          1061
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Celes/14-suit/expressions/12_犯困.png",
+        "bounds": [
+          1132,
+          728,
+          1418,
+          1061
+        ]
+      }
+    ],
+    "overlay": "characters/Celes/14-suit/overlay.png",
+    "square": "characters/Celes/14-suit/头像_方.png",
+    "circle": "characters/Celes/14-suit/头像_圆.png",
+    "sheet": "characters/Celes/14-suit/sheet.png"
+  },
+  {
+    "dir": "characters/Envy/14-suit",
+    "episode": "characters/Envy/14-suit",
+    "role": "Envy",
+    "costume": "西装",
+    "outfit": "西装",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 新人",
+    "number": "14B",
+    "portrait": "characters/Envy/14-suit/master.png",
+    "sha256": "93DD947380D847A5CCF806DFBA1EC9A08D4FAE97457DCA1204F7A5F3C89FA9FE",
+    "atlases": [
+      "characters/Envy/14-suit/atlas.png"
+    ],
+    "atlas": "characters/Envy/14-suit/atlas.png",
+    "prompts": [
+      "characters/Envy/14-suit/portrait.txt",
+      "characters/Envy/14-suit/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Envy/14-suit/expressions/01_常态.png",
+        "bounds": [
+          45,
+          1,
+          332,
+          346
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Envy/14-suit/expressions/02_开心.png",
+        "bounds": [
+          411,
+          2,
+          699,
+          346
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Envy/14-suit/expressions/03_得意.png",
+        "bounds": [
+          772,
+          2,
+          1064,
+          346
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Envy/14-suit/expressions/04_生气.png",
+        "bounds": [
+          1132,
+          2,
+          1426,
+          346
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Envy/14-suit/expressions/05_伤心.png",
+        "bounds": [
+          44,
+          365,
+          337,
+          709
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Envy/14-suit/expressions/06_震惊.png",
+        "bounds": [
+          407,
+          365,
+          698,
+          709
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Envy/14-suit/expressions/07_无语.png",
+        "bounds": [
+          771,
+          365,
+          1062,
+          709
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Envy/14-suit/expressions/08_思考.png",
+        "bounds": [
+          1132,
+          365,
+          1428,
+          709
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Envy/14-suit/expressions/09_流口水.png",
+        "bounds": [
+          45,
+          727,
+          337,
+          1071
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Envy/14-suit/expressions/10_头顶铁盆.png",
+        "bounds": [
+          408,
+          738,
+          698,
+          1071
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Envy/14-suit/expressions/11_尴尬地笑.png",
+        "bounds": [
+          772,
+          728,
+          1064,
+          1071
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Envy/14-suit/expressions/12_犯困.png",
+        "bounds": [
+          1133,
+          728,
+          1424,
+          1071
+        ]
+      }
+    ],
+    "overlay": "characters/Envy/14-suit/overlay.png",
+    "square": "characters/Envy/14-suit/头像_方.png",
+    "circle": "characters/Envy/14-suit/头像_圆.png",
+    "sheet": "characters/Envy/14-suit/sheet.png"
+  },
+  {
+    "dir": "characters/Grenadia/14-suit",
+    "episode": "characters/Grenadia/14-suit",
+    "role": "Grenadia",
+    "costume": "西装",
+    "outfit": "西装",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 新人",
+    "number": "14B",
+    "portrait": "characters/Grenadia/14-suit/master.png",
+    "sha256": "58EB06374E3F64961DEE4B4420D96FB7F0EEF9E1A29ECB9C979471C83769BB05",
+    "atlases": [
+      "characters/Grenadia/14-suit/atlas.png"
+    ],
+    "atlas": "characters/Grenadia/14-suit/atlas.png",
+    "prompts": [
+      "characters/Grenadia/14-suit/portrait.txt",
+      "characters/Grenadia/14-suit/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Grenadia/14-suit/expressions/01_常态.png",
+        "bounds": [
+          57,
+          8,
+          324,
+          321
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Grenadia/14-suit/expressions/02_开心.png",
+        "bounds": [
+          415,
+          7,
+          680,
+          321
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Grenadia/14-suit/expressions/03_得意.png",
+        "bounds": [
+          773,
+          8,
+          1038,
+          321
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Grenadia/14-suit/expressions/04_生气.png",
+        "bounds": [
+          1130,
+          8,
+          1397,
+          321
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Grenadia/14-suit/expressions/05_伤心.png",
+        "bounds": [
+          57,
+          372,
+          324,
+          686
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Grenadia/14-suit/expressions/06_震惊.png",
+        "bounds": [
+          416,
+          372,
+          681,
+          686
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Grenadia/14-suit/expressions/07_无语.png",
+        "bounds": [
+          773,
+          373,
+          1039,
+          686
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Grenadia/14-suit/expressions/08_思考.png",
+        "bounds": [
+          1130,
+          373,
+          1398,
+          686
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Grenadia/14-suit/expressions/09_流口水.png",
+        "bounds": [
+          58,
+          739,
+          324,
+          1051
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Grenadia/14-suit/expressions/10_头顶铁盆.png",
+        "bounds": [
+          413,
+          733,
+          683,
+          1051
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Grenadia/14-suit/expressions/11_尴尬地笑.png",
+        "bounds": [
+          773,
+          740,
+          1039,
+          1052
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Grenadia/14-suit/expressions/12_犯困.png",
+        "bounds": [
+          1131,
+          741,
+          1400,
+          1052
+        ]
+      }
+    ],
+    "overlay": "characters/Grenadia/14-suit/overlay.png",
+    "square": "characters/Grenadia/14-suit/头像_方.png",
+    "circle": "characters/Grenadia/14-suit/头像_圆.png",
+    "sheet": "characters/Grenadia/14-suit/sheet.png"
+  },
+  {
+    "dir": "characters/Mil/14-suit",
+    "episode": "characters/Mil/14-suit",
+    "role": "Mil",
+    "costume": "西装",
+    "outfit": "西装",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 新人",
+    "number": "14B",
+    "portrait": "characters/Mil/14-suit/master.png",
+    "sha256": "6D355EAD99D4F0F0B76FCE0C233DF332AC57518A5409BD3C03294D1735EBB259",
+    "atlases": [
+      "characters/Mil/14-suit/atlas.png"
+    ],
+    "atlas": "characters/Mil/14-suit/atlas.png",
+    "prompts": [
+      "characters/Mil/14-suit/portrait.txt",
+      "characters/Mil/14-suit/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Mil/14-suit/expressions/01_常态.png",
+        "bounds": [
+          24,
+          4,
+          338,
+          331
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Mil/14-suit/expressions/02_开心.png",
+        "bounds": [
+          386,
+          4,
+          700,
+          331
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Mil/14-suit/expressions/03_得意.png",
+        "bounds": [
+          748,
+          4,
+          1062,
+          331
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Mil/14-suit/expressions/04_生气.png",
+        "bounds": [
+          1110,
+          4,
+          1424,
+          331
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Mil/14-suit/expressions/05_伤心.png",
+        "bounds": [
+          24,
+          366,
+          338,
+          694
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Mil/14-suit/expressions/06_震惊.png",
+        "bounds": [
+          386,
+          366,
+          700,
+          694
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Mil/14-suit/expressions/07_无语.png",
+        "bounds": [
+          748,
+          366,
+          1063,
+          694
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Mil/14-suit/expressions/08_思考.png",
+        "bounds": [
+          1116,
+          366,
+          1420,
+          694
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Mil/14-suit/expressions/09_流口水.png",
+        "bounds": [
+          24,
+          728,
+          338,
+          1056
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Mil/14-suit/expressions/10_头顶铁盆.png",
+        "bounds": [
+          386,
+          741,
+          700,
+          1056
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Mil/14-suit/expressions/11_尴尬地笑.png",
+        "bounds": [
+          748,
+          728,
+          1063,
+          1056
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Mil/14-suit/expressions/12_犯困.png",
+        "bounds": [
+          1110,
+          728,
+          1424,
+          1056
+        ]
+      }
+    ],
+    "overlay": "characters/Mil/14-suit/overlay.png",
+    "square": "characters/Mil/14-suit/头像_方.png",
+    "circle": "characters/Mil/14-suit/头像_圆.png",
+    "sheet": "characters/Mil/14-suit/sheet.png"
+  },
+  {
+    "dir": "characters/Sera/14-suit",
+    "episode": "characters/Sera/14-suit",
+    "role": "Sera",
+    "costume": "西装",
+    "outfit": "西装",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 新人",
+    "number": "14B",
+    "portrait": "characters/Sera/14-suit/master.png",
+    "sha256": "0B0ECAF6122D5E290D9278F5A256A5C7E6A2B88F6A775CE24878DAC64564653B",
+    "atlases": [
+      "characters/Sera/14-suit/atlas.png"
+    ],
+    "atlas": "characters/Sera/14-suit/atlas.png",
+    "prompts": [
+      "characters/Sera/14-suit/portrait.txt",
+      "characters/Sera/14-suit/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Sera/14-suit/expressions/01_常态.png",
+        "bounds": [
+          67,
+          5,
+          333,
+          337
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Sera/14-suit/expressions/02_开心.png",
+        "bounds": [
+          421,
+          5,
+          686,
+          337
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Sera/14-suit/expressions/03_得意.png",
+        "bounds": [
+          774,
+          5,
+          1040,
+          337
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Sera/14-suit/expressions/04_生气.png",
+        "bounds": [
+          1127,
+          5,
+          1392,
+          337
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Sera/14-suit/expressions/05_伤心.png",
+        "bounds": [
+          68,
+          368,
+          332,
+          697
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Sera/14-suit/expressions/06_震惊.png",
+        "bounds": [
+          420,
+          368,
+          686,
+          697
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Sera/14-suit/expressions/07_无语.png",
+        "bounds": [
+          775,
+          368,
+          1039,
+          697
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Sera/14-suit/expressions/08_思考.png",
+        "bounds": [
+          1137,
+          368,
+          1402,
+          697
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Sera/14-suit/expressions/09_流口水.png",
+        "bounds": [
+          67,
+          730,
+          332,
+          1061
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Sera/14-suit/expressions/10_头顶铁盆.png",
+        "bounds": [
+          420,
+          770,
+          686,
+          1060
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Sera/14-suit/expressions/11_尴尬地笑.png",
+        "bounds": [
+          777,
+          730,
+          1044,
+          1060
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Sera/14-suit/expressions/12_犯困.png",
+        "bounds": [
+          1132,
+          730,
+          1406,
+          1061
+        ]
+      }
+    ],
+    "overlay": "characters/Sera/14-suit/overlay.png",
+    "square": "characters/Sera/14-suit/头像_方.png",
+    "circle": "characters/Sera/14-suit/头像_圆.png",
+    "sheet": "characters/Sera/14-suit/sheet.png"
+  },
+  {
+    "dir": "characters/Ako/15-wulin",
+    "episode": "characters/Ako/15-wulin",
+    "role": "Ako",
+    "costume": "武侠服",
+    "outfit": "武侠服",
+    "theme": "武林大会",
+    "title": "武林大会",
+    "number": "15",
+    "portrait": "characters/Ako/15-wulin/master.png",
+    "sha256": "8BB85ABA639AAC1E3319727C8D9F12F5F2ACB996055DC98DF26184BDC0594EAB",
+    "atlases": [
+      "characters/Ako/15-wulin/atlas.png"
+    ],
+    "atlas": "characters/Ako/15-wulin/atlas.png",
+    "prompts": [
+      "characters/Ako/15-wulin/portrait.txt",
+      "characters/Ako/15-wulin/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Ako/15-wulin/expressions/01_常态.png",
+        "bounds": [
+          66,
+          6,
+          329,
+          340
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Ako/15-wulin/expressions/02_开心.png",
+        "bounds": [
+          420,
+          6,
+          681,
+          340
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Ako/15-wulin/expressions/03_得意.png",
+        "bounds": [
+          774,
+          6,
+          1037,
+          340
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Ako/15-wulin/expressions/04_生气.png",
+        "bounds": [
+          1127,
+          6,
+          1390,
+          340
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Ako/15-wulin/expressions/05_伤心.png",
+        "bounds": [
+          68,
+          366,
+          328,
+          698
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Ako/15-wulin/expressions/06_震惊.png",
+        "bounds": [
+          422,
+          366,
+          684,
+          698
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Ako/15-wulin/expressions/07_无语.png",
+        "bounds": [
+          776,
+          366,
+          1035,
+          698
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Ako/15-wulin/expressions/08_思考.png",
+        "bounds": [
+          1137,
+          366,
+          1399,
+          698
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Ako/15-wulin/expressions/09_流口水.png",
+        "bounds": [
+          64,
+          727,
+          335,
+          1060
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Ako/15-wulin/expressions/10_头顶铁盆.png",
+        "bounds": [
+          419,
+          748,
+          687,
+          1060
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Ako/15-wulin/expressions/11_尴尬地笑.png",
+        "bounds": [
+          776,
+          727,
+          1044,
+          1060
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Ako/15-wulin/expressions/12_犯困.png",
+        "bounds": [
+          1138,
+          726,
+          1407,
+          1061
+        ]
+      }
+    ],
+    "overlay": "characters/Ako/15-wulin/overlay.png",
+    "square": "characters/Ako/15-wulin/头像_方.png",
+    "circle": "characters/Ako/15-wulin/头像_圆.png",
+    "sheet": "characters/Ako/15-wulin/sheet.png"
+  },
+  {
+    "dir": "characters/Celes/15-wulin",
+    "episode": "characters/Celes/15-wulin",
+    "role": "Celes",
+    "costume": "武侠服",
+    "outfit": "武侠服",
+    "theme": "武林大会",
+    "title": "武林大会",
+    "number": "15",
+    "portrait": "characters/Celes/15-wulin/master.png",
+    "sha256": "2C0FD81F255969F8DA6A80CFE2EF26F83C5D714328C6C91671632A5EC0739B66",
+    "atlases": [
+      "characters/Celes/15-wulin/atlas.png"
+    ],
+    "atlas": "characters/Celes/15-wulin/atlas.png",
+    "prompts": [
+      "characters/Celes/15-wulin/portrait.txt",
+      "characters/Celes/15-wulin/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Celes/15-wulin/expressions/01_常态.png",
+        "bounds": [
+          46,
+          2,
+          341,
+          328
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Celes/15-wulin/expressions/02_开心.png",
+        "bounds": [
+          408,
+          2,
+          703,
+          328
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Celes/15-wulin/expressions/03_得意.png",
+        "bounds": [
+          770,
+          2,
+          1065,
+          328
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Celes/15-wulin/expressions/04_生气.png",
+        "bounds": [
+          1132,
+          2,
+          1428,
+          328
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Celes/15-wulin/expressions/05_伤心.png",
+        "bounds": [
+          46,
+          365,
+          341,
+          691
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Celes/15-wulin/expressions/06_震惊.png",
+        "bounds": [
+          408,
+          365,
+          704,
+          691
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Celes/15-wulin/expressions/07_无语.png",
+        "bounds": [
+          770,
+          365,
+          1065,
+          691
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Celes/15-wulin/expressions/08_思考.png",
+        "bounds": [
+          1132,
+          365,
+          1428,
+          691
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Celes/15-wulin/expressions/09_流口水.png",
+        "bounds": [
+          46,
+          727,
+          341,
+          1053
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Celes/15-wulin/expressions/10_头顶铁盆.png",
+        "bounds": [
+          408,
+          740,
+          703,
+          1053
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Celes/15-wulin/expressions/11_尴尬地笑.png",
+        "bounds": [
+          770,
+          727,
+          1065,
+          1053
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Celes/15-wulin/expressions/12_犯困.png",
+        "bounds": [
+          1132,
+          727,
+          1428,
+          1053
+        ]
+      }
+    ],
+    "overlay": "characters/Celes/15-wulin/overlay.png",
+    "square": "characters/Celes/15-wulin/头像_方.png",
+    "circle": "characters/Celes/15-wulin/头像_圆.png",
+    "sheet": "characters/Celes/15-wulin/sheet.png"
+  },
+  {
+    "dir": "characters/Envy/15-wulin",
+    "episode": "characters/Envy/15-wulin",
+    "role": "Envy",
+    "costume": "武侠服",
+    "outfit": "武侠服",
+    "theme": "武林大会",
+    "title": "武林大会",
+    "number": "15",
+    "portrait": "characters/Envy/15-wulin/master.png",
+    "sha256": "F522ED8CE143A185B292B3C5C8A39023641B46537AF0218208EA238A58D282C0",
+    "atlases": [
+      "characters/Envy/15-wulin/atlas.png"
+    ],
+    "atlas": "characters/Envy/15-wulin/atlas.png",
+    "prompts": [
+      "characters/Envy/15-wulin/portrait.txt",
+      "characters/Envy/15-wulin/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Envy/15-wulin/expressions/01_常态.png",
+        "bounds": [
+          53,
+          7,
+          319,
+          335
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Envy/15-wulin/expressions/02_开心.png",
+        "bounds": [
+          415,
+          7,
+          681,
+          335
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Envy/15-wulin/expressions/03_得意.png",
+        "bounds": [
+          777,
+          7,
+          1043,
+          335
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Envy/15-wulin/expressions/04_生气.png",
+        "bounds": [
+          1139,
+          7,
+          1405,
+          335
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Envy/15-wulin/expressions/05_伤心.png",
+        "bounds": [
+          53,
+          369,
+          319,
+          697
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Envy/15-wulin/expressions/06_震惊.png",
+        "bounds": [
+          415,
+          369,
+          681,
+          697
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Envy/15-wulin/expressions/07_无语.png",
+        "bounds": [
+          777,
+          369,
+          1043,
+          697
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Envy/15-wulin/expressions/08_思考.png",
+        "bounds": [
+          1139,
+          369,
+          1416,
+          697
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Envy/15-wulin/expressions/09_流口水.png",
+        "bounds": [
+          54,
+          731,
+          319,
+          1059
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Envy/15-wulin/expressions/10_头顶铁盆.png",
+        "bounds": [
+          416,
+          740,
+          681,
+          1059
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Envy/15-wulin/expressions/11_尴尬地笑.png",
+        "bounds": [
+          777,
+          731,
+          1043,
+          1059
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Envy/15-wulin/expressions/12_犯困.png",
+        "bounds": [
+          1140,
+          731,
+          1405,
+          1059
+        ]
+      }
+    ],
+    "overlay": "characters/Envy/15-wulin/overlay.png",
+    "square": "characters/Envy/15-wulin/头像_方.png",
+    "circle": "characters/Envy/15-wulin/头像_圆.png",
+    "sheet": "characters/Envy/15-wulin/sheet.png"
+  },
+  {
+    "dir": "characters/Grenadia/15-wulin",
+    "episode": "characters/Grenadia/15-wulin",
+    "role": "Grenadia",
+    "costume": "武侠服",
+    "outfit": "武侠服",
+    "theme": "武林大会",
+    "title": "武林大会",
+    "number": "15",
+    "portrait": "characters/Grenadia/15-wulin/master.png",
+    "sha256": "AF8D999D04C1800410A14C9033323D0F74C2B93295D5765AF558D3BA81082850",
+    "atlases": [
+      "characters/Grenadia/15-wulin/atlas.png"
+    ],
+    "atlas": "characters/Grenadia/15-wulin/atlas.png",
+    "prompts": [
+      "characters/Grenadia/15-wulin/portrait.txt",
+      "characters/Grenadia/15-wulin/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Grenadia/15-wulin/expressions/01_常态.png",
+        "bounds": [
+          54,
+          9,
+          346,
+          332
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Grenadia/15-wulin/expressions/02_开心.png",
+        "bounds": [
+          404,
+          10,
+          698,
+          333
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Grenadia/15-wulin/expressions/03_得意.png",
+        "bounds": [
+          756,
+          10,
+          1049,
+          332
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Grenadia/15-wulin/expressions/04_生气.png",
+        "bounds": [
+          1110,
+          10,
+          1404,
+          332
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Grenadia/15-wulin/expressions/05_伤心.png",
+        "bounds": [
+          55,
+          371,
+          345,
+          694
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Grenadia/15-wulin/expressions/06_震惊.png",
+        "bounds": [
+          401,
+          371,
+          695,
+          694
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Grenadia/15-wulin/expressions/07_无语.png",
+        "bounds": [
+          757,
+          372,
+          1049,
+          694
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Grenadia/15-wulin/expressions/08_思考.png",
+        "bounds": [
+          1111,
+          371,
+          1404,
+          694
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Grenadia/15-wulin/expressions/09_流口水.png",
+        "bounds": [
+          54,
+          734,
+          345,
+          1057
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Grenadia/15-wulin/expressions/10_头顶铁盆.png",
+        "bounds": [
+          403,
+          735,
+          697,
+          1057
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Grenadia/15-wulin/expressions/11_尴尬地笑.png",
+        "bounds": [
+          755,
+          735,
+          1050,
+          1058
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Grenadia/15-wulin/expressions/12_犯困.png",
+        "bounds": [
+          1109,
+          734,
+          1405,
+          1057
+        ]
+      }
+    ],
+    "overlay": "characters/Grenadia/15-wulin/overlay.png",
+    "square": "characters/Grenadia/15-wulin/头像_方.png",
+    "circle": "characters/Grenadia/15-wulin/头像_圆.png",
+    "sheet": "characters/Grenadia/15-wulin/sheet.png"
+  },
+  {
+    "dir": "characters/Mil/15-wulin",
+    "episode": "characters/Mil/15-wulin",
+    "role": "Mil",
+    "costume": "武侠服",
+    "outfit": "武侠服",
+    "theme": "武林大会",
+    "title": "武林大会",
+    "number": "15",
+    "portrait": "characters/Mil/15-wulin/master.png",
+    "sha256": "4BF1504688C9A3B6049F70C42E56683508E80ED13B57062A28081CDD749AB07D",
+    "atlases": [
+      "characters/Mil/15-wulin/atlas.png"
+    ],
+    "atlas": "characters/Mil/15-wulin/atlas.png",
+    "prompts": [
+      "characters/Mil/15-wulin/portrait.txt",
+      "characters/Mil/15-wulin/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Mil/15-wulin/expressions/01_常态.png",
+        "bounds": [
+          26,
+          9,
+          338,
+          327
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Mil/15-wulin/expressions/02_开心.png",
+        "bounds": [
+          389,
+          9,
+          700,
+          327
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Mil/15-wulin/expressions/03_得意.png",
+        "bounds": [
+          751,
+          9,
+          1062,
+          327
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Mil/15-wulin/expressions/04_生气.png",
+        "bounds": [
+          1113,
+          9,
+          1424,
+          327
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Mil/15-wulin/expressions/05_伤心.png",
+        "bounds": [
+          27,
+          371,
+          338,
+          690
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Mil/15-wulin/expressions/06_震惊.png",
+        "bounds": [
+          389,
+          371,
+          700,
+          690
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Mil/15-wulin/expressions/07_无语.png",
+        "bounds": [
+          751,
+          371,
+          1062,
+          690
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Mil/15-wulin/expressions/08_思考.png",
+        "bounds": [
+          1113,
+          371,
+          1424,
+          690
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Mil/15-wulin/expressions/09_流口水.png",
+        "bounds": [
+          27,
+          733,
+          338,
+          1052
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Mil/15-wulin/expressions/10_头顶铁盆.png",
+        "bounds": [
+          389,
+          737,
+          700,
+          1052
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Mil/15-wulin/expressions/11_尴尬地笑.png",
+        "bounds": [
+          751,
+          733,
+          1062,
+          1052
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Mil/15-wulin/expressions/12_犯困.png",
+        "bounds": [
+          1113,
+          733,
+          1424,
+          1052
+        ]
+      }
+    ],
+    "overlay": "characters/Mil/15-wulin/overlay.png",
+    "square": "characters/Mil/15-wulin/头像_方.png",
+    "circle": "characters/Mil/15-wulin/头像_圆.png",
+    "sheet": "characters/Mil/15-wulin/sheet.png"
+  },
+  {
+    "dir": "characters/Sera/15-wulin",
+    "episode": "characters/Sera/15-wulin",
+    "role": "Sera",
+    "costume": "武侠服",
+    "outfit": "武侠服",
+    "theme": "武林大会",
+    "title": "武林大会",
+    "number": "15",
+    "portrait": "characters/Sera/15-wulin/master.png",
+    "sha256": "C911C164DC3AF0DA7DC89FA73CF70DDD4D33F642B755556F1F8113CD2A70B6AB",
+    "atlases": [
+      "characters/Sera/15-wulin/atlas.png"
+    ],
+    "atlas": "characters/Sera/15-wulin/atlas.png",
+    "prompts": [
+      "characters/Sera/15-wulin/portrait.txt",
+      "characters/Sera/15-wulin/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Sera/15-wulin/expressions/01_常态.png",
+        "bounds": [
+          75,
+          3,
+          347,
+          345
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Sera/15-wulin/expressions/02_开心.png",
+        "bounds": [
+          422,
+          3,
+          693,
+          345
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Sera/15-wulin/expressions/03_得意.png",
+        "bounds": [
+          766,
+          3,
+          1039,
+          345
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Sera/15-wulin/expressions/04_生气.png",
+        "bounds": [
+          1119,
+          3,
+          1388,
+          345
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Sera/15-wulin/expressions/05_伤心.png",
+        "bounds": [
+          75,
+          367,
+          347,
+          709
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Sera/15-wulin/expressions/06_震惊.png",
+        "bounds": [
+          418,
+          367,
+          691,
+          709
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Sera/15-wulin/expressions/07_无语.png",
+        "bounds": [
+          767,
+          366,
+          1041,
+          709
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Sera/15-wulin/expressions/08_思考.png",
+        "bounds": [
+          1125,
+          367,
+          1403,
+          709
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Sera/15-wulin/expressions/09_流口水.png",
+        "bounds": [
+          75,
+          726,
+          347,
+          1070
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Sera/15-wulin/expressions/10_头顶铁盆.png",
+        "bounds": [
+          422,
+          771,
+          693,
+          1070
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Sera/15-wulin/expressions/11_尴尬地笑.png",
+        "bounds": [
+          771,
+          726,
+          1043,
+          1070
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Sera/15-wulin/expressions/12_犯困.png",
+        "bounds": [
+          1120,
+          726,
+          1393,
+          1070
+        ]
+      }
+    ],
+    "overlay": "characters/Sera/15-wulin/overlay.png",
+    "square": "characters/Sera/15-wulin/头像_方.png",
+    "circle": "characters/Sera/15-wulin/头像_圆.png",
+    "sheet": "characters/Sera/15-wulin/sheet.png"
+  },
+  {
+    "dir": "characters/Ako/SP-generals",
+    "episode": "characters/Ako/SP-generals",
+    "role": "Ako",
+    "costume": "武将装",
+    "outfit": "武将装",
+    "theme": "名将杀",
+    "title": "名将杀 · 特别篇",
+    "number": "SP",
+    "portrait": "characters/Ako/SP-generals/master.png",
+    "sha256": "6BC8CD3AA4905DF8881380842705D4BA4167964247D912323EA4E4A45A3C35ED",
+    "atlases": [
+      "characters/Ako/SP-generals/atlas.png"
+    ],
+    "atlas": "characters/Ako/SP-generals/atlas.png",
+    "prompts": [
+      "characters/Ako/SP-generals/portrait.txt",
+      "characters/Ako/SP-generals/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Ako/SP-generals/expressions/01_常态.png",
+        "bounds": [
+          18,
+          6,
+          356,
+          340
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Ako/SP-generals/expressions/02_开心.png",
+        "bounds": [
+          378,
+          6,
+          717,
+          340
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Ako/SP-generals/expressions/03_得意.png",
+        "bounds": [
+          738,
+          6,
+          1078,
+          340
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Ako/SP-generals/expressions/04_生气.png",
+        "bounds": [
+          1099,
+          7,
+          1438,
+          340
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Ako/SP-generals/expressions/05_伤心.png",
+        "bounds": [
+          19,
+          367,
+          357,
+          698
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Ako/SP-generals/expressions/06_震惊.png",
+        "bounds": [
+          381,
+          367,
+          717,
+          698
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Ako/SP-generals/expressions/07_无语.png",
+        "bounds": [
+          740,
+          367,
+          1078,
+          699
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Ako/SP-generals/expressions/08_思考.png",
+        "bounds": [
+          1099,
+          366,
+          1440,
+          699
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Ako/SP-generals/expressions/09_流口水.png",
+        "bounds": [
+          18,
+          727,
+          358,
+          1066
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Ako/SP-generals/expressions/10_头顶铁盆.png",
+        "bounds": [
+          378,
+          725,
+          717,
+          1066
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Ako/SP-generals/expressions/11_尴尬地笑.png",
+        "bounds": [
+          740,
+          729,
+          1079,
+          1066
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Ako/SP-generals/expressions/12_犯困.png",
+        "bounds": [
+          1101,
+          728,
+          1440,
+          1066
+        ]
+      }
+    ],
+    "overlay": "characters/Ako/SP-generals/overlay.png",
+    "square": "characters/Ako/SP-generals/头像_方.png",
+    "circle": "characters/Ako/SP-generals/头像_圆.png",
+    "sheet": "characters/Ako/SP-generals/sheet.png"
+  },
+  {
+    "dir": "characters/Celes/SP-generals",
+    "episode": "characters/Celes/SP-generals",
+    "role": "Celes",
+    "costume": "武将装",
+    "outfit": "武将装",
+    "theme": "名将杀",
+    "title": "名将杀 · 特别篇",
+    "number": "SP",
+    "portrait": "characters/Celes/SP-generals/master.png",
+    "sha256": "7758ABB341BB4B6814424EFE870F972E4185CD2B8705A5ABA83751DB216FB43D",
+    "atlases": [
+      "characters/Celes/SP-generals/atlas.png"
+    ],
+    "atlas": "characters/Celes/SP-generals/atlas.png",
+    "prompts": [
+      "characters/Celes/SP-generals/portrait.txt",
+      "characters/Celes/SP-generals/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Celes/SP-generals/expressions/01_常态.png",
+        "bounds": [
+          27,
+          4,
+          363,
+          332
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Celes/SP-generals/expressions/02_开心.png",
+        "bounds": [
+          384,
+          4,
+          717,
+          332
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Celes/SP-generals/expressions/03_得意.png",
+        "bounds": [
+          738,
+          4,
+          1073,
+          332
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Celes/SP-generals/expressions/04_生气.png",
+        "bounds": [
+          1092,
+          3,
+          1427,
+          332
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Celes/SP-generals/expressions/05_伤心.png",
+        "bounds": [
+          29,
+          367,
+          364,
+          694
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Celes/SP-generals/expressions/06_震惊.png",
+        "bounds": [
+          384,
+          368,
+          717,
+          694
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Celes/SP-generals/expressions/07_无语.png",
+        "bounds": [
+          739,
+          368,
+          1073,
+          694
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Celes/SP-generals/expressions/08_思考.png",
+        "bounds": [
+          1093,
+          367,
+          1432,
+          695
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Celes/SP-generals/expressions/09_流口水.png",
+        "bounds": [
+          28,
+          730,
+          364,
+          1060
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Celes/SP-generals/expressions/10_头顶铁盆.png",
+        "bounds": [
+          382,
+          731,
+          718,
+          1060
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Celes/SP-generals/expressions/11_尴尬地笑.png",
+        "bounds": [
+          739,
+          731,
+          1075,
+          1061
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Celes/SP-generals/expressions/12_犯困.png",
+        "bounds": [
+          1096,
+          730,
+          1434,
+          1060
+        ]
+      }
+    ],
+    "overlay": "characters/Celes/SP-generals/overlay.png",
+    "square": "characters/Celes/SP-generals/头像_方.png",
+    "circle": "characters/Celes/SP-generals/头像_圆.png",
+    "sheet": "characters/Celes/SP-generals/sheet.png"
+  },
+  {
+    "dir": "characters/Envy/SP-generals",
+    "episode": "characters/Envy/SP-generals",
+    "role": "Envy",
+    "costume": "武将装",
+    "outfit": "武将装",
+    "theme": "名将杀",
+    "title": "名将杀 · 特别篇",
+    "number": "SP",
+    "portrait": "characters/Envy/SP-generals/master.png",
+    "sha256": "5B6C12E87294A90761841542CCB272E273023B2A4ACA98934F66EFF7EFD20F22",
+    "atlases": [
+      "characters/Envy/SP-generals/atlas.png"
+    ],
+    "atlas": "characters/Envy/SP-generals/atlas.png",
+    "prompts": [
+      "characters/Envy/SP-generals/portrait.txt",
+      "characters/Envy/SP-generals/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Envy/SP-generals/expressions/01_常态.png",
+        "bounds": [
+          3,
+          6,
+          358,
+          335
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Envy/SP-generals/expressions/02_开心.png",
+        "bounds": [
+          365,
+          5,
+          719,
+          335
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Envy/SP-generals/expressions/03_得意.png",
+        "bounds": [
+          727,
+          6,
+          1081,
+          335
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Envy/SP-generals/expressions/04_生气.png",
+        "bounds": [
+          1089,
+          6,
+          1445,
+          335
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Envy/SP-generals/expressions/05_伤心.png",
+        "bounds": [
+          2,
+          368,
+          358,
+          697
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Envy/SP-generals/expressions/06_震惊.png",
+        "bounds": [
+          364,
+          368,
+          719,
+          697
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Envy/SP-generals/expressions/07_无语.png",
+        "bounds": [
+          726,
+          368,
+          1082,
+          697
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Envy/SP-generals/expressions/08_思考.png",
+        "bounds": [
+          1089,
+          368,
+          1447,
+          697
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Envy/SP-generals/expressions/09_流口水.png",
+        "bounds": [
+          3,
+          731,
+          358,
+          1059
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Envy/SP-generals/expressions/10_头顶铁盆.png",
+        "bounds": [
+          364,
+          733,
+          719,
+          1059
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Envy/SP-generals/expressions/11_尴尬地笑.png",
+        "bounds": [
+          727,
+          730,
+          1082,
+          1059
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Envy/SP-generals/expressions/12_犯困.png",
+        "bounds": [
+          1089,
+          730,
+          1444,
+          1059
+        ]
+      }
+    ],
+    "overlay": "characters/Envy/SP-generals/overlay.png",
+    "square": "characters/Envy/SP-generals/头像_方.png",
+    "circle": "characters/Envy/SP-generals/头像_圆.png",
+    "sheet": "characters/Envy/SP-generals/sheet.png"
+  },
+  {
+    "dir": "characters/Grenadia/SP-generals",
+    "episode": "characters/Grenadia/SP-generals",
+    "role": "Grenadia",
+    "costume": "武将装",
+    "outfit": "武将装",
+    "theme": "名将杀",
+    "title": "名将杀 · 特别篇",
+    "number": "SP",
+    "portrait": "characters/Grenadia/SP-generals/master.png",
+    "sha256": "3D0E1756EA1991738302AE4F7A6F4FF3B3CB44EA8B95BB93D2872FA25DCBD1AD",
+    "atlases": [
+      "characters/Grenadia/SP-generals/atlas.png"
+    ],
+    "atlas": "characters/Grenadia/SP-generals/atlas.png",
+    "prompts": [
+      "characters/Grenadia/SP-generals/portrait.txt",
+      "characters/Grenadia/SP-generals/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Grenadia/SP-generals/expressions/01_常态.png",
+        "bounds": [
+          25,
+          4,
+          353,
+          327
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Grenadia/SP-generals/expressions/02_开心.png",
+        "bounds": [
+          384,
+          4,
+          709,
+          327
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Grenadia/SP-generals/expressions/03_得意.png",
+        "bounds": [
+          740,
+          4,
+          1065,
+          327
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Grenadia/SP-generals/expressions/04_生气.png",
+        "bounds": [
+          1099,
+          5,
+          1424,
+          327
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Grenadia/SP-generals/expressions/05_伤心.png",
+        "bounds": [
+          26,
+          372,
+          353,
+          693
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Grenadia/SP-generals/expressions/06_震惊.png",
+        "bounds": [
+          385,
+          372,
+          709,
+          694
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Grenadia/SP-generals/expressions/07_无语.png",
+        "bounds": [
+          741,
+          372,
+          1066,
+          693
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Grenadia/SP-generals/expressions/08_思考.png",
+        "bounds": [
+          1099,
+          373,
+          1424,
+          693
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Grenadia/SP-generals/expressions/09_流口水.png",
+        "bounds": [
+          26,
+          739,
+          354,
+          1063
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Grenadia/SP-generals/expressions/10_头顶铁盆.png",
+        "bounds": [
+          384,
+          735,
+          710,
+          1063
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Grenadia/SP-generals/expressions/11_尴尬地笑.png",
+        "bounds": [
+          741,
+          740,
+          1066,
+          1063
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Grenadia/SP-generals/expressions/12_犯困.png",
+        "bounds": [
+          1098,
+          741,
+          1426,
+          1064
+        ]
+      }
+    ],
+    "overlay": "characters/Grenadia/SP-generals/overlay.png",
+    "square": "characters/Grenadia/SP-generals/头像_方.png",
+    "circle": "characters/Grenadia/SP-generals/头像_圆.png",
+    "sheet": "characters/Grenadia/SP-generals/sheet.png"
+  },
+  {
+    "dir": "characters/Mil/SP-generals",
+    "episode": "characters/Mil/SP-generals",
+    "role": "Mil",
+    "costume": "武将装",
+    "outfit": "武将装",
+    "theme": "名将杀",
+    "title": "名将杀 · 特别篇",
+    "number": "SP",
+    "portrait": "characters/Mil/SP-generals/master.png",
+    "sha256": "801663C0607FC5D13C8FA779C541EA93C0DDFF789B8F15DB8CF8C693745B535F",
+    "atlases": [
+      "characters/Mil/SP-generals/atlas.png"
+    ],
+    "atlas": "characters/Mil/SP-generals/atlas.png",
+    "prompts": [
+      "characters/Mil/SP-generals/portrait.txt",
+      "characters/Mil/SP-generals/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Mil/SP-generals/expressions/01_常态.png",
+        "bounds": [
+          10,
+          3,
+          355,
+          334
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Mil/SP-generals/expressions/02_开心.png",
+        "bounds": [
+          372,
+          3,
+          717,
+          334
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Mil/SP-generals/expressions/03_得意.png",
+        "bounds": [
+          734,
+          3,
+          1079,
+          334
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Mil/SP-generals/expressions/04_生气.png",
+        "bounds": [
+          1096,
+          3,
+          1441,
+          334
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Mil/SP-generals/expressions/05_伤心.png",
+        "bounds": [
+          10,
+          366,
+          355,
+          696
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Mil/SP-generals/expressions/06_震惊.png",
+        "bounds": [
+          372,
+          366,
+          717,
+          696
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Mil/SP-generals/expressions/07_无语.png",
+        "bounds": [
+          734,
+          366,
+          1079,
+          696
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Mil/SP-generals/expressions/08_思考.png",
+        "bounds": [
+          1096,
+          366,
+          1441,
+          696
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Mil/SP-generals/expressions/09_流口水.png",
+        "bounds": [
+          10,
+          727,
+          355,
+          1059
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Mil/SP-generals/expressions/10_头顶铁盆.png",
+        "bounds": [
+          372,
+          736,
+          717,
+          1059
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Mil/SP-generals/expressions/11_尴尬地笑.png",
+        "bounds": [
+          734,
+          728,
+          1079,
+          1059
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Mil/SP-generals/expressions/12_犯困.png",
+        "bounds": [
+          1096,
+          727,
+          1441,
+          1059
+        ]
+      }
+    ],
+    "overlay": "characters/Mil/SP-generals/overlay.png",
+    "square": "characters/Mil/SP-generals/头像_方.png",
+    "circle": "characters/Mil/SP-generals/头像_圆.png",
+    "sheet": "characters/Mil/SP-generals/sheet.png"
+  },
+  {
+    "dir": "characters/Sera/SP-generals",
+    "episode": "characters/Sera/SP-generals",
+    "role": "Sera",
+    "costume": "武将装",
+    "outfit": "武将装",
+    "theme": "名将杀",
+    "title": "名将杀 · 特别篇",
+    "number": "SP",
+    "portrait": "characters/Sera/SP-generals/master.png",
+    "sha256": "F079129C06155E75746E6C4BC62F1315459F3D5B66F915D63F014DB6DD2811C1",
+    "atlases": [
+      "characters/Sera/SP-generals/atlas.png"
+    ],
+    "atlas": "characters/Sera/SP-generals/atlas.png",
+    "prompts": [
+      "characters/Sera/SP-generals/portrait.txt",
+      "characters/Sera/SP-generals/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Sera/SP-generals/expressions/01_常态.png",
+        "bounds": [
+          15,
+          5,
+          351,
+          342
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Sera/SP-generals/expressions/02_开心.png",
+        "bounds": [
+          377,
+          5,
+          712,
+          342
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Sera/SP-generals/expressions/03_得意.png",
+        "bounds": [
+          739,
+          5,
+          1075,
+          342
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Sera/SP-generals/expressions/04_生气.png",
+        "bounds": [
+          1101,
+          5,
+          1437,
+          342
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Sera/SP-generals/expressions/05_伤心.png",
+        "bounds": [
+          15,
+          367,
+          351,
+          704
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Sera/SP-generals/expressions/06_震惊.png",
+        "bounds": [
+          377,
+          367,
+          712,
+          704
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Sera/SP-generals/expressions/07_无语.png",
+        "bounds": [
+          739,
+          367,
+          1075,
+          704
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Sera/SP-generals/expressions/08_思考.png",
+        "bounds": [
+          1101,
+          367,
+          1436,
+          704
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Sera/SP-generals/expressions/09_流口水.png",
+        "bounds": [
+          15,
+          729,
+          351,
+          1067
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Sera/SP-generals/expressions/10_头顶铁盆.png",
+        "bounds": [
+          377,
+          765,
+          712,
+          1067
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Sera/SP-generals/expressions/11_尴尬地笑.png",
+        "bounds": [
+          739,
+          729,
+          1075,
+          1067
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Sera/SP-generals/expressions/12_犯困.png",
+        "bounds": [
+          1101,
+          729,
+          1436,
+          1067
+        ]
+      }
+    ],
+    "overlay": "characters/Sera/SP-generals/overlay.png",
+    "square": "characters/Sera/SP-generals/头像_方.png",
+    "circle": "characters/Sera/SP-generals/头像_圆.png",
+    "sheet": "characters/Sera/SP-generals/sheet.png"
   }
 ]
