@@ -1,0 +1,116 @@
+[
+  {
+    "dir": "characters/Ako/original",
+    "episode": "characters/Ako/original",
+    "role": "Ako",
+    "costume": "原始立绘",
+    "outfit": "原始立绘",
+    "theme": "原版",
+    "title": "原版",
+    "portrait": "characters/Ako/original/master.jpeg",
+    "sha256": "170004994866EFBFD66C3B759D257C4E740FFAF17270BA2143E04902999F9465",
+    "portraitOnly": true,
+    "atlases": [],
+    "prompts": [
+      "characters/Ako/original/portrait.txt",
+      "characters/Ako/original/atlas.txt"
+    ],
+    "size": 768,
+    "items": []
+  },
+  {
+    "dir": "characters/Celes/original",
+    "episode": "characters/Celes/original",
+    "role": "Celes",
+    "costume": "原始立绘",
+    "outfit": "原始立绘",
+    "theme": "原版",
+    "title": "原版",
+    "portrait": "characters/Celes/original/master.png",
+    "sha256": "8F91522F03AEC9EF70AA005EA970910AB3123F1B786CD638FB8ABC2A53D43DD2",
+    "portraitOnly": true,
+    "atlases": [],
+    "prompts": [
+      "characters/Celes/original/portrait.txt",
+      "characters/Celes/original/atlas.txt"
+    ],
+    "size": 768,
+    "items": []
+  },
+  {
+    "dir": "characters/Envy/original",
+    "episode": "characters/Envy/original",
+    "role": "Envy",
+    "costume": "原始立绘",
+    "outfit": "原始立绘",
+    "theme": "原版",
+    "title": "原版",
+    "portrait": "characters/Envy/original/master.jpeg",
+    "sha256": "79FA3B2C17DFC920ED549204CB0CA331ABF9586B36F3CEB561060DE71AF3C217",
+    "portraitOnly": true,
+    "atlases": [],
+    "prompts": [
+      "characters/Envy/original/portrait.txt",
+      "characters/Envy/original/atlas.txt"
+    ],
+    "size": 768,
+    "items": []
+  },
+  {
+    "dir": "characters/Grenadia/original",
+    "episode": "characters/Grenadia/original",
+    "role": "Grenadia",
+    "costume": "原始立绘",
+    "outfit": "原始立绘",
+    "theme": "原版",
+    "title": "原版",
+    "portrait": "characters/Grenadia/original/master.jpeg",
+    "sha256": "7E04A1AB0018566604D90DF73CEE1A397E32A258234D20956704145EB4A62D0A",
+    "portraitOnly": true,
+    "atlases": [],
+    "prompts": [
+      "characters/Grenadia/original/portrait.txt",
+      "characters/Grenadia/original/atlas.txt"
+    ],
+    "size": 768,
+    "items": []
+  },
+  {
+    "dir": "characters/Mil/original",
+    "episode": "characters/Mil/original",
+    "role": "Mil",
+    "costume": "原始立绘",
+    "outfit": "原始立绘",
+    "theme": "原版",
+    "title": "原版",
+    "portrait": "characters/Mil/original/master.jpeg",
+    "sha256": "6375D5EDC322D9189998E6457A85328FB4D72DE29A8647F731E6285231F93B00",
+    "portraitOnly": true,
+    "atlases": [],
+    "prompts": [
+      "characters/Mil/original/portrait.txt",
+      "characters/Mil/original/atlas.txt"
+    ],
+    "size": 768,
+    "items": []
+  },
+  {
+    "dir": "characters/Sera/original",
+    "episode": "characters/Sera/original",
+    "role": "Sera",
+    "costume": "原始立绘",
+    "outfit": "原始立绘",
+    "theme": "原版",
+    "title": "原版",
+    "portrait": "characters/Sera/original/master.jpeg",
+    "sha256": "DE5911F5C5CF451EC16885FAB4BDDBD8AD5FEC899CF8D4DCEC60CD1A76391849",
+    "portraitOnly": true,
+    "atlases": [],
+    "prompts": [
+      "characters/Sera/original/portrait.txt",
+      "characters/Sera/original/atlas.txt"
+    ],
+    "size": 768,
+    "items": []
+  }
+]

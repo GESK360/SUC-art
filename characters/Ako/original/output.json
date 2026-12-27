@@ -1,0 +1,19 @@
+{
+  "dir": "characters/Ako/original",
+  "episode": "characters/Ako/original",
+  "role": "Ako",
+  "costume": "原始立绘",
+  "outfit": "原始立绘",
+  "theme": "原版",
+  "title": "原版",
+  "portrait": "characters/Ako/original/master.jpeg",
+  "sha256": "170004994866EFBFD66C3B759D257C4E740FFAF17270BA2143E04902999F9465",
+  "portraitOnly": true,
+  "atlases": [],
+  "prompts": [
+    "characters/Ako/original/portrait.txt",
+    "characters/Ako/original/atlas.txt"
+  ],
+  "size": 768,
+  "items": []
+}

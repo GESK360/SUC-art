@@ -1,0 +1,21 @@
+{
+  "name": "suc-art-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "new": "node tools/studio.mjs new",
+    "prompts": "node tools/studio.mjs prompts",
+    "prepareRefs": "node tools/studio.mjs refs",
+    "make": "node tools/studio.mjs make",
+    "build": "node tools/studio.mjs make",
+    "gallery": "node tools/gallery.mjs",
+    "verify": "node tools/verify.mjs",
+    "web": "node tools/web.mjs",
+    "test": "node tools/test.mjs",
+    "collect": "node tools/collect.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6"
+  }
+}

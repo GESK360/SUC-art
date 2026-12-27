@@ -1,0 +1,19 @@
+{
+  "dir": "characters/Grenadia/original",
+  "episode": "characters/Grenadia/original",
+  "role": "Grenadia",
+  "costume": "原始立绘",
+  "outfit": "原始立绘",
+  "theme": "原版",
+  "title": "原版",
+  "portrait": "characters/Grenadia/original/master.jpeg",
+  "sha256": "7E04A1AB0018566604D90DF73CEE1A397E32A258234D20956704145EB4A62D0A",
+  "portraitOnly": true,
+  "atlases": [],
+  "prompts": [
+    "characters/Grenadia/original/portrait.txt",
+    "characters/Grenadia/original/atlas.txt"
+  ],
+  "size": 768,
+  "items": []
+}

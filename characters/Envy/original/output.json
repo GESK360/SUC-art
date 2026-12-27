@@ -1,0 +1,19 @@
+{
+  "dir": "characters/Envy/original",
+  "episode": "characters/Envy/original",
+  "role": "Envy",
+  "costume": "原始立绘",
+  "outfit": "原始立绘",
+  "theme": "原版",
+  "title": "原版",
+  "portrait": "characters/Envy/original/master.jpeg",
+  "sha256": "79FA3B2C17DFC920ED549204CB0CA331ABF9586B36F3CEB561060DE71AF3C217",
+  "portraitOnly": true,
+  "atlases": [],
+  "prompts": [
+    "characters/Envy/original/portrait.txt",
+    "characters/Envy/original/atlas.txt"
+  ],
+  "size": 768,
+  "items": []
+}

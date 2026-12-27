@@ -1,0 +1,19 @@
+{
+  "dir": "characters/Celes/original",
+  "episode": "characters/Celes/original",
+  "role": "Celes",
+  "costume": "原始立绘",
+  "outfit": "原始立绘",
+  "theme": "原版",
+  "title": "原版",
+  "portrait": "characters/Celes/original/master.png",
+  "sha256": "8F91522F03AEC9EF70AA005EA970910AB3123F1B786CD638FB8ABC2A53D43DD2",
+  "portraitOnly": true,
+  "atlases": [],
+  "prompts": [
+    "characters/Celes/original/portrait.txt",
+    "characters/Celes/original/atlas.txt"
+  ],
+  "size": 768,
+  "items": []
+}

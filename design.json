@@ -1,0 +1,19 @@
+{
+  "emotions": [
+    "常态",
+    "开心",
+    "得意",
+    "生气",
+    "伤心",
+    "震惊",
+    "无语",
+    "思考",
+    "流口水",
+    "头顶铁盆",
+    "尴尬地笑",
+    "犯困"
+  ],
+  "episodes": [],
+  "repository": "https://github.com/GESK360/SUC-art",
+  "defaultOutfit": "原始立绘"
+}

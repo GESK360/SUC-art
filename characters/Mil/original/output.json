@@ -1,0 +1,19 @@
+{
+  "dir": "characters/Mil/original",
+  "episode": "characters/Mil/original",
+  "role": "Mil",
+  "costume": "原始立绘",
+  "outfit": "原始立绘",
+  "theme": "原版",
+  "title": "原版",
+  "portrait": "characters/Mil/original/master.jpeg",
+  "sha256": "6375D5EDC322D9189998E6457A85328FB4D72DE29A8647F731E6285231F93B00",
+  "portraitOnly": true,
+  "atlases": [],
+  "prompts": [
+    "characters/Mil/original/portrait.txt",
+    "characters/Mil/original/atlas.txt"
+  ],
+  "size": 768,
+  "items": []
+}

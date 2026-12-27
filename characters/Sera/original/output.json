@@ -1,0 +1,19 @@
+{
+  "dir": "characters/Sera/original",
+  "episode": "characters/Sera/original",
+  "role": "Sera",
+  "costume": "原始立绘",
+  "outfit": "原始立绘",
+  "theme": "原版",
+  "title": "原版",
+  "portrait": "characters/Sera/original/master.jpeg",
+  "sha256": "DE5911F5C5CF451EC16885FAB4BDDBD8AD5FEC899CF8D4DCEC60CD1A76391849",
+  "portraitOnly": true,
+  "atlases": [],
+  "prompts": [
+    "characters/Sera/original/portrait.txt",
+    "characters/Sera/original/atlas.txt"
+  ],
+  "size": 768,
+  "items": []
+}

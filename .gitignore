@@ -1,0 +1,9 @@
+node_modules/
+Thumbs.db
+*.log
+.DS_Store
+.env
+*.zip
+dist/
+.temp/
+characters/*/*/refs/
