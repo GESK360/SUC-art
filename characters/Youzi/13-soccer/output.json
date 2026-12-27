@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Youzi/13-soccer",
+  "episode": "characters/Youzi/13-soccer",
+  "role": "Youzi",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "number": "13",
+  "portrait": "characters/Youzi/13-soccer/master.png",
+  "sha256": "95596F5CCF961EB0F4A4113038628B82DB3387D0BEEBDF96FCB9CCB9003930AD",
+  "atlases": [
+    "characters/Youzi/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Youzi/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Youzi/13-soccer/portrait.txt",
+    "characters/Youzi/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Youzi/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        41,
+        9,
+        328,
+        335
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Youzi/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        403,
+        9,
+        691,
+        335
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Youzi/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        765,
+        9,
+        1053,
+        335
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Youzi/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        1127,
+        9,
+        1415,
+        335
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Youzi/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        41,
+        372,
+        329,
+        697
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Youzi/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        403,
+        371,
+        691,
+        697
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Youzi/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        765,
+        372,
+        1053,
+        697
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Youzi/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        1129,
+        372,
+        1416,
+        697
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Youzi/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        41,
+        734,
+        329,
+        1060
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Youzi/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        403,
+        732,
+        691,
+        1060
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Youzi/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        765,
+        734,
+        1053,
+        1060
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Youzi/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        1127,
+        734,
+        1415,
+        1060
+      ]
+    }
+  ],
+  "overlay": "characters/Youzi/13-soccer/overlay.png",
+  "square": "characters/Youzi/13-soccer/头像_方.png",
+  "circle": "characters/Youzi/13-soccer/头像_圆.png",
+  "sheet": "characters/Youzi/13-soccer/sheet.png"
+}

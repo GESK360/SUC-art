@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Youzi/SP-generals",
+  "episode": "characters/Youzi/SP-generals",
+  "role": "Youzi",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀 · 特别篇",
+  "number": "SP",
+  "portrait": "characters/Youzi/SP-generals/master.png",
+  "sha256": "F713C80CED801719B1C396F9E77459012AC8397BD671317FE820487DF485EA7B",
+  "atlases": [
+    "characters/Youzi/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Youzi/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Youzi/SP-generals/portrait.txt",
+    "characters/Youzi/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Youzi/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        16,
+        12,
+        359,
+        338
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Youzi/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        375,
+        12,
+        717,
+        338
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Youzi/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        732,
+        12,
+        1074,
+        338
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Youzi/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        1092,
+        12,
+        1434,
+        338
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Youzi/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        17,
+        376,
+        359,
+        700
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Youzi/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        375,
+        375,
+        717,
+        700
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Youzi/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        735,
+        377,
+        1073,
+        700
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Youzi/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        1095,
+        377,
+        1435,
+        699
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Youzi/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        16,
+        740,
+        359,
+        1065
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Youzi/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        374,
+        734,
+        718,
+        1065
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Youzi/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        733,
+        740,
+        1073,
+        1065
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Youzi/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        1095,
+        739,
+        1437,
+        1065
+      ]
+    }
+  ],
+  "overlay": "characters/Youzi/SP-generals/overlay.png",
+  "square": "characters/Youzi/SP-generals/头像_方.png",
+  "circle": "characters/Youzi/SP-generals/头像_圆.png",
+  "sheet": "characters/Youzi/SP-generals/sheet.png"
+}

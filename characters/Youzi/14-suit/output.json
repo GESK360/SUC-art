@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Youzi/14-suit",
+  "episode": "characters/Youzi/14-suit",
+  "role": "Youzi",
+  "costume": "西装",
+  "outfit": "西装",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷 · 新人",
+  "number": "14B",
+  "portrait": "characters/Youzi/14-suit/master.png",
+  "sha256": "25CB20C80797708481B62DA04B9E66EE5A411FF36EADF091515DF4F21694E370",
+  "atlases": [
+    "characters/Youzi/14-suit/atlas.png"
+  ],
+  "atlas": "characters/Youzi/14-suit/atlas.png",
+  "prompts": [
+    "characters/Youzi/14-suit/portrait.txt",
+    "characters/Youzi/14-suit/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Youzi/14-suit/expressions/01_常态.png",
+      "bounds": [
+        55,
+        9,
+        341,
+        331
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Youzi/14-suit/expressions/02_开心.png",
+      "bounds": [
+        406,
+        9,
+        692,
+        331
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Youzi/14-suit/expressions/03_得意.png",
+      "bounds": [
+        757,
+        10,
+        1044,
+        331
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Youzi/14-suit/expressions/04_生气.png",
+      "bounds": [
+        1109,
+        10,
+        1395,
+        331
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Youzi/14-suit/expressions/05_伤心.png",
+      "bounds": [
+        56,
+        368,
+        341,
+        691
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Youzi/14-suit/expressions/06_震惊.png",
+      "bounds": [
+        407,
+        370,
+        693,
+        691
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Youzi/14-suit/expressions/07_无语.png",
+      "bounds": [
+        758,
+        370,
+        1046,
+        691
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Youzi/14-suit/expressions/08_思考.png",
+      "bounds": [
+        1117,
+        369,
+        1406,
+        691
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Youzi/14-suit/expressions/09_流口水.png",
+      "bounds": [
+        54,
+        734,
+        342,
+        1061
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Youzi/14-suit/expressions/10_头顶铁盆.png",
+      "bounds": [
+        407,
+        726,
+        694,
+        1061
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Youzi/14-suit/expressions/11_尴尬地笑.png",
+      "bounds": [
+        759,
+        734,
+        1049,
+        1061
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Youzi/14-suit/expressions/12_犯困.png",
+      "bounds": [
+        1118,
+        737,
+        1410,
+        1061
+      ]
+    }
+  ],
+  "overlay": "characters/Youzi/14-suit/overlay.png",
+  "square": "characters/Youzi/14-suit/头像_方.png",
+  "circle": "characters/Youzi/14-suit/头像_圆.png",
+  "sheet": "characters/Youzi/14-suit/sheet.png"
+}

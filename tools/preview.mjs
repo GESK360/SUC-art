@@ -13,5 +13,6 @@ async function board(list,path,cols,w,h){
  await sharp({create:{width:w*Math.min(cols,list.length),height:h*Math.ceil(list.length/cols),channels:4,background:'#eff2fb'}}).composite(cells).png().toFile('preview/'+path+'.png');
 }
 const faces=list=>list.flatMap(p=>p.items.map(f=>f.file));
-await board(all.map(p=>p.portrait),'portraits',8,240,390);
+const roleCount=new Set(all.map(p=>p.role)).size;
+await board(all.map(p=>p.portrait),'portraits',roleCount,240,390);
 await board(faces(all),'expressions',12,120,121);

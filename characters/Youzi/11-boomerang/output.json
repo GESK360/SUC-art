@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Youzi/11-boomerang",
+  "episode": "characters/Youzi/11-boomerang",
+  "role": "Youzi",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "number": "11",
+  "portrait": "characters/Youzi/11-boomerang/master.png",
+  "sha256": "DB5A9C3CC2022BBC4AFBA379443396EFBBDA47D12DDD4CFFE31A909E459A9778",
+  "atlases": [
+    "characters/Youzi/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Youzi/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Youzi/11-boomerang/portrait.txt",
+    "characters/Youzi/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Youzi/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        59,
+        8,
+        354,
+        328
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Youzi/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        410,
+        8,
+        704,
+        329
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Youzi/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        757,
+        8,
+        1050,
+        328
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Youzi/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        1098,
+        8,
+        1391,
+        328
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Youzi/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        58,
+        371,
+        356,
+        691
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Youzi/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        406,
+        372,
+        703,
+        691
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Youzi/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        755,
+        373,
+        1051,
+        691
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Youzi/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        1105,
+        373,
+        1403,
+        691
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Youzi/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        63,
+        736,
+        357,
+        1054
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Youzi/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        411,
+        729,
+        706,
+        1054
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Youzi/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        760,
+        735,
+        1050,
+        1054
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Youzi/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        1106,
+        738,
+        1401,
+        1054
+      ]
+    }
+  ],
+  "overlay": "characters/Youzi/11-boomerang/overlay.png",
+  "square": "characters/Youzi/11-boomerang/头像_方.png",
+  "circle": "characters/Youzi/11-boomerang/头像_圆.png",
+  "sheet": "characters/Youzi/11-boomerang/sheet.png"
+}
