@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Salome/12-team",
+  "episode": "characters/Salome/12-team",
+  "role": "Salome",
+  "costume": "战队制服",
+  "outfit": "战队制服",
+  "theme": "回旋镖团队赛",
+  "title": "回旋镖团队赛",
+  "number": "12",
+  "portrait": "characters/Salome/12-team/master.png",
+  "sha256": "1D7CC5A503C106D3E7403EC83B51104D94D2DA307A862B30AA821DC7F64B769F",
+  "atlases": [
+    "characters/Salome/12-team/atlas.png"
+  ],
+  "atlas": "characters/Salome/12-team/atlas.png",
+  "prompts": [
+    "characters/Salome/12-team/portrait.txt",
+    "characters/Salome/12-team/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Salome/12-team/expressions/01_常态.png",
+      "bounds": [
+        4,
+        3,
+        359,
+        352
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Salome/12-team/expressions/02_开心.png",
+      "bounds": [
+        365,
+        3,
+        721,
+        352
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Salome/12-team/expressions/03_得意.png",
+      "bounds": [
+        728,
+        3,
+        1083,
+        352
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Salome/12-team/expressions/04_生气.png",
+      "bounds": [
+        1089,
+        3,
+        1446,
+        352
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Salome/12-team/expressions/05_伤心.png",
+      "bounds": [
+        4,
+        366,
+        359,
+        714
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Salome/12-team/expressions/06_震惊.png",
+      "bounds": [
+        366,
+        366,
+        721,
+        713
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Salome/12-team/expressions/07_无语.png",
+      "bounds": [
+        727,
+        366,
+        1083,
+        713
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Salome/12-team/expressions/08_思考.png",
+      "bounds": [
+        1093,
+        365,
+        1446,
+        714
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Salome/12-team/expressions/09_流口水.png",
+      "bounds": [
+        3,
+        728,
+        359,
+        1076
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Salome/12-team/expressions/10_头顶铁盆.png",
+      "bounds": [
+        365,
+        735,
+        721,
+        1076
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Salome/12-team/expressions/11_尴尬地笑.png",
+      "bounds": [
+        727,
+        728,
+        1083,
+        1076
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Salome/12-team/expressions/12_犯困.png",
+      "bounds": [
+        1089,
+        728,
+        1446,
+        1076
+      ]
+    }
+  ],
+  "overlay": "characters/Salome/12-team/overlay.png",
+  "square": "characters/Salome/12-team/头像_方.png",
+  "circle": "characters/Salome/12-team/头像_圆.png",
+  "sheet": "characters/Salome/12-team/sheet.png"
+}

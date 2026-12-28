@@ -2,7 +2,7 @@
 
 [在线素材库](https://gesk360.github.io/SUC-art/) · [制作手册](docs/production.md) · [线上版本信息](https://gesk360.github.io/SUC-art/version.json)
 
-九位 SUC 角色各有原版和 8 套「喵了个猫」分集造型，共 81 张立绘、972 张无字透明表情和 162 张头像。每套均含 12 张 768 × 768 的表情、方形和圆形头像。
+十一位 SUC 角色各有原版和 8 套「喵了个猫」分集造型，共 99 张立绘、1,188 张无字透明表情和 198 张头像。每套均含 12 张 768 × 768 的表情、方形和圆形头像。
 
 ![SUC 角色立绘总览](preview/portraits.png)
 
@@ -16,11 +16,13 @@ GitHub Pages 公开访问，无需登录。下载项目解压后双击 `index.ht
 | --- | --- | --- |
 | [Ako](https://gesk360.github.io/SUC-art/#role=Ako) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Ako&theme=@episodes) | [characters/Ako/](characters/Ako/) |
 | [Celes](https://gesk360.github.io/SUC-art/#role=Celes) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Celes&theme=@episodes) | [characters/Celes/](characters/Celes/) |
+| [Delilah](https://gesk360.github.io/SUC-art/#role=Delilah) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Delilah&theme=@episodes) | [characters/Delilah/](characters/Delilah/) |
 | [Elby](https://gesk360.github.io/SUC-art/#role=Elby) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Elby&theme=@episodes) | [characters/Elby/](characters/Elby/) |
 | [Envy](https://gesk360.github.io/SUC-art/#role=Envy) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Envy&theme=@episodes) | [characters/Envy/](characters/Envy/) |
 | [Grenadia](https://gesk360.github.io/SUC-art/#role=Grenadia) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Grenadia&theme=@episodes) | [characters/Grenadia/](characters/Grenadia/) |
 | [Livia](https://gesk360.github.io/SUC-art/#role=Livia) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Livia&theme=@episodes) | [characters/Livia/](characters/Livia/) |
 | [Mil](https://gesk360.github.io/SUC-art/#role=Mil) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Mil&theme=@episodes) | [characters/Mil/](characters/Mil/) |
+| [Salome](https://gesk360.github.io/SUC-art/#role=Salome) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Salome&theme=@episodes) | [characters/Salome/](characters/Salome/) |
 | [Sera](https://gesk360.github.io/SUC-art/#role=Sera) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Sera&theme=@episodes) | [characters/Sera/](characters/Sera/) |
 | [Youzi](https://gesk360.github.io/SUC-art/#role=Youzi) | 原版及 [8 套分集换装](https://gesk360.github.io/SUC-art/#role=Youzi&theme=@episodes) | [characters/Youzi/](characters/Youzi/) |
 

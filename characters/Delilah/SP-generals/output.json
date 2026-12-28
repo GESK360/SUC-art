@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Delilah/SP-generals",
+  "episode": "characters/Delilah/SP-generals",
+  "role": "Delilah",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀 · 特别篇",
+  "number": "SP",
+  "portrait": "characters/Delilah/SP-generals/master.png",
+  "sha256": "725CA31B48FF6889C0FBA27DCDE11376C51E2D321B4E5F930194F40D90680945",
+  "atlases": [
+    "characters/Delilah/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Delilah/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Delilah/SP-generals/portrait.txt",
+    "characters/Delilah/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Delilah/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        8,
+        10,
+        355,
+        341
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Delilah/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        371,
+        10,
+        716,
+        341
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Delilah/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        732,
+        10,
+        1079,
+        341
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Delilah/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        1095,
+        10,
+        1440,
+        341
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Delilah/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        8,
+        372,
+        355,
+        703
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Delilah/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        370,
+        372,
+        716,
+        703
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Delilah/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        732,
+        372,
+        1079,
+        703
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Delilah/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        1094,
+        372,
+        1440,
+        703
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Delilah/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        9,
+        735,
+        355,
+        1066
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Delilah/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        371,
+        726,
+        716,
+        1066
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Delilah/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        732,
+        735,
+        1079,
+        1066
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Delilah/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        1095,
+        735,
+        1440,
+        1066
+      ]
+    }
+  ],
+  "overlay": "characters/Delilah/SP-generals/overlay.png",
+  "square": "characters/Delilah/SP-generals/头像_方.png",
+  "circle": "characters/Delilah/SP-generals/头像_圆.png",
+  "sheet": "characters/Delilah/SP-generals/sheet.png"
+}

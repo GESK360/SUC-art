@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Salome/13-soccer",
+  "episode": "characters/Salome/13-soccer",
+  "role": "Salome",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "number": "13",
+  "portrait": "characters/Salome/13-soccer/master.png",
+  "sha256": "E6924A4F7E19B47ED42E21825C443EE159656D8AF8E79E8381016232AC57CBA9",
+  "atlases": [
+    "characters/Salome/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Salome/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Salome/13-soccer/portrait.txt",
+    "characters/Salome/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Salome/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        12,
+        13,
+        350,
+        345
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Salome/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        374,
+        13,
+        712,
+        345
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Salome/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        736,
+        13,
+        1074,
+        345
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Salome/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        1098,
+        13,
+        1436,
+        345
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Salome/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        12,
+        375,
+        350,
+        708
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Salome/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        374,
+        375,
+        712,
+        708
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Salome/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        736,
+        375,
+        1074,
+        708
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Salome/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        1097,
+        375,
+        1436,
+        708
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Salome/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        12,
+        738,
+        350,
+        1070
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Salome/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        374,
+        734,
+        712,
+        1070
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Salome/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        736,
+        738,
+        1074,
+        1070
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Salome/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        1098,
+        738,
+        1436,
+        1070
+      ]
+    }
+  ],
+  "overlay": "characters/Salome/13-soccer/overlay.png",
+  "square": "characters/Salome/13-soccer/头像_方.png",
+  "circle": "characters/Salome/13-soccer/头像_圆.png",
+  "sheet": "characters/Salome/13-soccer/sheet.png"
+}

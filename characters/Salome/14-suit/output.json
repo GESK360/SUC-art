@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Salome/14-suit",
+  "episode": "characters/Salome/14-suit",
+  "role": "Salome",
+  "costume": "西装",
+  "outfit": "西装",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷 · 新人",
+  "number": "14B",
+  "portrait": "characters/Salome/14-suit/master.png",
+  "sha256": "986B79EE25C502FCDF9C2689532C13F359138E24A9B1CBC572197BDF7E4D5B86",
+  "atlases": [
+    "characters/Salome/14-suit/atlas.png"
+  ],
+  "atlas": "characters/Salome/14-suit/atlas.png",
+  "prompts": [
+    "characters/Salome/14-suit/portrait.txt",
+    "characters/Salome/14-suit/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Salome/14-suit/expressions/01_常态.png",
+      "bounds": [
+        4,
+        10,
+        357,
+        342
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Salome/14-suit/expressions/02_开心.png",
+      "bounds": [
+        366,
+        10,
+        719,
+        342
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Salome/14-suit/expressions/03_得意.png",
+      "bounds": [
+        728,
+        10,
+        1081,
+        342
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Salome/14-suit/expressions/04_生气.png",
+      "bounds": [
+        1090,
+        10,
+        1443,
+        342
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Salome/14-suit/expressions/05_伤心.png",
+      "bounds": [
+        4,
+        372,
+        357,
+        704
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Salome/14-suit/expressions/06_震惊.png",
+      "bounds": [
+        366,
+        372,
+        719,
+        704
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Salome/14-suit/expressions/07_无语.png",
+      "bounds": [
+        728,
+        372,
+        1081,
+        704
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Salome/14-suit/expressions/08_思考.png",
+      "bounds": [
+        1090,
+        372,
+        1443,
+        704
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Salome/14-suit/expressions/09_流口水.png",
+      "bounds": [
+        3,
+        735,
+        357,
+        1067
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Salome/14-suit/expressions/10_头顶铁盆.png",
+      "bounds": [
+        366,
+        734,
+        719,
+        1067
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Salome/14-suit/expressions/11_尴尬地笑.png",
+      "bounds": [
+        728,
+        735,
+        1081,
+        1067
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Salome/14-suit/expressions/12_犯困.png",
+      "bounds": [
+        1090,
+        734,
+        1443,
+        1067
+      ]
+    }
+  ],
+  "overlay": "characters/Salome/14-suit/overlay.png",
+  "square": "characters/Salome/14-suit/头像_方.png",
+  "circle": "characters/Salome/14-suit/头像_圆.png",
+  "sheet": "characters/Salome/14-suit/sheet.png"
+}

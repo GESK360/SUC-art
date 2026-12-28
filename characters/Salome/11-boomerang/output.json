@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Salome/11-boomerang",
+  "episode": "characters/Salome/11-boomerang",
+  "role": "Salome",
+  "costume": "运动风衣",
+  "outfit": "运动风衣",
+  "theme": "回旋镖大作战",
+  "title": "回旋镖大作战",
+  "number": "11",
+  "portrait": "characters/Salome/11-boomerang/master.png",
+  "sha256": "1671494203E591E37E482746D27D98DB76E3764A965C0784A61BB23162F38AB8",
+  "atlases": [
+    "characters/Salome/11-boomerang/atlas.png"
+  ],
+  "atlas": "characters/Salome/11-boomerang/atlas.png",
+  "prompts": [
+    "characters/Salome/11-boomerang/portrait.txt",
+    "characters/Salome/11-boomerang/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Salome/11-boomerang/expressions/01_常态.png",
+      "bounds": [
+        11,
+        13,
+        352,
+        343
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Salome/11-boomerang/expressions/02_开心.png",
+      "bounds": [
+        372,
+        13,
+        713,
+        343
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Salome/11-boomerang/expressions/03_得意.png",
+      "bounds": [
+        735,
+        13,
+        1076,
+        343
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Salome/11-boomerang/expressions/04_生气.png",
+      "bounds": [
+        1097,
+        13,
+        1438,
+        343
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Salome/11-boomerang/expressions/05_伤心.png",
+      "bounds": [
+        10,
+        375,
+        352,
+        706
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Salome/11-boomerang/expressions/06_震惊.png",
+      "bounds": [
+        372,
+        374,
+        713,
+        706
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Salome/11-boomerang/expressions/07_无语.png",
+      "bounds": [
+        734,
+        374,
+        1076,
+        706
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Salome/11-boomerang/expressions/08_思考.png",
+      "bounds": [
+        1096,
+        374,
+        1438,
+        706
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Salome/11-boomerang/expressions/09_流口水.png",
+      "bounds": [
+        11,
+        737,
+        352,
+        1068
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Salome/11-boomerang/expressions/10_头顶铁盆.png",
+      "bounds": [
+        372,
+        737,
+        713,
+        1068
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Salome/11-boomerang/expressions/11_尴尬地笑.png",
+      "bounds": [
+        735,
+        737,
+        1076,
+        1068
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Salome/11-boomerang/expressions/12_犯困.png",
+      "bounds": [
+        1097,
+        737,
+        1437,
+        1068
+      ]
+    }
+  ],
+  "overlay": "characters/Salome/11-boomerang/overlay.png",
+  "square": "characters/Salome/11-boomerang/头像_方.png",
+  "circle": "characters/Salome/11-boomerang/头像_圆.png",
+  "sheet": "characters/Salome/11-boomerang/sheet.png"
+}

@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Delilah/13-soccer",
+  "episode": "characters/Delilah/13-soccer",
+  "role": "Delilah",
+  "costume": "足球队服",
+  "outfit": "足球队服",
+  "theme": "训练 AI 踢足球",
+  "title": "训练 AI 踢足球",
+  "number": "13",
+  "portrait": "characters/Delilah/13-soccer/master.png",
+  "sha256": "A0CCFD2EF0DE11AEE24CF2682A6B275844AA9DC3975B712B71E9E8503779DE35",
+  "atlases": [
+    "characters/Delilah/13-soccer/atlas.png"
+  ],
+  "atlas": "characters/Delilah/13-soccer/atlas.png",
+  "prompts": [
+    "characters/Delilah/13-soccer/portrait.txt",
+    "characters/Delilah/13-soccer/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Delilah/13-soccer/expressions/01_常态.png",
+      "bounds": [
+        32,
+        14,
+        339,
+        342
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Delilah/13-soccer/expressions/02_开心.png",
+      "bounds": [
+        394,
+        14,
+        701,
+        342
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Delilah/13-soccer/expressions/03_得意.png",
+      "bounds": [
+        756,
+        14,
+        1063,
+        342
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Delilah/13-soccer/expressions/04_生气.png",
+      "bounds": [
+        1119,
+        14,
+        1425,
+        342
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Delilah/13-soccer/expressions/05_伤心.png",
+      "bounds": [
+        32,
+        377,
+        339,
+        705
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Delilah/13-soccer/expressions/06_震惊.png",
+      "bounds": [
+        394,
+        377,
+        701,
+        704
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Delilah/13-soccer/expressions/07_无语.png",
+      "bounds": [
+        756,
+        377,
+        1063,
+        705
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Delilah/13-soccer/expressions/08_思考.png",
+      "bounds": [
+        1118,
+        377,
+        1425,
+        705
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Delilah/13-soccer/expressions/09_流口水.png",
+      "bounds": [
+        32,
+        739,
+        339,
+        1067
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Delilah/13-soccer/expressions/10_头顶铁盆.png",
+      "bounds": [
+        392,
+        725,
+        700,
+        1067
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Delilah/13-soccer/expressions/11_尴尬地笑.png",
+      "bounds": [
+        756,
+        739,
+        1063,
+        1067
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Delilah/13-soccer/expressions/12_犯困.png",
+      "bounds": [
+        1118,
+        739,
+        1425,
+        1067
+      ]
+    }
+  ],
+  "overlay": "characters/Delilah/13-soccer/overlay.png",
+  "square": "characters/Delilah/13-soccer/头像_方.png",
+  "circle": "characters/Delilah/13-soccer/头像_圆.png",
+  "sheet": "characters/Delilah/13-soccer/sheet.png"
+}

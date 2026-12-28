@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Salome/SP-generals",
+  "episode": "characters/Salome/SP-generals",
+  "role": "Salome",
+  "costume": "武将装",
+  "outfit": "武将装",
+  "theme": "名将杀",
+  "title": "名将杀 · 特别篇",
+  "number": "SP",
+  "portrait": "characters/Salome/SP-generals/master.png",
+  "sha256": "B1A259E1060D0DAB374F11FCFC8229AEB64A8F5784A9C7A2FA0FC24F8F89E745",
+  "atlases": [
+    "characters/Salome/SP-generals/atlas.png"
+  ],
+  "atlas": "characters/Salome/SP-generals/atlas.png",
+  "prompts": [
+    "characters/Salome/SP-generals/portrait.txt",
+    "characters/Salome/SP-generals/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Salome/SP-generals/expressions/01_常态.png",
+      "bounds": [
+        3,
+        12,
+        359,
+        350
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Salome/SP-generals/expressions/02_开心.png",
+      "bounds": [
+        365,
+        12,
+        722,
+        349
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Salome/SP-generals/expressions/03_得意.png",
+      "bounds": [
+        727,
+        12,
+        1084,
+        350
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Salome/SP-generals/expressions/04_生气.png",
+      "bounds": [
+        1089,
+        12,
+        1447,
+        350
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Salome/SP-generals/expressions/05_伤心.png",
+      "bounds": [
+        3,
+        373,
+        359,
+        712
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Salome/SP-generals/expressions/06_震惊.png",
+      "bounds": [
+        365,
+        373,
+        722,
+        711
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Salome/SP-generals/expressions/07_无语.png",
+      "bounds": [
+        727,
+        373,
+        1083,
+        711
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Salome/SP-generals/expressions/08_思考.png",
+      "bounds": [
+        1089,
+        373,
+        1447,
+        711
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Salome/SP-generals/expressions/09_流口水.png",
+      "bounds": [
+        3,
+        735,
+        360,
+        1073
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Salome/SP-generals/expressions/10_头顶铁盆.png",
+      "bounds": [
+        365,
+        736,
+        721,
+        1073
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Salome/SP-generals/expressions/11_尴尬地笑.png",
+      "bounds": [
+        727,
+        735,
+        1083,
+        1073
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Salome/SP-generals/expressions/12_犯困.png",
+      "bounds": [
+        1089,
+        735,
+        1446,
+        1073
+      ]
+    }
+  ],
+  "overlay": "characters/Salome/SP-generals/overlay.png",
+  "square": "characters/Salome/SP-generals/头像_方.png",
+  "circle": "characters/Salome/SP-generals/头像_圆.png",
+  "sheet": "characters/Salome/SP-generals/sheet.png"
+}

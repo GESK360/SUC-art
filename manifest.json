@@ -315,6 +315,164 @@
     "sheet": "characters/Celes/original/sheet.png"
   },
   {
+    "dir": "characters/Delilah/original",
+    "episode": "characters/Delilah/original",
+    "role": "Delilah",
+    "costume": "原始立绘",
+    "outfit": "原始立绘",
+    "theme": "原版",
+    "title": "原版",
+    "portrait": "characters/Delilah/original/master.png",
+    "sha256": "92F3A8985B0BB500ADD4DFECDC2B53D24A4DF4DCC8940E3CED05E926AD042BB0",
+    "atlases": [
+      "characters/Delilah/original/atlas.png"
+    ],
+    "atlas": "characters/Delilah/original/atlas.png",
+    "prompts": [
+      "characters/Delilah/original/portrait.txt",
+      "characters/Delilah/original/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Delilah/original/expressions/01_常态.png",
+        "bounds": [
+          17,
+          4,
+          345,
+          343
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Delilah/original/expressions/02_开心.png",
+        "bounds": [
+          379,
+          4,
+          708,
+          343
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Delilah/original/expressions/03_得意.png",
+        "bounds": [
+          741,
+          4,
+          1069,
+          343
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Delilah/original/expressions/04_生气.png",
+        "bounds": [
+          1103,
+          4,
+          1431,
+          343
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Delilah/original/expressions/05_伤心.png",
+        "bounds": [
+          16,
+          367,
+          345,
+          705
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Delilah/original/expressions/06_震惊.png",
+        "bounds": [
+          379,
+          367,
+          708,
+          705
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Delilah/original/expressions/07_无语.png",
+        "bounds": [
+          741,
+          367,
+          1069,
+          705
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Delilah/original/expressions/08_思考.png",
+        "bounds": [
+          1103,
+          367,
+          1432,
+          705
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Delilah/original/expressions/09_流口水.png",
+        "bounds": [
+          17,
+          729,
+          345,
+          1068
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Delilah/original/expressions/10_头顶铁盆.png",
+        "bounds": [
+          379,
+          728,
+          708,
+          1068
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Delilah/original/expressions/11_尴尬地笑.png",
+        "bounds": [
+          741,
+          728,
+          1070,
+          1068
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Delilah/original/expressions/12_犯困.png",
+        "bounds": [
+          1103,
+          728,
+          1432,
+          1068
+        ]
+      }
+    ],
+    "overlay": "characters/Delilah/original/overlay.png",
+    "square": "characters/Delilah/original/头像_方.png",
+    "circle": "characters/Delilah/original/头像_圆.png",
+    "sheet": "characters/Delilah/original/sheet.png"
+  },
+  {
     "dir": "characters/Elby/original",
     "episode": "characters/Elby/original",
     "role": "Elby",
@@ -1101,6 +1259,164 @@
     "sheet": "characters/Mil/original/sheet.png"
   },
   {
+    "dir": "characters/Salome/original",
+    "episode": "characters/Salome/original",
+    "role": "Salome",
+    "costume": "原始立绘",
+    "outfit": "原始立绘",
+    "theme": "原版",
+    "title": "原版",
+    "portrait": "characters/Salome/original/master.png",
+    "sha256": "F730702C30C2BDFD7A284D314CF4658979493FF102BC28AD916949E873A8C0A8",
+    "atlases": [
+      "characters/Salome/original/atlas.png"
+    ],
+    "atlas": "characters/Salome/original/atlas.png",
+    "prompts": [
+      "characters/Salome/original/portrait.txt",
+      "characters/Salome/original/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Salome/original/expressions/01_常态.png",
+        "bounds": [
+          5,
+          4,
+          355,
+          348
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Salome/original/expressions/02_开心.png",
+        "bounds": [
+          366,
+          4,
+          717,
+          348
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Salome/original/expressions/03_得意.png",
+        "bounds": [
+          728,
+          4,
+          1079,
+          348
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Salome/original/expressions/04_生气.png",
+        "bounds": [
+          1090,
+          4,
+          1440,
+          348
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Salome/original/expressions/05_伤心.png",
+        "bounds": [
+          5,
+          367,
+          355,
+          711
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Salome/original/expressions/06_震惊.png",
+        "bounds": [
+          366,
+          367,
+          717,
+          711
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Salome/original/expressions/07_无语.png",
+        "bounds": [
+          729,
+          367,
+          1079,
+          711
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Salome/original/expressions/08_思考.png",
+        "bounds": [
+          1090,
+          367,
+          1440,
+          711
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Salome/original/expressions/09_流口水.png",
+        "bounds": [
+          5,
+          728,
+          355,
+          1072
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Salome/original/expressions/10_头顶铁盆.png",
+        "bounds": [
+          366,
+          733,
+          717,
+          1072
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Salome/original/expressions/11_尴尬地笑.png",
+        "bounds": [
+          728,
+          729,
+          1079,
+          1072
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Salome/original/expressions/12_犯困.png",
+        "bounds": [
+          1090,
+          728,
+          1440,
+          1072
+        ]
+      }
+    ],
+    "overlay": "characters/Salome/original/overlay.png",
+    "square": "characters/Salome/original/头像_方.png",
+    "circle": "characters/Salome/original/头像_圆.png",
+    "sheet": "characters/Salome/original/sheet.png"
+  },
+  {
     "dir": "characters/Sera/original",
     "episode": "characters/Sera/original",
     "role": "Sera",
@@ -1731,6 +2047,165 @@
     "square": "characters/Celes/10-battle/头像_方.png",
     "circle": "characters/Celes/10-battle/头像_圆.png",
     "sheet": "characters/Celes/10-battle/sheet.png"
+  },
+  {
+    "dir": "characters/Delilah/10-battle",
+    "episode": "characters/Delilah/10-battle",
+    "role": "Delilah",
+    "costume": "指挥官制服",
+    "outfit": "指挥官制服",
+    "theme": "纸上谈兵",
+    "title": "纸上谈兵",
+    "number": "10",
+    "portrait": "characters/Delilah/10-battle/master.png",
+    "sha256": "2D77A6194ED534C079FAC000C7A9BA37FE957F84BAD8BDA803296CC5E8092227",
+    "atlases": [
+      "characters/Delilah/10-battle/atlas.png"
+    ],
+    "atlas": "characters/Delilah/10-battle/atlas.png",
+    "prompts": [
+      "characters/Delilah/10-battle/portrait.txt",
+      "characters/Delilah/10-battle/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Delilah/10-battle/expressions/01_常态.png",
+        "bounds": [
+          21,
+          9,
+          346,
+          341
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Delilah/10-battle/expressions/02_开心.png",
+        "bounds": [
+          382,
+          9,
+          708,
+          341
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Delilah/10-battle/expressions/03_得意.png",
+        "bounds": [
+          745,
+          9,
+          1069,
+          341
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Delilah/10-battle/expressions/04_生气.png",
+        "bounds": [
+          1107,
+          9,
+          1432,
+          341
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Delilah/10-battle/expressions/05_伤心.png",
+        "bounds": [
+          21,
+          371,
+          346,
+          703
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Delilah/10-battle/expressions/06_震惊.png",
+        "bounds": [
+          382,
+          371,
+          708,
+          703
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Delilah/10-battle/expressions/07_无语.png",
+        "bounds": [
+          745,
+          371,
+          1070,
+          703
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Delilah/10-battle/expressions/08_思考.png",
+        "bounds": [
+          1107,
+          371,
+          1432,
+          703
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Delilah/10-battle/expressions/09_流口水.png",
+        "bounds": [
+          21,
+          733,
+          346,
+          1066
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Delilah/10-battle/expressions/10_头顶铁盆.png",
+        "bounds": [
+          383,
+          728,
+          708,
+          1067
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Delilah/10-battle/expressions/11_尴尬地笑.png",
+        "bounds": [
+          745,
+          734,
+          1069,
+          1066
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Delilah/10-battle/expressions/12_犯困.png",
+        "bounds": [
+          1107,
+          733,
+          1432,
+          1066
+        ]
+      }
+    ],
+    "overlay": "characters/Delilah/10-battle/overlay.png",
+    "square": "characters/Delilah/10-battle/头像_方.png",
+    "circle": "characters/Delilah/10-battle/头像_圆.png",
+    "sheet": "characters/Delilah/10-battle/sheet.png"
   },
   {
     "dir": "characters/Elby/10-battle",
@@ -2528,6 +3003,165 @@
     "sheet": "characters/Mil/10-battle/sheet.png"
   },
   {
+    "dir": "characters/Salome/10-battle",
+    "episode": "characters/Salome/10-battle",
+    "role": "Salome",
+    "costume": "指挥官制服",
+    "outfit": "指挥官制服",
+    "theme": "纸上谈兵",
+    "title": "纸上谈兵",
+    "number": "10",
+    "portrait": "characters/Salome/10-battle/master.png",
+    "sha256": "452C78333FB11444394FCF804B0E8A5642F2EA8B2A28228E76FFF847D4BC39E1",
+    "atlases": [
+      "characters/Salome/10-battle/atlas.png"
+    ],
+    "atlas": "characters/Salome/10-battle/atlas.png",
+    "prompts": [
+      "characters/Salome/10-battle/portrait.txt",
+      "characters/Salome/10-battle/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Salome/10-battle/expressions/01_常态.png",
+        "bounds": [
+          9,
+          11,
+          353,
+          340
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Salome/10-battle/expressions/02_开心.png",
+        "bounds": [
+          371,
+          11,
+          715,
+          340
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Salome/10-battle/expressions/03_得意.png",
+        "bounds": [
+          733,
+          11,
+          1077,
+          341
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Salome/10-battle/expressions/04_生气.png",
+        "bounds": [
+          1095,
+          11,
+          1440,
+          340
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Salome/10-battle/expressions/05_伤心.png",
+        "bounds": [
+          8,
+          374,
+          353,
+          703
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Salome/10-battle/expressions/06_震惊.png",
+        "bounds": [
+          371,
+          374,
+          715,
+          703
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Salome/10-battle/expressions/07_无语.png",
+        "bounds": [
+          733,
+          374,
+          1077,
+          703
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Salome/10-battle/expressions/08_思考.png",
+        "bounds": [
+          1095,
+          374,
+          1440,
+          703
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Salome/10-battle/expressions/09_流口水.png",
+        "bounds": [
+          9,
+          736,
+          354,
+          1066
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Salome/10-battle/expressions/10_头顶铁盆.png",
+        "bounds": [
+          371,
+          738,
+          715,
+          1066
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Salome/10-battle/expressions/11_尴尬地笑.png",
+        "bounds": [
+          733,
+          736,
+          1078,
+          1066
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Salome/10-battle/expressions/12_犯困.png",
+        "bounds": [
+          1095,
+          736,
+          1440,
+          1066
+        ]
+      }
+    ],
+    "overlay": "characters/Salome/10-battle/overlay.png",
+    "square": "characters/Salome/10-battle/头像_方.png",
+    "circle": "characters/Salome/10-battle/头像_圆.png",
+    "sheet": "characters/Salome/10-battle/sheet.png"
+  },
+  {
     "dir": "characters/Sera/10-battle",
     "episode": "characters/Sera/10-battle",
     "role": "Sera",
@@ -3162,6 +3796,165 @@
     "square": "characters/Celes/11-boomerang/头像_方.png",
     "circle": "characters/Celes/11-boomerang/头像_圆.png",
     "sheet": "characters/Celes/11-boomerang/sheet.png"
+  },
+  {
+    "dir": "characters/Delilah/11-boomerang",
+    "episode": "characters/Delilah/11-boomerang",
+    "role": "Delilah",
+    "costume": "运动风衣",
+    "outfit": "运动风衣",
+    "theme": "回旋镖大作战",
+    "title": "回旋镖大作战",
+    "number": "11",
+    "portrait": "characters/Delilah/11-boomerang/master.png",
+    "sha256": "ACDEE6FFE591C987F7A3564C5951B0475FF62E837E8EFCE36183446175F583DE",
+    "atlases": [
+      "characters/Delilah/11-boomerang/atlas.png"
+    ],
+    "atlas": "characters/Delilah/11-boomerang/atlas.png",
+    "prompts": [
+      "characters/Delilah/11-boomerang/portrait.txt",
+      "characters/Delilah/11-boomerang/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Delilah/11-boomerang/expressions/01_常态.png",
+        "bounds": [
+          42,
+          11,
+          331,
+          345
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Delilah/11-boomerang/expressions/02_开心.png",
+        "bounds": [
+          404,
+          11,
+          693,
+          345
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Delilah/11-boomerang/expressions/03_得意.png",
+        "bounds": [
+          766,
+          11,
+          1055,
+          345
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Delilah/11-boomerang/expressions/04_生气.png",
+        "bounds": [
+          1128,
+          11,
+          1417,
+          345
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Delilah/11-boomerang/expressions/05_伤心.png",
+        "bounds": [
+          42,
+          373,
+          331,
+          707
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Delilah/11-boomerang/expressions/06_震惊.png",
+        "bounds": [
+          404,
+          373,
+          693,
+          708
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Delilah/11-boomerang/expressions/07_无语.png",
+        "bounds": [
+          766,
+          373,
+          1055,
+          707
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Delilah/11-boomerang/expressions/08_思考.png",
+        "bounds": [
+          1128,
+          373,
+          1418,
+          707
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Delilah/11-boomerang/expressions/09_流口水.png",
+        "bounds": [
+          42,
+          735,
+          331,
+          1069
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Delilah/11-boomerang/expressions/10_头顶铁盆.png",
+        "bounds": [
+          404,
+          732,
+          693,
+          1069
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Delilah/11-boomerang/expressions/11_尴尬地笑.png",
+        "bounds": [
+          766,
+          735,
+          1055,
+          1069
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Delilah/11-boomerang/expressions/12_犯困.png",
+        "bounds": [
+          1128,
+          735,
+          1417,
+          1069
+        ]
+      }
+    ],
+    "overlay": "characters/Delilah/11-boomerang/overlay.png",
+    "square": "characters/Delilah/11-boomerang/头像_方.png",
+    "circle": "characters/Delilah/11-boomerang/头像_圆.png",
+    "sheet": "characters/Delilah/11-boomerang/sheet.png"
   },
   {
     "dir": "characters/Elby/11-boomerang",
@@ -3959,6 +4752,165 @@
     "sheet": "characters/Mil/11-boomerang/sheet.png"
   },
   {
+    "dir": "characters/Salome/11-boomerang",
+    "episode": "characters/Salome/11-boomerang",
+    "role": "Salome",
+    "costume": "运动风衣",
+    "outfit": "运动风衣",
+    "theme": "回旋镖大作战",
+    "title": "回旋镖大作战",
+    "number": "11",
+    "portrait": "characters/Salome/11-boomerang/master.png",
+    "sha256": "1671494203E591E37E482746D27D98DB76E3764A965C0784A61BB23162F38AB8",
+    "atlases": [
+      "characters/Salome/11-boomerang/atlas.png"
+    ],
+    "atlas": "characters/Salome/11-boomerang/atlas.png",
+    "prompts": [
+      "characters/Salome/11-boomerang/portrait.txt",
+      "characters/Salome/11-boomerang/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Salome/11-boomerang/expressions/01_常态.png",
+        "bounds": [
+          11,
+          13,
+          352,
+          343
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Salome/11-boomerang/expressions/02_开心.png",
+        "bounds": [
+          372,
+          13,
+          713,
+          343
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Salome/11-boomerang/expressions/03_得意.png",
+        "bounds": [
+          735,
+          13,
+          1076,
+          343
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Salome/11-boomerang/expressions/04_生气.png",
+        "bounds": [
+          1097,
+          13,
+          1438,
+          343
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Salome/11-boomerang/expressions/05_伤心.png",
+        "bounds": [
+          10,
+          375,
+          352,
+          706
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Salome/11-boomerang/expressions/06_震惊.png",
+        "bounds": [
+          372,
+          374,
+          713,
+          706
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Salome/11-boomerang/expressions/07_无语.png",
+        "bounds": [
+          734,
+          374,
+          1076,
+          706
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Salome/11-boomerang/expressions/08_思考.png",
+        "bounds": [
+          1096,
+          374,
+          1438,
+          706
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Salome/11-boomerang/expressions/09_流口水.png",
+        "bounds": [
+          11,
+          737,
+          352,
+          1068
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Salome/11-boomerang/expressions/10_头顶铁盆.png",
+        "bounds": [
+          372,
+          737,
+          713,
+          1068
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Salome/11-boomerang/expressions/11_尴尬地笑.png",
+        "bounds": [
+          735,
+          737,
+          1076,
+          1068
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Salome/11-boomerang/expressions/12_犯困.png",
+        "bounds": [
+          1097,
+          737,
+          1437,
+          1068
+        ]
+      }
+    ],
+    "overlay": "characters/Salome/11-boomerang/overlay.png",
+    "square": "characters/Salome/11-boomerang/头像_方.png",
+    "circle": "characters/Salome/11-boomerang/头像_圆.png",
+    "sheet": "characters/Salome/11-boomerang/sheet.png"
+  },
+  {
     "dir": "characters/Sera/11-boomerang",
     "episode": "characters/Sera/11-boomerang",
     "role": "Sera",
@@ -4593,6 +5545,165 @@
     "square": "characters/Celes/12-team/头像_方.png",
     "circle": "characters/Celes/12-team/头像_圆.png",
     "sheet": "characters/Celes/12-team/sheet.png"
+  },
+  {
+    "dir": "characters/Delilah/12-team",
+    "episode": "characters/Delilah/12-team",
+    "role": "Delilah",
+    "costume": "战队制服",
+    "outfit": "战队制服",
+    "theme": "回旋镖团队赛",
+    "title": "回旋镖团队赛",
+    "number": "12",
+    "portrait": "characters/Delilah/12-team/master.png",
+    "sha256": "76A913865F4D6A5AD01AF78DBE676578425DB724B38B0718CD82479CCDC0BF18",
+    "atlases": [
+      "characters/Delilah/12-team/atlas.png"
+    ],
+    "atlas": "characters/Delilah/12-team/atlas.png",
+    "prompts": [
+      "characters/Delilah/12-team/portrait.txt",
+      "characters/Delilah/12-team/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Delilah/12-team/expressions/01_常态.png",
+        "bounds": [
+          43,
+          6,
+          357,
+          342
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Delilah/12-team/expressions/02_开心.png",
+        "bounds": [
+          405,
+          6,
+          719,
+          342
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Delilah/12-team/expressions/03_得意.png",
+        "bounds": [
+          767,
+          6,
+          1081,
+          342
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Delilah/12-team/expressions/04_生气.png",
+        "bounds": [
+          1129,
+          6,
+          1443,
+          342
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Delilah/12-team/expressions/05_伤心.png",
+        "bounds": [
+          43,
+          369,
+          357,
+          705
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Delilah/12-team/expressions/06_震惊.png",
+        "bounds": [
+          405,
+          369,
+          719,
+          705
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Delilah/12-team/expressions/07_无语.png",
+        "bounds": [
+          767,
+          369,
+          1081,
+          705
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Delilah/12-team/expressions/08_思考.png",
+        "bounds": [
+          1129,
+          369,
+          1443,
+          705
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Delilah/12-team/expressions/09_流口水.png",
+        "bounds": [
+          43,
+          731,
+          357,
+          1067
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Delilah/12-team/expressions/10_头顶铁盆.png",
+        "bounds": [
+          405,
+          726,
+          719,
+          1067
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Delilah/12-team/expressions/11_尴尬地笑.png",
+        "bounds": [
+          767,
+          731,
+          1081,
+          1067
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Delilah/12-team/expressions/12_犯困.png",
+        "bounds": [
+          1129,
+          731,
+          1443,
+          1067
+        ]
+      }
+    ],
+    "overlay": "characters/Delilah/12-team/overlay.png",
+    "square": "characters/Delilah/12-team/头像_方.png",
+    "circle": "characters/Delilah/12-team/头像_圆.png",
+    "sheet": "characters/Delilah/12-team/sheet.png"
   },
   {
     "dir": "characters/Elby/12-team",
@@ -5390,6 +6501,165 @@
     "sheet": "characters/Mil/12-team/sheet.png"
   },
   {
+    "dir": "characters/Salome/12-team",
+    "episode": "characters/Salome/12-team",
+    "role": "Salome",
+    "costume": "战队制服",
+    "outfit": "战队制服",
+    "theme": "回旋镖团队赛",
+    "title": "回旋镖团队赛",
+    "number": "12",
+    "portrait": "characters/Salome/12-team/master.png",
+    "sha256": "1D7CC5A503C106D3E7403EC83B51104D94D2DA307A862B30AA821DC7F64B769F",
+    "atlases": [
+      "characters/Salome/12-team/atlas.png"
+    ],
+    "atlas": "characters/Salome/12-team/atlas.png",
+    "prompts": [
+      "characters/Salome/12-team/portrait.txt",
+      "characters/Salome/12-team/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Salome/12-team/expressions/01_常态.png",
+        "bounds": [
+          4,
+          3,
+          359,
+          352
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Salome/12-team/expressions/02_开心.png",
+        "bounds": [
+          365,
+          3,
+          721,
+          352
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Salome/12-team/expressions/03_得意.png",
+        "bounds": [
+          728,
+          3,
+          1083,
+          352
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Salome/12-team/expressions/04_生气.png",
+        "bounds": [
+          1089,
+          3,
+          1446,
+          352
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Salome/12-team/expressions/05_伤心.png",
+        "bounds": [
+          4,
+          366,
+          359,
+          714
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Salome/12-team/expressions/06_震惊.png",
+        "bounds": [
+          366,
+          366,
+          721,
+          713
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Salome/12-team/expressions/07_无语.png",
+        "bounds": [
+          727,
+          366,
+          1083,
+          713
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Salome/12-team/expressions/08_思考.png",
+        "bounds": [
+          1093,
+          365,
+          1446,
+          714
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Salome/12-team/expressions/09_流口水.png",
+        "bounds": [
+          3,
+          728,
+          359,
+          1076
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Salome/12-team/expressions/10_头顶铁盆.png",
+        "bounds": [
+          365,
+          735,
+          721,
+          1076
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Salome/12-team/expressions/11_尴尬地笑.png",
+        "bounds": [
+          727,
+          728,
+          1083,
+          1076
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Salome/12-team/expressions/12_犯困.png",
+        "bounds": [
+          1089,
+          728,
+          1446,
+          1076
+        ]
+      }
+    ],
+    "overlay": "characters/Salome/12-team/overlay.png",
+    "square": "characters/Salome/12-team/头像_方.png",
+    "circle": "characters/Salome/12-team/头像_圆.png",
+    "sheet": "characters/Salome/12-team/sheet.png"
+  },
+  {
     "dir": "characters/Sera/12-team",
     "episode": "characters/Sera/12-team",
     "role": "Sera",
@@ -6024,6 +7294,165 @@
     "square": "characters/Celes/13-soccer/头像_方.png",
     "circle": "characters/Celes/13-soccer/头像_圆.png",
     "sheet": "characters/Celes/13-soccer/sheet.png"
+  },
+  {
+    "dir": "characters/Delilah/13-soccer",
+    "episode": "characters/Delilah/13-soccer",
+    "role": "Delilah",
+    "costume": "足球队服",
+    "outfit": "足球队服",
+    "theme": "训练 AI 踢足球",
+    "title": "训练 AI 踢足球",
+    "number": "13",
+    "portrait": "characters/Delilah/13-soccer/master.png",
+    "sha256": "A0CCFD2EF0DE11AEE24CF2682A6B275844AA9DC3975B712B71E9E8503779DE35",
+    "atlases": [
+      "characters/Delilah/13-soccer/atlas.png"
+    ],
+    "atlas": "characters/Delilah/13-soccer/atlas.png",
+    "prompts": [
+      "characters/Delilah/13-soccer/portrait.txt",
+      "characters/Delilah/13-soccer/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Delilah/13-soccer/expressions/01_常态.png",
+        "bounds": [
+          32,
+          14,
+          339,
+          342
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Delilah/13-soccer/expressions/02_开心.png",
+        "bounds": [
+          394,
+          14,
+          701,
+          342
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Delilah/13-soccer/expressions/03_得意.png",
+        "bounds": [
+          756,
+          14,
+          1063,
+          342
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Delilah/13-soccer/expressions/04_生气.png",
+        "bounds": [
+          1119,
+          14,
+          1425,
+          342
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Delilah/13-soccer/expressions/05_伤心.png",
+        "bounds": [
+          32,
+          377,
+          339,
+          705
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Delilah/13-soccer/expressions/06_震惊.png",
+        "bounds": [
+          394,
+          377,
+          701,
+          704
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Delilah/13-soccer/expressions/07_无语.png",
+        "bounds": [
+          756,
+          377,
+          1063,
+          705
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Delilah/13-soccer/expressions/08_思考.png",
+        "bounds": [
+          1118,
+          377,
+          1425,
+          705
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Delilah/13-soccer/expressions/09_流口水.png",
+        "bounds": [
+          32,
+          739,
+          339,
+          1067
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Delilah/13-soccer/expressions/10_头顶铁盆.png",
+        "bounds": [
+          392,
+          725,
+          700,
+          1067
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Delilah/13-soccer/expressions/11_尴尬地笑.png",
+        "bounds": [
+          756,
+          739,
+          1063,
+          1067
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Delilah/13-soccer/expressions/12_犯困.png",
+        "bounds": [
+          1118,
+          739,
+          1425,
+          1067
+        ]
+      }
+    ],
+    "overlay": "characters/Delilah/13-soccer/overlay.png",
+    "square": "characters/Delilah/13-soccer/头像_方.png",
+    "circle": "characters/Delilah/13-soccer/头像_圆.png",
+    "sheet": "characters/Delilah/13-soccer/sheet.png"
   },
   {
     "dir": "characters/Elby/13-soccer",
@@ -6821,6 +8250,165 @@
     "sheet": "characters/Mil/13-soccer/sheet.png"
   },
   {
+    "dir": "characters/Salome/13-soccer",
+    "episode": "characters/Salome/13-soccer",
+    "role": "Salome",
+    "costume": "足球队服",
+    "outfit": "足球队服",
+    "theme": "训练 AI 踢足球",
+    "title": "训练 AI 踢足球",
+    "number": "13",
+    "portrait": "characters/Salome/13-soccer/master.png",
+    "sha256": "E6924A4F7E19B47ED42E21825C443EE159656D8AF8E79E8381016232AC57CBA9",
+    "atlases": [
+      "characters/Salome/13-soccer/atlas.png"
+    ],
+    "atlas": "characters/Salome/13-soccer/atlas.png",
+    "prompts": [
+      "characters/Salome/13-soccer/portrait.txt",
+      "characters/Salome/13-soccer/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Salome/13-soccer/expressions/01_常态.png",
+        "bounds": [
+          12,
+          13,
+          350,
+          345
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Salome/13-soccer/expressions/02_开心.png",
+        "bounds": [
+          374,
+          13,
+          712,
+          345
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Salome/13-soccer/expressions/03_得意.png",
+        "bounds": [
+          736,
+          13,
+          1074,
+          345
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Salome/13-soccer/expressions/04_生气.png",
+        "bounds": [
+          1098,
+          13,
+          1436,
+          345
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Salome/13-soccer/expressions/05_伤心.png",
+        "bounds": [
+          12,
+          375,
+          350,
+          708
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Salome/13-soccer/expressions/06_震惊.png",
+        "bounds": [
+          374,
+          375,
+          712,
+          708
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Salome/13-soccer/expressions/07_无语.png",
+        "bounds": [
+          736,
+          375,
+          1074,
+          708
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Salome/13-soccer/expressions/08_思考.png",
+        "bounds": [
+          1097,
+          375,
+          1436,
+          708
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Salome/13-soccer/expressions/09_流口水.png",
+        "bounds": [
+          12,
+          738,
+          350,
+          1070
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Salome/13-soccer/expressions/10_头顶铁盆.png",
+        "bounds": [
+          374,
+          734,
+          712,
+          1070
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Salome/13-soccer/expressions/11_尴尬地笑.png",
+        "bounds": [
+          736,
+          738,
+          1074,
+          1070
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Salome/13-soccer/expressions/12_犯困.png",
+        "bounds": [
+          1098,
+          738,
+          1436,
+          1070
+        ]
+      }
+    ],
+    "overlay": "characters/Salome/13-soccer/overlay.png",
+    "square": "characters/Salome/13-soccer/头像_方.png",
+    "circle": "characters/Salome/13-soccer/头像_圆.png",
+    "sheet": "characters/Salome/13-soccer/sheet.png"
+  },
+  {
     "dir": "characters/Sera/13-soccer",
     "episode": "characters/Sera/13-soccer",
     "role": "Sera",
@@ -7455,6 +9043,165 @@
     "square": "characters/Celes/14-plaid/头像_方.png",
     "circle": "characters/Celes/14-plaid/头像_圆.png",
     "sheet": "characters/Celes/14-plaid/sheet.png"
+  },
+  {
+    "dir": "characters/Delilah/14-plaid",
+    "episode": "characters/Delilah/14-plaid",
+    "role": "Delilah",
+    "costume": "格子衫",
+    "outfit": "格子衫",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 老员工",
+    "number": "14A",
+    "portrait": "characters/Delilah/14-plaid/master.png",
+    "sha256": "88FE65EE7D683E33EBEBCC26D7CF8D2D2907CBD785B370608D5E252449C4A3A4",
+    "atlases": [
+      "characters/Delilah/14-plaid/atlas.png"
+    ],
+    "atlas": "characters/Delilah/14-plaid/atlas.png",
+    "prompts": [
+      "characters/Delilah/14-plaid/portrait.txt",
+      "characters/Delilah/14-plaid/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Delilah/14-plaid/expressions/01_常态.png",
+        "bounds": [
+          45,
+          11,
+          347,
+          337
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Delilah/14-plaid/expressions/02_开心.png",
+        "bounds": [
+          402,
+          10,
+          701,
+          337
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Delilah/14-plaid/expressions/03_得意.png",
+        "bounds": [
+          755,
+          10,
+          1058,
+          337
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Delilah/14-plaid/expressions/04_生气.png",
+        "bounds": [
+          1112,
+          10,
+          1414,
+          337
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Delilah/14-plaid/expressions/05_伤心.png",
+        "bounds": [
+          45,
+          371,
+          346,
+          698
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Delilah/14-plaid/expressions/06_震惊.png",
+        "bounds": [
+          401,
+          372,
+          701,
+          698
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Delilah/14-plaid/expressions/07_无语.png",
+        "bounds": [
+          758,
+          373,
+          1059,
+          698
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Delilah/14-plaid/expressions/08_思考.png",
+        "bounds": [
+          1108,
+          371,
+          1414,
+          698
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Delilah/14-plaid/expressions/09_流口水.png",
+        "bounds": [
+          45,
+          738,
+          347,
+          1065
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Delilah/14-plaid/expressions/10_头顶铁盆.png",
+        "bounds": [
+          405,
+          725,
+          698,
+          1065
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Delilah/14-plaid/expressions/11_尴尬地笑.png",
+        "bounds": [
+          758,
+          738,
+          1057,
+          1066
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Delilah/14-plaid/expressions/12_犯困.png",
+        "bounds": [
+          1112,
+          738,
+          1413,
+          1066
+        ]
+      }
+    ],
+    "overlay": "characters/Delilah/14-plaid/overlay.png",
+    "square": "characters/Delilah/14-plaid/头像_方.png",
+    "circle": "characters/Delilah/14-plaid/头像_圆.png",
+    "sheet": "characters/Delilah/14-plaid/sheet.png"
   },
   {
     "dir": "characters/Elby/14-plaid",
@@ -8252,6 +9999,165 @@
     "sheet": "characters/Mil/14-plaid/sheet.png"
   },
   {
+    "dir": "characters/Salome/14-plaid",
+    "episode": "characters/Salome/14-plaid",
+    "role": "Salome",
+    "costume": "格子衫",
+    "outfit": "格子衫",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 老员工",
+    "number": "14A",
+    "portrait": "characters/Salome/14-plaid/master.png",
+    "sha256": "5677CA60BA5484D14A8F4F7A9B342E6C31B75BC5D8AA419CC577AB02F24F60EC",
+    "atlases": [
+      "characters/Salome/14-plaid/atlas.png"
+    ],
+    "atlas": "characters/Salome/14-plaid/atlas.png",
+    "prompts": [
+      "characters/Salome/14-plaid/portrait.txt",
+      "characters/Salome/14-plaid/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Salome/14-plaid/expressions/01_常态.png",
+        "bounds": [
+          11,
+          12,
+          351,
+          337
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Salome/14-plaid/expressions/02_开心.png",
+        "bounds": [
+          372,
+          12,
+          713,
+          337
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Salome/14-plaid/expressions/03_得意.png",
+        "bounds": [
+          734,
+          12,
+          1075,
+          337
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Salome/14-plaid/expressions/04_生气.png",
+        "bounds": [
+          1097,
+          12,
+          1437,
+          337
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Salome/14-plaid/expressions/05_伤心.png",
+        "bounds": [
+          11,
+          375,
+          351,
+          699
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Salome/14-plaid/expressions/06_震惊.png",
+        "bounds": [
+          372,
+          375,
+          713,
+          699
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Salome/14-plaid/expressions/07_无语.png",
+        "bounds": [
+          734,
+          374,
+          1075,
+          699
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Salome/14-plaid/expressions/08_思考.png",
+        "bounds": [
+          1097,
+          375,
+          1437,
+          699
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Salome/14-plaid/expressions/09_流口水.png",
+        "bounds": [
+          11,
+          737,
+          351,
+          1062
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Salome/14-plaid/expressions/10_头顶铁盆.png",
+        "bounds": [
+          372,
+          732,
+          713,
+          1062
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Salome/14-plaid/expressions/11_尴尬地笑.png",
+        "bounds": [
+          735,
+          737,
+          1075,
+          1062
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Salome/14-plaid/expressions/12_犯困.png",
+        "bounds": [
+          1097,
+          736,
+          1437,
+          1062
+        ]
+      }
+    ],
+    "overlay": "characters/Salome/14-plaid/overlay.png",
+    "square": "characters/Salome/14-plaid/头像_方.png",
+    "circle": "characters/Salome/14-plaid/头像_圆.png",
+    "sheet": "characters/Salome/14-plaid/sheet.png"
+  },
+  {
     "dir": "characters/Sera/14-plaid",
     "episode": "characters/Sera/14-plaid",
     "role": "Sera",
@@ -8886,6 +10792,165 @@
     "square": "characters/Celes/14-suit/头像_方.png",
     "circle": "characters/Celes/14-suit/头像_圆.png",
     "sheet": "characters/Celes/14-suit/sheet.png"
+  },
+  {
+    "dir": "characters/Delilah/14-suit",
+    "episode": "characters/Delilah/14-suit",
+    "role": "Delilah",
+    "costume": "西装",
+    "outfit": "西装",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 新人",
+    "number": "14B",
+    "portrait": "characters/Delilah/14-suit/master.png",
+    "sha256": "5DBD9BC6C66EE34E4448B5EABC80124514F8C8AF00BE696103B7724554F0151C",
+    "atlases": [
+      "characters/Delilah/14-suit/atlas.png"
+    ],
+    "atlas": "characters/Delilah/14-suit/atlas.png",
+    "prompts": [
+      "characters/Delilah/14-suit/portrait.txt",
+      "characters/Delilah/14-suit/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Delilah/14-suit/expressions/01_常态.png",
+        "bounds": [
+          36,
+          7,
+          330,
+          338
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Delilah/14-suit/expressions/02_开心.png",
+        "bounds": [
+          398,
+          7,
+          692,
+          338
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Delilah/14-suit/expressions/03_得意.png",
+        "bounds": [
+          760,
+          7,
+          1054,
+          338
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Delilah/14-suit/expressions/04_生气.png",
+        "bounds": [
+          1122,
+          7,
+          1416,
+          338
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Delilah/14-suit/expressions/05_伤心.png",
+        "bounds": [
+          36,
+          369,
+          330,
+          700
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Delilah/14-suit/expressions/06_震惊.png",
+        "bounds": [
+          398,
+          369,
+          692,
+          700
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Delilah/14-suit/expressions/07_无语.png",
+        "bounds": [
+          760,
+          369,
+          1054,
+          700
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Delilah/14-suit/expressions/08_思考.png",
+        "bounds": [
+          1122,
+          369,
+          1416,
+          700
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Delilah/14-suit/expressions/09_流口水.png",
+        "bounds": [
+          36,
+          732,
+          330,
+          1063
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Delilah/14-suit/expressions/10_头顶铁盆.png",
+        "bounds": [
+          397,
+          730,
+          692,
+          1063
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Delilah/14-suit/expressions/11_尴尬地笑.png",
+        "bounds": [
+          760,
+          731,
+          1054,
+          1063
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Delilah/14-suit/expressions/12_犯困.png",
+        "bounds": [
+          1122,
+          732,
+          1416,
+          1063
+        ]
+      }
+    ],
+    "overlay": "characters/Delilah/14-suit/overlay.png",
+    "square": "characters/Delilah/14-suit/头像_方.png",
+    "circle": "characters/Delilah/14-suit/头像_圆.png",
+    "sheet": "characters/Delilah/14-suit/sheet.png"
   },
   {
     "dir": "characters/Elby/14-suit",
@@ -9683,6 +11748,165 @@
     "sheet": "characters/Mil/14-suit/sheet.png"
   },
   {
+    "dir": "characters/Salome/14-suit",
+    "episode": "characters/Salome/14-suit",
+    "role": "Salome",
+    "costume": "西装",
+    "outfit": "西装",
+    "theme": "电梯埋雷",
+    "title": "电梯埋雷 · 新人",
+    "number": "14B",
+    "portrait": "characters/Salome/14-suit/master.png",
+    "sha256": "986B79EE25C502FCDF9C2689532C13F359138E24A9B1CBC572197BDF7E4D5B86",
+    "atlases": [
+      "characters/Salome/14-suit/atlas.png"
+    ],
+    "atlas": "characters/Salome/14-suit/atlas.png",
+    "prompts": [
+      "characters/Salome/14-suit/portrait.txt",
+      "characters/Salome/14-suit/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Salome/14-suit/expressions/01_常态.png",
+        "bounds": [
+          4,
+          10,
+          357,
+          342
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Salome/14-suit/expressions/02_开心.png",
+        "bounds": [
+          366,
+          10,
+          719,
+          342
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Salome/14-suit/expressions/03_得意.png",
+        "bounds": [
+          728,
+          10,
+          1081,
+          342
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Salome/14-suit/expressions/04_生气.png",
+        "bounds": [
+          1090,
+          10,
+          1443,
+          342
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Salome/14-suit/expressions/05_伤心.png",
+        "bounds": [
+          4,
+          372,
+          357,
+          704
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Salome/14-suit/expressions/06_震惊.png",
+        "bounds": [
+          366,
+          372,
+          719,
+          704
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Salome/14-suit/expressions/07_无语.png",
+        "bounds": [
+          728,
+          372,
+          1081,
+          704
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Salome/14-suit/expressions/08_思考.png",
+        "bounds": [
+          1090,
+          372,
+          1443,
+          704
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Salome/14-suit/expressions/09_流口水.png",
+        "bounds": [
+          3,
+          735,
+          357,
+          1067
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Salome/14-suit/expressions/10_头顶铁盆.png",
+        "bounds": [
+          366,
+          734,
+          719,
+          1067
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Salome/14-suit/expressions/11_尴尬地笑.png",
+        "bounds": [
+          728,
+          735,
+          1081,
+          1067
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Salome/14-suit/expressions/12_犯困.png",
+        "bounds": [
+          1090,
+          734,
+          1443,
+          1067
+        ]
+      }
+    ],
+    "overlay": "characters/Salome/14-suit/overlay.png",
+    "square": "characters/Salome/14-suit/头像_方.png",
+    "circle": "characters/Salome/14-suit/头像_圆.png",
+    "sheet": "characters/Salome/14-suit/sheet.png"
+  },
+  {
     "dir": "characters/Sera/14-suit",
     "episode": "characters/Sera/14-suit",
     "role": "Sera",
@@ -10317,6 +12541,165 @@
     "square": "characters/Celes/15-wulin/头像_方.png",
     "circle": "characters/Celes/15-wulin/头像_圆.png",
     "sheet": "characters/Celes/15-wulin/sheet.png"
+  },
+  {
+    "dir": "characters/Delilah/15-wulin",
+    "episode": "characters/Delilah/15-wulin",
+    "role": "Delilah",
+    "costume": "武侠服",
+    "outfit": "武侠服",
+    "theme": "武林大会",
+    "title": "武林大会",
+    "number": "15",
+    "portrait": "characters/Delilah/15-wulin/master.png",
+    "sha256": "5CA8C1F44C123825CB2C22EF484A460948147B27B3E05BB472823FBB14447DA5",
+    "atlases": [
+      "characters/Delilah/15-wulin/atlas.png"
+    ],
+    "atlas": "characters/Delilah/15-wulin/atlas.png",
+    "prompts": [
+      "characters/Delilah/15-wulin/portrait.txt",
+      "characters/Delilah/15-wulin/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Delilah/15-wulin/expressions/01_常态.png",
+        "bounds": [
+          49,
+          6,
+          353,
+          337
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Delilah/15-wulin/expressions/02_开心.png",
+        "bounds": [
+          407,
+          6,
+          713,
+          337
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Delilah/15-wulin/expressions/03_得意.png",
+        "bounds": [
+          767,
+          8,
+          1071,
+          337
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Delilah/15-wulin/expressions/04_生气.png",
+        "bounds": [
+          1124,
+          7,
+          1429,
+          338
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Delilah/15-wulin/expressions/05_伤心.png",
+        "bounds": [
+          46,
+          370,
+          351,
+          700
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Delilah/15-wulin/expressions/06_震惊.png",
+        "bounds": [
+          403,
+          370,
+          711,
+          700
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Delilah/15-wulin/expressions/07_无语.png",
+        "bounds": [
+          766,
+          371,
+          1072,
+          700
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Delilah/15-wulin/expressions/08_思考.png",
+        "bounds": [
+          1127,
+          372,
+          1431,
+          701
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Delilah/15-wulin/expressions/09_流口水.png",
+        "bounds": [
+          43,
+          738,
+          352,
+          1068
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Delilah/15-wulin/expressions/10_头顶铁盆.png",
+        "bounds": [
+          407,
+          730,
+          712,
+          1068
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Delilah/15-wulin/expressions/11_尴尬地笑.png",
+        "bounds": [
+          766,
+          736,
+          1073,
+          1068
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Delilah/15-wulin/expressions/12_犯困.png",
+        "bounds": [
+          1129,
+          736,
+          1430,
+          1068
+        ]
+      }
+    ],
+    "overlay": "characters/Delilah/15-wulin/overlay.png",
+    "square": "characters/Delilah/15-wulin/头像_方.png",
+    "circle": "characters/Delilah/15-wulin/头像_圆.png",
+    "sheet": "characters/Delilah/15-wulin/sheet.png"
   },
   {
     "dir": "characters/Elby/15-wulin",
@@ -11114,6 +13497,165 @@
     "sheet": "characters/Mil/15-wulin/sheet.png"
   },
   {
+    "dir": "characters/Salome/15-wulin",
+    "episode": "characters/Salome/15-wulin",
+    "role": "Salome",
+    "costume": "武侠服",
+    "outfit": "武侠服",
+    "theme": "武林大会",
+    "title": "武林大会",
+    "number": "15",
+    "portrait": "characters/Salome/15-wulin/master.png",
+    "sha256": "BD08630A3119F39CFA3BF36923FA56F8DFABDCEAF650FBDA1F1F4BBC009D83EB",
+    "atlases": [
+      "characters/Salome/15-wulin/atlas.png"
+    ],
+    "atlas": "characters/Salome/15-wulin/atlas.png",
+    "prompts": [
+      "characters/Salome/15-wulin/portrait.txt",
+      "characters/Salome/15-wulin/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Salome/15-wulin/expressions/01_常态.png",
+        "bounds": [
+          10,
+          16,
+          352,
+          336
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Salome/15-wulin/expressions/02_开心.png",
+        "bounds": [
+          372,
+          16,
+          714,
+          336
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Salome/15-wulin/expressions/03_得意.png",
+        "bounds": [
+          733,
+          16,
+          1076,
+          336
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Salome/15-wulin/expressions/04_生气.png",
+        "bounds": [
+          1095,
+          16,
+          1438,
+          336
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Salome/15-wulin/expressions/05_伤心.png",
+        "bounds": [
+          10,
+          379,
+          352,
+          697
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Salome/15-wulin/expressions/06_震惊.png",
+        "bounds": [
+          372,
+          379,
+          714,
+          697
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Salome/15-wulin/expressions/07_无语.png",
+        "bounds": [
+          734,
+          379,
+          1076,
+          697
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Salome/15-wulin/expressions/08_思考.png",
+        "bounds": [
+          1096,
+          379,
+          1438,
+          697
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Salome/15-wulin/expressions/09_流口水.png",
+        "bounds": [
+          10,
+          741,
+          353,
+          1060
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Salome/15-wulin/expressions/10_头顶铁盆.png",
+        "bounds": [
+          372,
+          734,
+          714,
+          1060
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Salome/15-wulin/expressions/11_尴尬地笑.png",
+        "bounds": [
+          734,
+          740,
+          1076,
+          1060
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Salome/15-wulin/expressions/12_犯困.png",
+        "bounds": [
+          1096,
+          740,
+          1438,
+          1060
+        ]
+      }
+    ],
+    "overlay": "characters/Salome/15-wulin/overlay.png",
+    "square": "characters/Salome/15-wulin/头像_方.png",
+    "circle": "characters/Salome/15-wulin/头像_圆.png",
+    "sheet": "characters/Salome/15-wulin/sheet.png"
+  },
+  {
     "dir": "characters/Sera/15-wulin",
     "episode": "characters/Sera/15-wulin",
     "role": "Sera",
@@ -11748,6 +14290,165 @@
     "square": "characters/Celes/SP-generals/头像_方.png",
     "circle": "characters/Celes/SP-generals/头像_圆.png",
     "sheet": "characters/Celes/SP-generals/sheet.png"
+  },
+  {
+    "dir": "characters/Delilah/SP-generals",
+    "episode": "characters/Delilah/SP-generals",
+    "role": "Delilah",
+    "costume": "武将装",
+    "outfit": "武将装",
+    "theme": "名将杀",
+    "title": "名将杀 · 特别篇",
+    "number": "SP",
+    "portrait": "characters/Delilah/SP-generals/master.png",
+    "sha256": "725CA31B48FF6889C0FBA27DCDE11376C51E2D321B4E5F930194F40D90680945",
+    "atlases": [
+      "characters/Delilah/SP-generals/atlas.png"
+    ],
+    "atlas": "characters/Delilah/SP-generals/atlas.png",
+    "prompts": [
+      "characters/Delilah/SP-generals/portrait.txt",
+      "characters/Delilah/SP-generals/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Delilah/SP-generals/expressions/01_常态.png",
+        "bounds": [
+          8,
+          10,
+          355,
+          341
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Delilah/SP-generals/expressions/02_开心.png",
+        "bounds": [
+          371,
+          10,
+          716,
+          341
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Delilah/SP-generals/expressions/03_得意.png",
+        "bounds": [
+          732,
+          10,
+          1079,
+          341
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Delilah/SP-generals/expressions/04_生气.png",
+        "bounds": [
+          1095,
+          10,
+          1440,
+          341
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Delilah/SP-generals/expressions/05_伤心.png",
+        "bounds": [
+          8,
+          372,
+          355,
+          703
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Delilah/SP-generals/expressions/06_震惊.png",
+        "bounds": [
+          370,
+          372,
+          716,
+          703
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Delilah/SP-generals/expressions/07_无语.png",
+        "bounds": [
+          732,
+          372,
+          1079,
+          703
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Delilah/SP-generals/expressions/08_思考.png",
+        "bounds": [
+          1094,
+          372,
+          1440,
+          703
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Delilah/SP-generals/expressions/09_流口水.png",
+        "bounds": [
+          9,
+          735,
+          355,
+          1066
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Delilah/SP-generals/expressions/10_头顶铁盆.png",
+        "bounds": [
+          371,
+          726,
+          716,
+          1066
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Delilah/SP-generals/expressions/11_尴尬地笑.png",
+        "bounds": [
+          732,
+          735,
+          1079,
+          1066
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Delilah/SP-generals/expressions/12_犯困.png",
+        "bounds": [
+          1095,
+          735,
+          1440,
+          1066
+        ]
+      }
+    ],
+    "overlay": "characters/Delilah/SP-generals/overlay.png",
+    "square": "characters/Delilah/SP-generals/头像_方.png",
+    "circle": "characters/Delilah/SP-generals/头像_圆.png",
+    "sheet": "characters/Delilah/SP-generals/sheet.png"
   },
   {
     "dir": "characters/Elby/SP-generals",
@@ -12543,6 +15244,165 @@
     "square": "characters/Mil/SP-generals/头像_方.png",
     "circle": "characters/Mil/SP-generals/头像_圆.png",
     "sheet": "characters/Mil/SP-generals/sheet.png"
+  },
+  {
+    "dir": "characters/Salome/SP-generals",
+    "episode": "characters/Salome/SP-generals",
+    "role": "Salome",
+    "costume": "武将装",
+    "outfit": "武将装",
+    "theme": "名将杀",
+    "title": "名将杀 · 特别篇",
+    "number": "SP",
+    "portrait": "characters/Salome/SP-generals/master.png",
+    "sha256": "B1A259E1060D0DAB374F11FCFC8229AEB64A8F5784A9C7A2FA0FC24F8F89E745",
+    "atlases": [
+      "characters/Salome/SP-generals/atlas.png"
+    ],
+    "atlas": "characters/Salome/SP-generals/atlas.png",
+    "prompts": [
+      "characters/Salome/SP-generals/portrait.txt",
+      "characters/Salome/SP-generals/atlas.txt"
+    ],
+    "size": 768,
+    "items": [
+      {
+        "id": 1,
+        "expression": "常态",
+        "file": "characters/Salome/SP-generals/expressions/01_常态.png",
+        "bounds": [
+          3,
+          12,
+          359,
+          350
+        ]
+      },
+      {
+        "id": 2,
+        "expression": "开心",
+        "file": "characters/Salome/SP-generals/expressions/02_开心.png",
+        "bounds": [
+          365,
+          12,
+          722,
+          349
+        ]
+      },
+      {
+        "id": 3,
+        "expression": "得意",
+        "file": "characters/Salome/SP-generals/expressions/03_得意.png",
+        "bounds": [
+          727,
+          12,
+          1084,
+          350
+        ]
+      },
+      {
+        "id": 4,
+        "expression": "生气",
+        "file": "characters/Salome/SP-generals/expressions/04_生气.png",
+        "bounds": [
+          1089,
+          12,
+          1447,
+          350
+        ]
+      },
+      {
+        "id": 5,
+        "expression": "伤心",
+        "file": "characters/Salome/SP-generals/expressions/05_伤心.png",
+        "bounds": [
+          3,
+          373,
+          359,
+          712
+        ]
+      },
+      {
+        "id": 6,
+        "expression": "震惊",
+        "file": "characters/Salome/SP-generals/expressions/06_震惊.png",
+        "bounds": [
+          365,
+          373,
+          722,
+          711
+        ]
+      },
+      {
+        "id": 7,
+        "expression": "无语",
+        "file": "characters/Salome/SP-generals/expressions/07_无语.png",
+        "bounds": [
+          727,
+          373,
+          1083,
+          711
+        ]
+      },
+      {
+        "id": 8,
+        "expression": "思考",
+        "file": "characters/Salome/SP-generals/expressions/08_思考.png",
+        "bounds": [
+          1089,
+          373,
+          1447,
+          711
+        ]
+      },
+      {
+        "id": 9,
+        "expression": "流口水",
+        "file": "characters/Salome/SP-generals/expressions/09_流口水.png",
+        "bounds": [
+          3,
+          735,
+          360,
+          1073
+        ]
+      },
+      {
+        "id": 10,
+        "expression": "头顶铁盆",
+        "file": "characters/Salome/SP-generals/expressions/10_头顶铁盆.png",
+        "bounds": [
+          365,
+          736,
+          721,
+          1073
+        ]
+      },
+      {
+        "id": 11,
+        "expression": "尴尬地笑",
+        "file": "characters/Salome/SP-generals/expressions/11_尴尬地笑.png",
+        "bounds": [
+          727,
+          735,
+          1083,
+          1073
+        ]
+      },
+      {
+        "id": 12,
+        "expression": "犯困",
+        "file": "characters/Salome/SP-generals/expressions/12_犯困.png",
+        "bounds": [
+          1089,
+          735,
+          1446,
+          1073
+        ]
+      }
+    ],
+    "overlay": "characters/Salome/SP-generals/overlay.png",
+    "square": "characters/Salome/SP-generals/头像_方.png",
+    "circle": "characters/Salome/SP-generals/头像_圆.png",
+    "sheet": "characters/Salome/SP-generals/sheet.png"
   },
   {
     "dir": "characters/Sera/SP-generals",

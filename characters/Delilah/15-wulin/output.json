@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Delilah/15-wulin",
+  "episode": "characters/Delilah/15-wulin",
+  "role": "Delilah",
+  "costume": "武侠服",
+  "outfit": "武侠服",
+  "theme": "武林大会",
+  "title": "武林大会",
+  "number": "15",
+  "portrait": "characters/Delilah/15-wulin/master.png",
+  "sha256": "5CA8C1F44C123825CB2C22EF484A460948147B27B3E05BB472823FBB14447DA5",
+  "atlases": [
+    "characters/Delilah/15-wulin/atlas.png"
+  ],
+  "atlas": "characters/Delilah/15-wulin/atlas.png",
+  "prompts": [
+    "characters/Delilah/15-wulin/portrait.txt",
+    "characters/Delilah/15-wulin/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Delilah/15-wulin/expressions/01_常态.png",
+      "bounds": [
+        49,
+        6,
+        353,
+        337
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Delilah/15-wulin/expressions/02_开心.png",
+      "bounds": [
+        407,
+        6,
+        713,
+        337
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Delilah/15-wulin/expressions/03_得意.png",
+      "bounds": [
+        767,
+        8,
+        1071,
+        337
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Delilah/15-wulin/expressions/04_生气.png",
+      "bounds": [
+        1124,
+        7,
+        1429,
+        338
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Delilah/15-wulin/expressions/05_伤心.png",
+      "bounds": [
+        46,
+        370,
+        351,
+        700
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Delilah/15-wulin/expressions/06_震惊.png",
+      "bounds": [
+        403,
+        370,
+        711,
+        700
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Delilah/15-wulin/expressions/07_无语.png",
+      "bounds": [
+        766,
+        371,
+        1072,
+        700
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Delilah/15-wulin/expressions/08_思考.png",
+      "bounds": [
+        1127,
+        372,
+        1431,
+        701
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Delilah/15-wulin/expressions/09_流口水.png",
+      "bounds": [
+        43,
+        738,
+        352,
+        1068
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Delilah/15-wulin/expressions/10_头顶铁盆.png",
+      "bounds": [
+        407,
+        730,
+        712,
+        1068
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Delilah/15-wulin/expressions/11_尴尬地笑.png",
+      "bounds": [
+        766,
+        736,
+        1073,
+        1068
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Delilah/15-wulin/expressions/12_犯困.png",
+      "bounds": [
+        1129,
+        736,
+        1430,
+        1068
+      ]
+    }
+  ],
+  "overlay": "characters/Delilah/15-wulin/overlay.png",
+  "square": "characters/Delilah/15-wulin/头像_方.png",
+  "circle": "characters/Delilah/15-wulin/头像_圆.png",
+  "sheet": "characters/Delilah/15-wulin/sheet.png"
+}

@@ -1,0 +1,159 @@
+{
+  "dir": "characters/Delilah/14-suit",
+  "episode": "characters/Delilah/14-suit",
+  "role": "Delilah",
+  "costume": "西装",
+  "outfit": "西装",
+  "theme": "电梯埋雷",
+  "title": "电梯埋雷 · 新人",
+  "number": "14B",
+  "portrait": "characters/Delilah/14-suit/master.png",
+  "sha256": "5DBD9BC6C66EE34E4448B5EABC80124514F8C8AF00BE696103B7724554F0151C",
+  "atlases": [
+    "characters/Delilah/14-suit/atlas.png"
+  ],
+  "atlas": "characters/Delilah/14-suit/atlas.png",
+  "prompts": [
+    "characters/Delilah/14-suit/portrait.txt",
+    "characters/Delilah/14-suit/atlas.txt"
+  ],
+  "size": 768,
+  "items": [
+    {
+      "id": 1,
+      "expression": "常态",
+      "file": "characters/Delilah/14-suit/expressions/01_常态.png",
+      "bounds": [
+        36,
+        7,
+        330,
+        338
+      ]
+    },
+    {
+      "id": 2,
+      "expression": "开心",
+      "file": "characters/Delilah/14-suit/expressions/02_开心.png",
+      "bounds": [
+        398,
+        7,
+        692,
+        338
+      ]
+    },
+    {
+      "id": 3,
+      "expression": "得意",
+      "file": "characters/Delilah/14-suit/expressions/03_得意.png",
+      "bounds": [
+        760,
+        7,
+        1054,
+        338
+      ]
+    },
+    {
+      "id": 4,
+      "expression": "生气",
+      "file": "characters/Delilah/14-suit/expressions/04_生气.png",
+      "bounds": [
+        1122,
+        7,
+        1416,
+        338
+      ]
+    },
+    {
+      "id": 5,
+      "expression": "伤心",
+      "file": "characters/Delilah/14-suit/expressions/05_伤心.png",
+      "bounds": [
+        36,
+        369,
+        330,
+        700
+      ]
+    },
+    {
+      "id": 6,
+      "expression": "震惊",
+      "file": "characters/Delilah/14-suit/expressions/06_震惊.png",
+      "bounds": [
+        398,
+        369,
+        692,
+        700
+      ]
+    },
+    {
+      "id": 7,
+      "expression": "无语",
+      "file": "characters/Delilah/14-suit/expressions/07_无语.png",
+      "bounds": [
+        760,
+        369,
+        1054,
+        700
+      ]
+    },
+    {
+      "id": 8,
+      "expression": "思考",
+      "file": "characters/Delilah/14-suit/expressions/08_思考.png",
+      "bounds": [
+        1122,
+        369,
+        1416,
+        700
+      ]
+    },
+    {
+      "id": 9,
+      "expression": "流口水",
+      "file": "characters/Delilah/14-suit/expressions/09_流口水.png",
+      "bounds": [
+        36,
+        732,
+        330,
+        1063
+      ]
+    },
+    {
+      "id": 10,
+      "expression": "头顶铁盆",
+      "file": "characters/Delilah/14-suit/expressions/10_头顶铁盆.png",
+      "bounds": [
+        397,
+        730,
+        692,
+        1063
+      ]
+    },
+    {
+      "id": 11,
+      "expression": "尴尬地笑",
+      "file": "characters/Delilah/14-suit/expressions/11_尴尬地笑.png",
+      "bounds": [
+        760,
+        731,
+        1054,
+        1063
+      ]
+    },
+    {
+      "id": 12,
+      "expression": "犯困",
+      "file": "characters/Delilah/14-suit/expressions/12_犯困.png",
+      "bounds": [
+        1122,
+        732,
+        1416,
+        1063
+      ]
+    }
+  ],
+  "overlay": "characters/Delilah/14-suit/overlay.png",
+  "square": "characters/Delilah/14-suit/头像_方.png",
+  "circle": "characters/Delilah/14-suit/头像_圆.png",
+  "sheet": "characters/Delilah/14-suit/sheet.png"
+}
